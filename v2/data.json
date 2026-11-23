@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-10",
+  "generatedAt": "2026-11-23",
   "schemaVersion": 1,
   "staff": [
     {
@@ -1951,6 +1951,133 @@
     "2026-11-01": {
       "first": "RW",
       "second": null
+    },
+    "2026-12-05": {
+      "first": "AL",
+      "second": null
+    },
+    "2026-12-06": {
+      "first": "AL",
+      "second": null
+    },
+    "2026-12-12": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2026-12-13": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2026-12-19": {
+      "first": "MP",
+      "second": "MK"
+    },
+    "2026-12-20": {
+      "first": "MP",
+      "second": "MK"
+    },
+    "2026-12-26": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Rob McIntosh"
+    },
+    "2026-12-27": {
+      "first": "HY",
+      "second": null
+    },
+    "2026-12-01": {
+      "first": "RW",
+      "second": null
+    },
+    "2026-12-02": {
+      "first": "SR",
+      "second": null
+    },
+    "2026-12-03": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2026-12-04": {
+      "first": "MK",
+      "second": null
+    },
+    "2026-12-07": {
+      "first": "BT",
+      "second": null
+    },
+    "2026-12-08": {
+      "first": "SR",
+      "second": null
+    },
+    "2026-12-09": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2026-12-10": {
+      "first": "MP",
+      "second": "AL"
+    },
+    "2026-12-11": {
+      "first": "GB",
+      "second": null
+    },
+    "2026-12-14": {
+      "first": "SR",
+      "second": null
+    },
+    "2026-12-15": {
+      "first": "BT",
+      "second": null
+    },
+    "2026-12-16": {
+      "first": "AL",
+      "second": null
+    },
+    "2026-12-17": {
+      "first": "HY",
+      "second": null
+    },
+    "2026-12-18": {
+      "first": "GB",
+      "second": null
+    },
+    "2026-12-21": {
+      "first": "RW",
+      "second": null
+    },
+    "2026-12-22": {
+      "first": "BT",
+      "second": null
+    },
+    "2026-12-23": {
+      "first": "MK",
+      "second": null
+    },
+    "2026-12-24": {
+      "first": "SR",
+      "second": null
+    },
+    "2026-12-25": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Rob McIntosh"
+    },
+    "2026-12-28": {
+      "first": "HY",
+      "second": null
+    },
+    "2026-12-29": {
+      "first": "GB",
+      "second": null
+    },
+    "2026-12-30": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2026-12-31": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Rob McIntosh"
     }
   },
   "numOncallRoster": {
