@@ -1,0 +1,10 @@
+# This site is not meant to appear in search results.
+#
+# Every page carries a "noindex" tag. Search engines must be able to fetch a
+# page to see that tag, so the pages themselves are NOT blocked here. Blocking
+# them would leave already-listed pages stuck in the results.
+#
+# Data files cannot carry a tag, so those are blocked from being fetched.
+User-agent: *
+Disallow: /*.json$
+Disallow: /*.ics$
