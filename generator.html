@@ -647,7 +647,7 @@
     </div>
 
     <h1>On-Call Roster Generator</h1>
-    <p class="subtitle">Generate FTE-equitable, leave-aware on-call rosters for Staff Specialists</p>
+    <p class="subtitle">Generate banded, leave-aware on-call rosters for Staff Specialists</p>
 
     <!-- Generation Controls -->
     <div class="controls-section">
@@ -858,7 +858,9 @@
             { code: 'HY', name: 'Helen Yourlo', fte: 0.7, region: 'North', workDays: [3,4,5] },
             { code: 'MK', name: 'Muoi Khou', fte: 0.4, region: 'North', workDays: [2,3], fteSchedule: [{ from: '2026-01-01', fte: 0.6 }, { from: '2026-08-01', fte: 0.4 }] },
             { code: 'RW', name: 'Ron Wai', fte: 0.4, region: 'North', workDays: [1,2] },
-            { code: 'GB', name: 'Greg Barclay', fte: 0.4, region: 'North', workDays: [2,5] }
+            { code: 'GB', name: 'Greg Barclay', fte: 0.4, region: 'North', workDays: [2,5] },
+            // LS: tentative start 1 Feb 2027; on call from 22 Feb 2027; not yet cleared to be 2nd on call with a trainee
+            { code: 'LS', name: 'Luke Scarborough', fte: 1.0, region: 'North', workDays: [1,2,3,4,5], startDate: '2027-02-01', tentative: true, onCallFrom: '2027-02-22', canSuperviseTrainee: false }
         ];
 
         // Trainees and locum populated from data.json (loadDataAndInit IIFE at bottom of script)
@@ -905,12 +907,95 @@
             });
         }
 
+        // ==================== ON-CALL SHARE MODEL ====================
+        // Banded model, agreed Dec 2026, in force from BANDS_FROM:
+        //   band        FTE          weeknights (per month at work)
+        //   floor       0.6 or less  2.5   (alternate 2 and 3; 5 per two months)
+        //   middle      0.7 - 0.8    3.0   (6 per two months)
+        //   full time   0.9 - 1.0    3.5   (alternate 3 and 4; 7 per two months)
+        // - Leave counts: a share is earned only on days at work (and, for a new
+        //   starter, only from their on-call start date).
+        // - The floor is permanent: when the team has more capacity than there
+        //   are weeknights, the spare comes off the middle and full-time bands;
+        //   floor-band staff keep their number.
+        // - If the team is short (leave), everyone scales up together.
+        // - Weekends are per head.
+        // - Fair-share tallies start from zero at BANDS_FROM; earlier history is
+        //   not carried forward.
+        const BANDS_FROM = '2027-01-01';
+        function bandFte(fte) {
+            if (fte <= 0.6 + 1e-9) return 0.6;
+            if (fte <= 0.8 + 1e-9) return 0.8;
+            return 1.0;
+        }
+        function bandMonthlyRate(fte) {
+            const b = bandFte(fte);
+            return b <= 0.6 ? 2.5 : (b <= 0.8 ? 3.0 : 3.5);
+        }
+
+        // Weeknight targets (unrounded) for every person in staffList for a month.
+        function weeknightTargetsForMonth(y, m, staffList) {
+            const start = new Date(y, m, 1), end = new Date(y, m + 1, 0);
+            const nights = getWeekNights(y, m).length || 22;
+            const out = {};
+            if (formatDateKey(end) < BANDS_FROM) {
+                // Pre-band rule: straight FTE share of ~22 weeknights.
+                const w = s => notYetOnCall(s, end) ? 0 : s.fte; // not-yet-started staff carry no share
+                const total = staffList.reduce((sum, s) => sum + w(s), 0);
+                staffList.forEach(s => { out[s.code] = total > 0 ? (w(s) / total) * 22 : 0; });
+                return out;
+            }
+            const nominal = {}, isFloor = {};
+            let S = 0, P = 0;
+            staffList.forEach(s => {
+                const f = fteOn(s, end);
+                const avail = s.isLocum ? 1 : availabilityFraction(s.code, start, end);
+                nominal[s.code] = bandMonthlyRate(f) * avail;
+                isFloor[s.code] = bandFte(f) <= 0.6;
+                S += nominal[s.code];
+                if (isFloor[s.code]) P += nominal[s.code];
+            });
+            if (S <= 0) { staffList.forEach(s => { out[s.code] = 0; }); return out; }
+            if (S > nights && P < nights && S > P) {
+                // Spare capacity: floor band protected, the rest scale down to fit.
+                const k = (nights - P) / (S - P);
+                staffList.forEach(s => { out[s.code] = isFloor[s.code] ? nominal[s.code] : nominal[s.code] * k; });
+            } else {
+                // Short (or exactly matched): everyone scales together.
+                const k = nights / S;
+                staffList.forEach(s => { out[s.code] = nominal[s.code] * k; });
+            }
+            return out;
+        }
+
+        // Weeknight target for one person in the selected month (1 decimal:
+        // 2.5 means alternate 2 and 3; the running tally evens it out).
         function getMonthlyWeekNightTarget(staffCode) {
             const active = getActiveStaff();
-            const totalFTE = active.reduce((sum, s) => sum + s.fte, 0);
-            const person = active.find(s => s.code === staffCode);
-            if (!person) return 0;
-            return Math.round((person.fte / totalFTE) * 22);
+            if (!active.some(s => s.code === staffCode)) return 0;
+            const hasMonth = currentMonth !== null && currentYear !== null;
+            const y = hasMonth ? currentYear : new Date().getFullYear();
+            const m = hasMonth ? currentMonth : new Date().getMonth();
+            const t = weeknightTargetsForMonth(y, m, active)[staffCode] || 0;
+            return formatDateKey(new Date(y, m + 1, 0)) < BANDS_FROM ? Math.round(t) : Math.round(t * 10) / 10;
+        }
+
+        // Effective-dated on-call start. A staff record may carry onCallFrom
+        // (first date they can be rostered on call) or startDate (first day of
+        // work); onCallFrom wins. Before that date they are never assigned, get
+        // no target, and build up no historical fair share.
+        function onCallStartKey(staff) {
+            return (staff && (staff.onCallFrom || staff.startDate)) || null;
+        }
+        function notYetOnCall(staff, date) {
+            const k = onCallStartKey(staff);
+            return !!k && formatDateKey(date) < k;
+        }
+        // Staff flagged canSuperviseTrainee:false (supervisor training not yet
+        // confirmed) are never auto-assigned as 2nd on call behind a trainee.
+        // Admin-side rule only: nothing about it is published to the roster.
+        function canBackTrainee(staff) {
+            return !staff || staff.canSuperviseTrainee !== false;
         }
 
         // Effective-dated FTE: staff may carry an optional fteSchedule
@@ -1418,6 +1503,19 @@
         function availabilityFraction(staffCode, start, end) {
             const totalDays = Math.round((end - start) / 86400000) + 1;
             if (totalDays <= 0) return 1;
+            const person = staffData.find(s => s.code === staffCode);
+            if (person && onCallStartKey(person)) {
+                // Days before the on-call start count as unavailable, so a new
+                // starter is not treated as owing shifts from before they arrived.
+                let away = 0;
+                const day = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+                const last = new Date(end.getFullYear(), end.getMonth(), end.getDate());
+                while (day <= last) {
+                    if (notYetOnCall(person, day) || isOnLeave(staffCode, day)) away++;
+                    day.setDate(day.getDate() + 1);
+                }
+                return Math.max(0, (totalDays - away) / totalDays);
+            }
             const leave = countLeaveDaysInRange(staffCode, start, end);
             return Math.max(0, (totalDays - leave) / totalDays);
         }
@@ -1427,6 +1525,7 @@
             const entries = [];
             for (const [dateKey, rec] of Object.entries(historicalOnCall)) {
                 const d = parseDate(dateKey);
+                if (dateKey < BANDS_FROM) continue; // tallies start from zero with the banded model
                 const dow = d.getDay();
                 if (dow < 1 || dow > 5) continue; // Mon-Fri only
                 const credited = TRAINEE_CODES.includes(rec.first) ? rec.second : rec.first;
@@ -1442,6 +1541,7 @@
             const blocks = [];
             for (const [dateKey, rec] of Object.entries(historicalOnCall)) {
                 const d = parseDate(dateKey);
+                if (dateKey < BANDS_FROM) continue; // tallies start from zero with the banded model
                 const dow = d.getDay();
                 if (dow !== 6 && dow !== 0) continue; // Sat or Sun
                 const sat = dow === 6 ? d : (() => {
@@ -1459,8 +1559,10 @@
             return blocks;
         }
 
-        // Calculate historical weeknight balance across all historical data (leave-aware)
-        // Uses staffData (not getActiveStaff) - only tracks 8 regular staff, not Locum
+        // Running weeknight tally since BANDS_FROM. "Fair" is the sum of each
+        // month's banded targets (so it follows the same rule the generator
+        // allocates by), scaled to the nights actually credited to staff.
+        // Uses staffData (not getActiveStaff): regular staff only, no Locum.
         function getHistoricalWeeknightBalance() {
             const balance = {};
             staffData.forEach(s => { balance[s.code] = { actual: 0, fair: 0, surplus: 0 }; });
@@ -1468,35 +1570,23 @@
             const entries = collectHistoricalWeeknightEntries();
             if (entries.length === 0) return balance;
 
-            // Count actual
-            let staffWeeknights = 0;
+            const creditedByMonth = {};
             entries.forEach(e => {
                 if (e.credited && balance[e.credited]) {
                     balance[e.credited].actual++;
-                    staffWeeknights++;
+                    const mk = e.date.getFullYear() + '-' + e.date.getMonth();
+                    creditedByMonth[mk] = (creditedByMonth[mk] || 0) + 1;
                 }
             });
 
-            const start = entries[0].date;
-            const end = entries[entries.length - 1].date;
-            const entryDates = entries.map(e => e.date);
-
-            // Leave-aware effective FTE over the period (effective-dated so a
-            // mid-history FTE change is judged at the FTE in effect on each date)
-            let totalEffFTE = 0;
-            const effFTE = {};
-            staffData.forEach(s => {
-                effFTE[s.code] = avgFteOverDates(s, entryDates) * availabilityFraction(s.code, start, end);
-                totalEffFTE += effFTE[s.code];
-            });
-
-            staffData.forEach(s => {
-                balance[s.code].fair = totalEffFTE > 0
-                    ? (effFTE[s.code] / totalEffFTE) * staffWeeknights
-                    : 0;
-                balance[s.code].surplus = balance[s.code].actual - balance[s.code].fair;
-            });
-
+            for (const [mk, credited] of Object.entries(creditedByMonth)) {
+                const [y, m] = mk.split('-').map(Number);
+                const targets = weeknightTargetsForMonth(y, m, staffData);
+                const sumT = Object.values(targets).reduce((a, b) => a + b, 0);
+                if (sumT <= 0) continue;
+                staffData.forEach(s => { balance[s.code].fair += (targets[s.code] / sumT) * credited; });
+            }
+            staffData.forEach(s => { balance[s.code].surplus = balance[s.code].actual - balance[s.code].fair; });
             return balance;
         }
 
@@ -1533,7 +1623,7 @@
                 totalEffFTE += effFTE[s.code];
             });
 
-            const alpha = WEEKEND_ALPHA;
+            const alpha = 0; // weekends are per head under the banded model (WEEKEND_ALPHA retired)
             staffData.forEach(s => {
                 const equalShare = totalAvail > 0
                     ? (avail[s.code] / totalAvail) * staffBlocks : 0;
@@ -1658,15 +1748,22 @@
                 // Penalty for repeat day-of-week assignments (avoid identical sequences)
                 const dow = date.getDay();
                 const sameDayCount = dayOfWeekCount(staffCode, dow, currentRoster);
-                priority += sameDayCount * 5;
+                // Only repeats beyond the unavoidable are penalised: someone who
+                // works two days a week must repeat a weekday for a third shift,
+                // and would otherwise be capped below their band target.
+                const workDayCount = (staff && staff.workDays && staff.workDays.length) || 5;
+                const unavoidableRepeats = Math.floor(assigned / workDayCount);
+                priority += Math.max(0, sameDayCount - unavoidableRepeats) * 5;
 
                 return priority;
             }
 
             // Get available staff for weekends
-            function getAvailableForWeekend(satDate) {
+            function getAvailableForWeekend(satDate, withTrainee) {
                 const dateKey = formatDateKey(satDate);
                 return getActiveStaff().filter(s => {
+                    if (notYetOnCall(s, satDate)) return false;
+                    if (withTrainee && !canBackTrainee(s)) return false;
                     // Check leave on Saturday and Sunday
                     if (isOnLeave(s.code, satDate)) return false;
                     const sunDate = new Date(satDate);
@@ -1686,11 +1783,13 @@
             }
 
             // Get available staff for weeknights
-            function getAvailableForWeeknight(date) {
+            function getAvailableForWeeknight(date, withTrainee) {
                 const dateKey = formatDateKey(date);
                 const dow = date.getDay(); // 1=Mon, 2=Tue, etc.
 
                 return getActiveStaff().filter(s => {
+                    if (notYetOnCall(s, date)) return false;
+                    if (withTrainee && !canBackTrainee(s)) return false;
                     // Check leave
                     if (isOnLeave(s.code, date)) return false;
 
@@ -1708,10 +1807,12 @@
             }
 
             // Get fallback staff for weeknights (relax work day constraint if needed)
-            function getFallbackForWeeknight(date) {
+            function getFallbackForWeeknight(date, withTrainee) {
                 const dateKey = formatDateKey(date);
 
                 return getActiveStaff().filter(s => {
+                    if (notYetOnCall(s, date)) return false;
+                    if (withTrainee && !canBackTrainee(s)) return false;
                     // Check leave
                     if (isOnLeave(s.code, date)) return false;
 
@@ -1738,7 +1839,7 @@
                 if (traineeCode) firstCode = traineeCode;
 
                 // Pick SS to fill the remaining slot (1st if no trainee, 2nd if trainee took 1st)
-                const available = getAvailableForWeekend(block.sat);
+                const available = getAvailableForWeekend(block.sat, !!traineeCode);
                 if (available.length === 0) {
                     if (firstCode) {
                         // Trainee covers solo (no SS available — log a warning but assign)
@@ -1776,9 +1877,9 @@
 
                 if (traineeCode) firstCode = traineeCode;
 
-                let available = getAvailableForWeeknight(night);
+                let available = getAvailableForWeeknight(night, !!traineeCode);
                 if (available.length === 0) {
-                    available = getFallbackForWeeknight(night);
+                    available = getFallbackForWeeknight(night, !!traineeCode);
                     if (available.length === 0) {
                         if (firstCode) {
                             // Trainee covers solo
@@ -1971,15 +2072,15 @@
                 // Weeknights this month
                 const tdNights = document.createElement('td');
                 const nightDiff = c.weeknights - target;
-                const nightClass = nightDiff > 0 ? 'color:#dc2626' : nightDiff < 0 ? 'color:#059669' : '';
+                const nightClass = nightDiff >= 1 ? 'color:#dc2626' : nightDiff <= -1 ? 'color:#059669' : '';
                 tdNights.innerHTML = `<span style="${nightClass}">${c.weeknights}</span>`;
                 tr.appendChild(tdNights);
 
                 // Status
                 const tdStatus = document.createElement('td');
-                if (c.weeknights > target) {
+                if (c.weeknights - target >= 1) {
                     tdStatus.innerHTML = '<span style="color:#dc2626;">Over</span>';
-                } else if (c.weeknights < target) {
+                } else if (target - c.weeknights >= 1) {
                     tdStatus.innerHTML = '<span style="color:#059669;">Under</span>';
                 } else {
                     tdStatus.innerHTML = '<span style="color:#666;">On target</span>';
@@ -2110,6 +2211,17 @@
             `;
         }
 
+        // Manual edits: warn (admin tool only) if a consultant not yet cleared to
+        // supervise is placed as 2nd on call behind a trainee.
+        function warnIfCannotBackTrainee(dateKey) {
+            const a = currentRoster[dateKey];
+            if (!a || !TRAINEE_CODES.includes(a.first) || !a.second) return;
+            const ss = staffData.find(s => s.code === a.second);
+            if (ss && !canBackTrainee(ss)) {
+                alert(ss.name + ' is not yet confirmed to supervise a trainee on call (supervisor training outstanding). Please choose another consultant as 2nd on call for ' + dateKey + '.');
+            }
+        }
+
         function setOncallSS(dateKey, ssCode) {
             const a = currentRoster[dateKey] || {};
             const traineeCode = TRAINEE_CODES.includes(a.first) ? a.first : null;
@@ -2121,6 +2233,7 @@
             } else {
                 delete currentRoster[dateKey];
             }
+            warnIfCannotBackTrainee(dateKey);
             renderCalendarView();
             renderEquity(currentMonth, currentYear);
         }
@@ -2136,6 +2249,7 @@
             } else {
                 delete currentRoster[dateKey];
             }
+            warnIfCannotBackTrainee(dateKey);
             renderCalendarView();
             renderEquity(currentMonth, currentYear);
         }
@@ -2663,7 +2777,7 @@ const savedDrafts = ${JSON.stringify(savedDrafts, null, 4)};
             const fmt = (n) => (n > 0 ? `+${n.toFixed(1)}` : n.toFixed(1));
 
             let html = '<div style="font-size:0.8rem; color:#666; margin-bottom:6px;">' +
-                       'Leave-aware · weeknights pure FTE · weekends α=0.3 (mostly equal, slight FTE skew)' +
+                       'Counted from 1 Jan 2027 · leave-aware · weeknights by band (part-time floor kept) · weekends per head' +
                        '</div>';
             html += '<table style="width:100%; font-size:0.85rem; border-collapse:collapse;">';
             html += '<tr style="border-bottom:2px solid #e5e7eb;">' +

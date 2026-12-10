@@ -28,6 +28,7 @@ SHORT_NAMES = {
     "AL": "Angela",
     "GB": "Greg",
     "HY": "Helen",
+    "LS": "Luke",
     "MK": "Muoi",
     "RW": "Ron",
     "SR": "Steph",
