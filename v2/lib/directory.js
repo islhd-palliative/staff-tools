@@ -113,8 +113,12 @@ function surnameOf(name) {
 
 export function buildDirectoryForMonth(staff, trainees, locum, leave, oncallRoster, year, month) {
     const rows = [];
+    const lastDay = new Date(year, month + 1, 0).getDate();
+    const monthEndKey = `${year}-${String(month + 1).padStart(2, '0')}-${String(lastDay).padStart(2, '0')}`;
 
     const ssRows = (staff || [])
+        // Staff with a startDate after this month are not listed yet.
+        .filter(s => !(s.startDate && s.startDate > monthEndKey))
         .filter(s => !isFullyOnLeave(s.code, leave, year, month))
         .map(s => ({
             code: s.code,

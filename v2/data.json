@@ -127,6 +127,25 @@
       "daysPerWeek": 2,
       "excessBalanceWeeks": 25,
       "phone": "0411 256 851"
+    },
+    {
+      "code": "LS",
+      "name": "Luke Scarborough",
+      "fte": 1,
+      "region": "North",
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "daysPerWeek": 5,
+      "excessBalanceWeeks": 0,
+      "startDate": "2027-02-01",
+      "tentative": true,
+      "onCallFrom": "2027-02-22",
+      "canSuperviseTrainee": false
     }
   ],
   "trainees": [
@@ -555,6 +574,14 @@
       "endDate": "2027-04-23",
       "leaveType": "TESL",
       "notes": "APHC/OPCC 2027, Adelaide"
+    },
+    {
+      "staffCode": "LS",
+      "staffName": "Luke Scarborough",
+      "region": "North",
+      "startDate": "2027-05-03",
+      "endDate": "2027-05-07",
+      "leaveType": "Annual Leave"
     }
   ],
   "publicHolidays": {
