@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-15",
   "schemaVersion": 1,
   "staff": [
     {
@@ -2101,6 +2101,138 @@
     },
     "2026-12-31": {
       "first": "BT",
+      "second": null
+    },
+    "2027-01-02": {
+      "first": "GB",
+      "second": null
+    },
+    "2027-01-03": {
+      "first": "GB",
+      "second": null
+    },
+    "2027-01-09": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Stephen Tan",
+      "locumPhone": "0405 000 357"
+    },
+    "2027-01-10": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Stephen Tan",
+      "locumPhone": "0405 000 357"
+    },
+    "2027-01-16": {
+      "first": "AL",
+      "second": null
+    },
+    "2027-01-17": {
+      "first": "AL",
+      "second": null
+    },
+    "2027-01-23": {
+      "first": "RW",
+      "second": null
+    },
+    "2027-01-24": {
+      "first": "RW",
+      "second": null
+    },
+    "2027-01-30": {
+      "first": "MP",
+      "second": "BT"
+    },
+    "2027-01-31": {
+      "first": "MP",
+      "second": "BT"
+    },
+    "2027-01-01": {
+      "first": "SR",
+      "second": null
+    },
+    "2027-01-04": {
+      "first": "RW",
+      "second": null
+    },
+    "2027-01-05": {
+      "first": "MP",
+      "second": "AL"
+    },
+    "2027-01-06": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2027-01-07": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Stephen Tan",
+      "locumPhone": "0405 000 357"
+    },
+    "2027-01-08": {
+      "first": "HY",
+      "second": null
+    },
+    "2027-01-11": {
+      "first": "SR",
+      "second": null
+    },
+    "2027-01-12": {
+      "first": "GB",
+      "second": null
+    },
+    "2027-01-13": {
+      "first": "AL",
+      "second": null
+    },
+    "2027-01-14": {
+      "first": "Locum",
+      "second": null,
+      "locumName": "Stephen Tan",
+      "locumPhone": "0405 000 357"
+    },
+    "2027-01-15": {
+      "first": "BT",
+      "second": null
+    },
+    "2027-01-18": {
+      "first": "RW",
+      "second": null
+    },
+    "2027-01-19": {
+      "first": "GB",
+      "second": null
+    },
+    "2027-01-20": {
+      "first": "BT",
+      "second": null
+    },
+    "2027-01-21": {
+      "first": "MP",
+      "second": "SR"
+    },
+    "2027-01-22": {
+      "first": "HY",
+      "second": null
+    },
+    "2027-01-25": {
+      "first": "Fadz",
+      "second": null
+    },
+    "2027-01-26": {
+      "first": "MK",
+      "second": null
+    },
+    "2027-01-27": {
+      "first": "BT",
+      "second": null
+    },
+    "2027-01-28": {
+      "first": "HY",
+      "second": null
+    },
+    "2027-01-29": {
+      "first": "GB",
       "second": null
     }
   },
