@@ -61,9 +61,12 @@ export const MODELS = [
   },
   {
     id: 'y2027',
-    label: 'Proposed 2027 weekly model (draft)',
-    from: null, // HELD BACK. Set a start date only once Ben has confirmed the 2027 model.
-    // Source: roster_2027_proposed_draft.html, draft of 27 Nov 2026 ("not for circulation").
+    label: '2027 weekly model (provisional)',
+    // Switched on from Mon 1 Feb 2027 per Ben, 17 Dec 2026: Luke's start is tentative for
+    // the first week of February. Luke only appears from his startDate in data.json, so if
+    // his start slips, move that date and he drops out of the cells until then.
+    from: '2027-02-01',
+    // Source: roster_2027_proposed_draft.html, draft of 27 Nov 2026.
     people: {
       BT:   { 1: 'pcu', 3: 'comm', 4: 'pcu', 5: 'twh' },
       GB:   { 2: 'pcu', 5: 'pcu' },

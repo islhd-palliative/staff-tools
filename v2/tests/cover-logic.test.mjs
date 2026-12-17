@@ -114,15 +114,19 @@ t('weekly model outside the holiday period: Tue 8 Dec 2026', () => {
 t('weekly model is leave-aware and applies the Nowra clinic rule', () => {
   const fri = resolveDay('2027-03-19', data);           // Steph on study leave
   assert.equal(names(fri.cells.clinicNowra), 'Fadz');
-  assert.equal(fri.cells.sthHosp.t, 'none');
+  assert.equal(names(fri.cells.sthHosp), 'Luke');       // 2027 model: Luke's Shoalhaven Hospital day
   const tue = resolveDay('2027-03-16', data);
   assert.equal(tue.cells.sthHosp.t, 'none');
 });
 
-t('2027 draft model is held back; registrars still change on 1 Feb', () => {
-  assert.equal(MODELS.find(m => m.id === 'y2027').from, null);
-  assert.equal(modelFor('2027-03-18').id, 'nov2026');
-  const d = resolveDay('2027-03-18', data);
+t('2027 model starts Mon 1 Feb 2027, with Luke and the new registrars', () => {
+  assert.equal(modelFor('2027-01-31').id, 'nov2026');
+  assert.equal(modelFor('2027-02-01').id, 'y2027');
+  const d = resolveDay('2027-03-18', data);            // Thursday
+  assert.equal(d.label, '2027 weekly model (provisional)');
+  assert.equal(names(d.cells.comm), 'Luke');
+  assert.equal(names(d.cells.shh), 'Helen');
+  assert.equal(names(d.cells.twh), 'CNS + Registrar');
   assert.deepEqual(d.regs.twh.map(r => r.name), ['Emily Murray', 'Mian Yang']);
   assert.deepEqual(d.regs.pcu.map(r => r.name), ['Michelle Petersen']);
   assert.equal(d.regs.sthHosp, undefined);
@@ -130,10 +134,16 @@ t('2027 draft model is held back; registrars still change on 1 Feb', () => {
   assert.deepEqual(resolveDay('2027-08-03', data).regs.comm.map(r => r.name), ['Emily Murray']);
 });
 
-t('a held-back model can be switched on by giving it a date', () => {
-  const models = MODELS.map(m => m.id === 'y2027' ? { ...m, from: '2027-02-01' } : m);
-  assert.equal(modelFor('2027-01-31', models).id, 'nov2026');
-  assert.equal(modelFor('2027-02-01', models).id, 'y2027');
+t('if Luke\'s start date slips he is left out until then', () => {
+  const late = { ...data, staff: [{ code: 'LS', name: 'Luke Scarborough', startDate: '2027-02-15' }] };
+  assert.equal(resolveDay('2027-02-04', late).cells.comm.t, 'none');     // Thursday, his community day
+  assert.equal(names(resolveDay('2027-02-04', data).cells.comm), 'Luke');
+  assert.equal(names(resolveDay('2027-02-18', late).cells.comm), 'Luke');
+});
+
+t('a model with no start date is never used', () => {
+  const models = MODELS.map(m => m.id === 'y2027' ? { ...m, from: null } : m);
+  assert.equal(modelFor('2027-03-18', models).id, 'nov2026');
 });
 
 t('dates before any model resolve to unknown, not a guess', () => {
