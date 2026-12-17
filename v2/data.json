@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "schemaVersion": 1,
   "staff": [
     {
@@ -581,6 +581,31 @@
       "region": "North",
       "startDate": "2027-05-03",
       "endDate": "2027-05-07",
+      "leaveType": "Annual Leave"
+    },
+    {
+      "staffCode": "RW",
+      "staffName": "Ron Wai",
+      "region": "North",
+      "startDate": "2026-12-29",
+      "endDate": "2026-12-29",
+      "leaveType": "Annual Leave",
+      "notes": "Clinic patients reallocated"
+    },
+    {
+      "staffCode": "GB",
+      "staffName": "Greg Barclay",
+      "region": "North",
+      "startDate": "2027-04-30",
+      "endDate": "2027-05-04",
+      "leaveType": "Annual Leave"
+    },
+    {
+      "staffCode": "SR",
+      "staffName": "Stephanie Robinson",
+      "region": "South",
+      "startDate": "2028-02-07",
+      "endDate": "2028-03-19",
       "leaveType": "Annual Leave"
     }
   ],
