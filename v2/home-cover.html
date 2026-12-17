@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="google-site-verification" content="KwVrdcSc90Pq8-lCBkzi-AlNuLPGyUwUtGTrSZdl8VY" />
+<title>Staff tools - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="lib/cover.css">
+</head>
+<body>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+<script type="module">
+import { dayView, mondayOf, addDays, dayName, leaveOn } from './lib/cover-logic.js';
+import { esc, todayKey, longDate, weekLabel, loadData, showError, onNewDay, PAGES, footerHtml } from './lib/cover-render.js';
+
+document.getElementById('topbar').innerHTML = PAGES.lab ? '<span class="spacer"></span><span class="lab">LAB</span>' : '';
+let data = null;
+
+function render() {
+  const today = todayKey();
+  const v = dayView(today, data);
+  const early = new Date().getHours() < 8 && v.onCallPrev;
+
+  const oc = early ? `On call until 8 am: <b>${esc(v.onCallPrev.first)}</b>`
+    : v.onCall ? `On call tonight: <b>${esc(v.onCall.first)}</b>${v.onCall.second ? ' (second: ' + esc(v.onCall.second) + ')' : ''}`
+    : 'On call tonight: not yet rostered';
+  const where = v.ph ? `Public holiday: ${esc(v.ph)}` : v.weekend ? 'Weekend. On-call cover only.'
+    : v.hasSites ? 'Where everyone is, site by site' : 'No site roster held for today';
+  const away = v.leave.length ? `Away today: <b>${v.leave.map(esc).join(', ')}</b>` : 'Nobody away today';
+
+  // next leave to start after today
+  const nextLv = (data.leave || []).filter(l => l.startDate > today && l.leaveType !== 'Unavailable')
+    .sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
+  const nextName = nextLv ? (leaveOn(nextLv.startDate, { leave: [nextLv] })[0] || {}).name : null;
+  const d = (k) => { const [y, m, dd] = k.split('-').map(Number); return `${dd} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m - 1]}`; };
+
+  const card = (cls, href, title, sub, live) =>
+    `<a class="hubcard ${cls}" href="${href}"><div class="t">${title}<span>→</span></div><div class="s">${sub}</div><div class="live">${live}</div></a>`;
+
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div><span class="tag">Staff tools</span><h1>ISLHD Palliative Care</h1><div class="sub">${longDate(today)}</div></div></div></header>
+    <div class="body">
+      <div class="hub">
+        ${card('h-today', PAGES.today, 'Today', 'On call, leave and where everyone is', where)}
+        ${card('h-oncall', PAGES.oncall, 'On call', 'The after-hours roster, month by month', oc)}
+        ${card('h-roster', PAGES.roster, 'Roster', 'Who is at each site, by week and month', 'This week: <b>' + weekLabel(mondayOf(today)) + '</b>')}
+        ${card('h-leave', PAGES.leave, 'Leave', 'Who is away, and when leave is free', away + (nextName ? ` · next: <b>${esc(nextName)}</b> from ${d(nextLv.startDate)}` : ''))}
+      </div>
+      <div class="hubfoot">
+        <span>Feedback to <a href="mailto:benjamin.thomas@health.nsw.gov.au">Benjamin Thomas</a></span>
+        <a href="${PAGES.admin}">Admin: roster generator, leave summary, workforce planning →</a>
+      </div>
+    </div>
+    ${footerHtml(data, 'home')}`;
+}
+
+loadData().then(dd => { data = dd; render(); onNewDay(render); })
+  .catch(e => { showError(e.message); console.error(e); });
+</script>
+</body>
+</html>

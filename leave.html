@@ -1,1793 +1,340 @@
 <!DOCTYPE html>
+<!-- GENERATED from v2/leave-cover.html by scripts/build_cover_pages.py. Edit that file, not this one. -->
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex, nofollow, noarchive">
-    <title>Staff Specialist Leave Calendar - ISLHD Palliative Care</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #f5f5f5;
-            padding: 16px;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        h1 {
-            color: #1a365d;
-            font-size: 1.5rem;
-            margin-bottom: 8px;
-        }
-
-        .subtitle {
-            color: #666;
-            font-size: 0.9rem;
-            margin-bottom: 16px;
-        }
-
-        /* Legacy single-row controls (kept for backward compat; no longer used) */
-        .controls {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 16px;
-            align-items: center;
-        }
-
-        .control-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        /* New grouped toolbar — Option A */
-        .toolbar {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-bottom: 16px;
-        }
-        .toolbar-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        .toolbar-group {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-            padding: 8px 12px;
-            border: 1px solid #e5e7eb;
-            border-radius: 8px;
-            background: #fafafa;
-            flex: 1 1 auto;
-            min-width: 0;
-        }
-        .toolbar-group-label {
-            font-size: 0.7rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            color: #6b7280;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        .toolbar-group-buttons {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            align-items: center;
-        }
-        /* Administration group gets a warning treatment so it reads "writes, careful" */
-        .toolbar-group.admin {
-            background: #fef3c7;
-            border-color: #fcd34d;
-        }
-        .toolbar-group.admin .toolbar-group-label {
-            color: #92400e;
-        }
-        /* Links group is airier — less visual weight for external stuff */
-        .toolbar-group.links {
-            background: white;
-            border-style: dashed;
-        }
-        .toolbar-group.links .toolbar-group-buttons {
-            gap: 6px;
-        }
-        .toolbar-group.links a {
-            font-size: 0.85rem !important;
-            padding: 6px 10px !important;
-        }
-
-        label {
-            font-weight: 500;
-            color: #333;
-            font-size: 0.9rem;
-        }
-
-        select, button {
-            padding: 8px 12px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            background: white;
-        }
-
-        button {
-            background: #2563eb;
-            color: white;
-            border: none;
-            cursor: pointer;
-            font-weight: 500;
-        }
-
-        button:hover {
-            background: #1d4ed8;
-        }
-
-        button.btn-green {
-            background: #16a34a;
-        }
-
-        button.btn-green:hover {
-            background: #15803d;
-        }
-
-        button.btn-red {
-            background: #dc2626;
-        }
-
-        button.btn-red:hover {
-            background: #b91c1c;
-        }
-
-        button.btn-amber {
-            background: #f59e0b;
-        }
-
-        button.btn-amber:hover {
-            background: #d97706;
-        }
-
-        button.btn-outline {
-            background: white;
-            color: #333;
-            border: 1px solid #ccc;
-        }
-
-        button.btn-outline:hover {
-            background: #f3f4f6;
-        }
-
-        .nav-links {
-            margin-bottom: 16px;
-        }
-
-        .nav-links a {
-            color: #2563eb;
-            text-decoration: none;
-            font-size: 0.9rem;
-        }
-
-        .nav-links a:hover {
-            text-decoration: underline;
-        }
-
-        .legend {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            margin-bottom: 16px;
-            padding: 12px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
-
-        .legend-item {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.85rem;
-        }
-
-        .legend-color {
-            width: 20px;
-            height: 20px;
-            border-radius: 4px;
-            border: 1px solid #ddd;
-        }
-
-        .calendar-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 16px;
-        }
-
-        .month-card {
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            overflow: hidden;
-        }
-
-        .month-header {
-            background: #1e40af;
-            color: white;
-            padding: 12px;
-            font-weight: 600;
-            text-align: center;
-        }
-
-        .month-grid {
-            display: grid;
-            grid-template-columns: repeat(7, minmax(0, 1fr));
-            gap: 1px;
-            background: #e5e7eb;
-            padding: 1px;
-        }
-
-        .day-header {
-            background: #f3f4f6;
-            padding: 6px 2px;
-            text-align: center;
-            font-size: 0.75rem;
-            font-weight: 600;
-            color: #666;
-        }
-
-        .day-cell {
-            background: white;
-            min-height: 60px;
-            padding: 4px;
-            font-size: 0.75rem;
-            position: relative;
-        }
-
-        .day-cell.empty {
-            background: #fafafa;
-        }
-
-        .day-cell.weekend {
-            background: #f9fafb;
-        }
-
-        .day-number {
-            font-weight: 600;
-            color: #333;
-            margin-bottom: 2px;
-        }
-
-        .day-cell.weekend .day-number {
-            color: #999;
-        }
-
-        .day-cell.public-holiday {
-            background: #fce7f3;
-        }
-
-        .day-cell.public-holiday .day-number {
-            color: #be185d;
-        }
-
-        .leave-tag {
-            display: block;
-            padding: 2px 4px;
-            border-radius: 3px;
-            font-size: 0.65rem;
-            margin-top: 1px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-
-        .leave-tag.annual { background: #dbeafe; color: #1e40af; }
-        .leave-tag.lsl { background: #e9d5ff; color: #6b21a8; }
-        .leave-tag.tesl { background: #fef3c7; color: #92400e; }
-        .leave-tag.unavailable { background: #e5e7eb; color: #374151; }
-        .leave-tag.highlight { background: #fbbf24; color: #000; font-weight: 600; }
-
-        .availability-indicator {
-            position: absolute;
-            top: 2px;
-            right: 2px;
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-        }
-
-        .availability-indicator.available { background: #22c55e; }
-        .availability-indicator.limited { background: #f59e0b; }
-        .availability-indicator.full { background: #ef4444; }
-
-        .status-panel {
-            background: white;
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 16px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-        }
-
-        .status-panel h3 {
-            font-size: 1rem;
-            margin-bottom: 12px;
-            color: #1a365d;
-        }
-
-        .upcoming-leave {
-            display: grid;
-            gap: 8px;
-        }
-
-        .leave-item {
-            display: flex;
-            justify-content: space-between;
-            padding: 8px 12px;
-            background: #f8fafc;
-            border-radius: 6px;
-            border-left: 4px solid #2563eb;
-        }
-
-        .leave-item.lsl { border-left-color: #7c3aed; }
-        .leave-item.tesl { border-left-color: #d97706; }
-        .leave-item.unavailable { border-left-color: #6b7280; background: #f3f4f6; }
-
-        .leave-item-name { font-weight: 500; }
-        .leave-item-dates { color: #666; font-size: 0.85rem; }
-        .leave-item-type {
-            font-size: 0.75rem;
-            padding: 2px 8px;
-            border-radius: 12px;
-            background: #e5e7eb;
-        }
-
-        .region-tabs {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 16px;
-        }
-
-        .region-tab {
-            padding: 8px 16px;
-            border: 2px solid #e5e7eb;
-            border-radius: 6px;
-            background: white;
-            cursor: pointer;
-            font-weight: 500;
-        }
-
-        .region-tab.active {
-            border-color: #2563eb;
-            background: #eff6ff;
-            color: #2563eb;
-        }
-
-        .rules-info {
-            font-size: 0.8rem;
-            color: #666;
-            padding: 8px 12px;
-            background: #f0f9ff;
-            border-radius: 6px;
-            margin-bottom: 16px;
-        }
-
-        .day-cell.highlight-available {
-            background: #dcfce7 !important;
-            box-shadow: inset 0 0 0 2px #22c55e;
-        }
-
-        .day-cell.highlight-restricted {
-            background: #fee2e2 !important;
-            box-shadow: inset 0 0 0 2px #ef4444;
-        }
-
-        .day-cell.highlight-limited {
-            background: #fef3c7 !important;
-            box-shadow: inset 0 0 0 2px #f59e0b;
-        }
-
-        .day-cell.dimmed {
-            opacity: 0.3;
-        }
-
-        .last-updated {
-            font-size: 0.8rem;
-            color: #666;
-            margin-bottom: 16px;
-        }
-
-        .type-filter {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-bottom: 16px;
-        }
-
-        .type-filter-btn {
-            padding: 6px 12px;
-            border: 2px solid #e5e7eb;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            background: white;
-            color: #374151;
-            cursor: pointer;
-            transition: all 0.15s;
-        }
-
-        .type-filter-btn:hover {
-            border-color: #9ca3af;
-        }
-
-        .type-filter-btn.active {
-            border-color: #2563eb;
-            background: #eff6ff;
-            color: #1d4ed8;
-        }
-
-        .type-filter-btn.annual.active {
-            border-color: #3b82f6;
-            background: #dbeafe;
-            color: #1e40af;
-        }
-
-        .type-filter-btn.lsl.active {
-            border-color: #a855f7;
-            background: #e9d5ff;
-            color: #7e22ce;
-        }
-
-        .type-filter-btn.tesl.active {
-            border-color: #f59e0b;
-            background: #fef3c7;
-            color: #b45309;
-        }
-
-        /* Add leave & manage entries */
-        .btn-add-leave {
-            padding: 8px 14px;
-            background: #059669;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-        .btn-add-leave:hover { background: #047857; }
-
-        .btn-manage {
-            padding: 8px 12px;
-            background: #f3f4f6;
-            color: #374151;
-            border: 1px solid #d1d5db;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-        .btn-manage:hover { background: #e5e7eb; }
-        .btn-manage.active {
-            background: #1e40af;
-            color: white;
-            border-color: #1e40af;
-        }
-
-        /* Manage panel */
-        .manage-panel {
-            display: none;
-            background: white;
-            border: 1px solid #e5e7eb;
-            border-radius: 8px;
-            padding: 16px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
-        }
-        .manage-panel.visible { display: block; }
-        .manage-panel h3 {
-            margin: 0 0 12px 0;
-            font-size: 1.05rem;
-            color: #111827;
-        }
-        .manage-panel .manage-hint {
-            font-size: 0.85rem;
-            color: #6b7280;
-            margin-bottom: 12px;
-        }
-        .manage-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.85rem;
-        }
-        .manage-table th,
-        .manage-table td {
-            text-align: left;
-            padding: 8px 10px;
-            border-bottom: 1px solid #f3f4f6;
-        }
-        .manage-table th {
-            background: #f9fafb;
-            font-weight: 600;
-            color: #374151;
-            position: sticky;
-            top: 0;
-        }
-        .manage-table tbody tr:hover { background: #f9fafb; }
-        .manage-actions { white-space: nowrap; }
-        .manage-actions button {
-            padding: 4px 8px;
-            margin-right: 4px;
-            border: 1px solid #d1d5db;
-            border-radius: 4px;
-            background: white;
-            cursor: pointer;
-            font-size: 0.8rem;
-        }
-        .manage-actions button:hover { background: #f3f4f6; }
-        .manage-actions button.btn-delete { color: #b91c1c; border-color: #fecaca; }
-        .manage-actions button.btn-delete:hover { background: #fee2e2; }
-        .manage-table-wrap {
-            max-height: 420px;
-            overflow-y: auto;
-            border: 1px solid #f3f4f6;
-            border-radius: 6px;
-        }
-
-        /* Modal */
-        .leave-modal-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.4);
-            z-index: 9998;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        .leave-modal-overlay.visible { display: flex; }
-        .leave-modal {
-            background: white;
-            border-radius: 10px;
-            padding: 24px;
-            max-width: 480px;
-            width: 100%;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            z-index: 9999;
-            max-height: 90vh;
-            overflow-y: auto;
-        }
-        .leave-modal h2 {
-            margin: 0 0 4px 0;
-            font-size: 1.25rem;
-            color: #111827;
-        }
-        .leave-modal .modal-subtitle {
-            font-size: 0.85rem;
-            color: #6b7280;
-            margin-bottom: 18px;
-        }
-        .leave-modal label {
-            display: block;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #374151;
-            margin: 12px 0 4px 0;
-        }
-        .leave-modal input,
-        .leave-modal select,
-        .leave-modal textarea {
-            width: 100%;
-            padding: 8px 10px;
-            border: 1px solid #d1d5db;
-            border-radius: 6px;
-            font-size: 0.95rem;
-            font-family: inherit;
-            box-sizing: border-box;
-        }
-        .leave-modal textarea { resize: vertical; min-height: 60px; }
-        .leave-modal .date-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 10px;
-        }
-        .leave-modal .modal-actions {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 8px;
-            margin-top: 20px;
-        }
-        .leave-modal .modal-actions-right {
-            display: flex;
-            gap: 8px;
-        }
-        .leave-modal .btn-save {
-            padding: 10px 18px;
-            background: #059669;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-            font-weight: 600;
-            font-size: 0.95rem;
-        }
-        .leave-modal .btn-save:hover { background: #047857; }
-        .leave-modal .btn-save:disabled {
-            background: #9ca3af;
-            cursor: wait;
-        }
-        .leave-modal .btn-cancel {
-            padding: 10px 18px;
-            background: white;
-            color: #374151;
-            border: 1px solid #d1d5db;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.95rem;
-        }
-        .leave-modal .btn-cancel:hover { background: #f3f4f6; }
-        .leave-modal .btn-delete-modal {
-            padding: 10px 14px;
-            background: white;
-            color: #b91c1c;
-            border: 1px solid #fecaca;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.9rem;
-        }
-        .leave-modal .btn-delete-modal:hover { background: #fee2e2; }
-        .leave-modal .modal-error {
-            color: #b91c1c;
-            font-size: 0.85rem;
-            margin-top: 10px;
-            display: none;
-        }
-        .leave-modal .modal-error.visible { display: block; }
-
-        @media (max-width: 600px) {
-            body { padding: 8px; }
-            h1 { font-size: 1.2rem; }
-            .controls { flex-direction: column; align-items: stretch; }
-            .toolbar-row { flex-direction: column; }
-            .toolbar-group { width: 100%; }
-            .type-filter { justify-content: center; }
-            .calendar-container { grid-template-columns: 1fr; }
-            .day-cell { min-height: 50px; }
-            .leave-tag { font-size: 0.6rem; }
-            .leave-modal .date-row { grid-template-columns: 1fr; }
-            .manage-table th:nth-child(4),
-            .manage-table td:nth-child(4) { display: none; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Leave - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="v2/lib/cover.css">
 </head>
 <body>
-    <div class="nav-links">
-        <a href="index.html">&larr; Back to Home</a>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+
+<div class="modal-bg" id="modal"><form class="modal" id="leaveForm">
+  <div class="mh2" id="mTitle">Add leave</div>
+  <div class="mb">
+    <div class="stamp" id="mSub"></div>
+    <div><label for="mWho">Staff member</label><select id="mWho" required></select></div>
+    <div class="two"><div><label for="mStart">Start date</label><input type="date" id="mStart" required></div><div><label for="mEnd">End date</label><input type="date" id="mEnd" required></div></div>
+    <div><label for="mType">Leave type</label><select id="mType" required><option value="Annual Leave">Annual Leave</option><option value="Long Service Leave">Long Service Leave</option><option value="TESL">TESL (Study Leave)</option><option value="Unavailable">Unavailable</option></select></div>
+    <div><label for="mNotes">Notes (optional)</label><input type="text" id="mNotes" placeholder="e.g. EAPC Conference"></div>
+    <div class="err" id="mErr" style="display:none;margin:0"></div>
+    <div class="acts"><button type="button" class="btn danger" id="mDelete" style="margin-right:auto;display:none">Delete</button><button type="button" class="btn quiet" data-close>Cancel</button><button type="submit" class="btn solid" id="mSave">Save and publish</button></div>
+  </div>
+</form></div>
+
+<script>window.COVER_PAGES = { today: 'today.html', roster: 'roster.html', oncall: 'oncall.html', leave: 'leave.html', home: 'index.html', admin: 'admin.html', print: 'print-roster.html', lab: false, classic: { today: 'today-classic.html', roster: 'roster-classic.html', oncall: 'oncall-classic.html', leave: 'leave-classic.html', home: 'index-classic.html' } };</script>
+<script type="module">
+import { addDays, dowOf, parseKey, toKey } from './v2/lib/cover-logic.js';
+import { FIRST_NAMES, INITIALS } from './v2/lib/cover-data.js';
+import { entryKey, validate, makeEntry, applySave, applyDelete, fetchFresh, publish } from './v2/lib/leave-edit.js';
+import { esc, todayKey, loadData, showError, topbar, onNewDay, footerHtml, MONTHS } from './v2/lib/cover-render.js';
+
+const SARA = 'https://sara.health.nsw.gov.au/customerportal?id=sc_cat_item&sys_id=160620bbdb9b6700b0d6bd16f49619cd';
+const ICS = 'https://islhd-palliative.github.io/staff-tools/leave.ics';
+const MON3 = MONTHS.map(m => m.slice(0, 3));
+const DOW3 = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+document.getElementById('topbar').innerHTML = topbar('leave');
+let data = null;
+const state = { who: 'all', view: 'cal', span: 6, hl: false, manage: false, pm: null, sel: null };
+
+const first = (code, full) => FIRST_NAMES[code] || (full || code).split(' ')[0];
+const ini = (code, full) => INITIALS[first(code, full)] || code;
+// One colour per person: cool shades in the north, warm in the south. Red is kept for "full" and today.
+const PCOL = { BT: '#1d4ed8', AL: '#6d3fc0', GB: '#0e7490', HY: '#0f7b52', MK: '#0284c7', RW: '#4d7c0f', LS: '#002664', SR: '#c2570c', Fadz: '#a3266f' };
+const pc = (code) => `style="--c:${PCOL[code] || '#475569'}"`;
+const typeCls = (t) => /Long Service/.test(t) ? 't-lsl' : /TESL/.test(t) ? 't-tesl' : /Unavailable/.test(t) ? 't-unavail' : 't-annual';
+const typeName = (t) => /Long Service/.test(t) ? 'Long service leave' : /TESL/.test(t) ? 'Study leave (TESL)' : /Unavailable/.test(t) ? 'Unavailable' : 'Annual leave';
+const typeShort = (t) => /Long Service/.test(t) ? 'LSL' : /TESL/.test(t) ? 'Study' : /Unavailable/.test(t) ? 'Unavail' : 'Leave';
+const sd = (k) => { const d = parseKey(k); return `${d.getDate()} ${MON3[d.getMonth()]}`; };
+const range = (l) => l.startDate === l.endDate ? sd(l.startDate) : `${sd(l.startDate)} – ${sd(l.endDate)}`;
+const regionOf = (code) => (data.staff.find(s => s.code === code) || {}).region;
+
+function matches(l) {
+  if (state.who === 'all') return true;
+  if (state.who === 'north') return l.region === 'North';
+  if (state.who === 'south') return l.region === 'South';
+  return l.staffCode === state.who;
+}
+const matches2 = (s) => state.who === 'all' || (state.who === 'north' && s.region === 'North') || (state.who === 'south' && s.region === 'South') || s.code === state.who;
+const surname = (s) => s.name.split(' ').pop();
+const byRegion = () => ['North', 'South'].flatMap(r => data.staff.filter(s => s.region === r).sort((a, b) => surname(a).localeCompare(surname(b))));
+// Last month the calendar reaches: December next year, or later if leave is booked beyond it.
+const lastMonth = () => { const y = new Date().getFullYear() + 1; const far = data.leave.reduce((m, l) => l.endDate > m ? l.endDate : m, ''); return Math.max(y * 12 + 11, far ? +far.slice(0, 4) * 12 + (+far.slice(5, 7) - 1) : 0); };
+const onDay = (k) => data.leave.filter(l => l.startDate <= k && k <= l.endDate);
+
+// Same rule as the current page: one away at a time in each region.
+function avail(k) {
+  const dow = dowOf(k);
+  if (dow === 0 || dow === 6 || data.publicHolidays[k]) return null;
+  const all = onDay(k);
+  const full = (r, skip) => all.some(l => l.region === r && l.staffCode !== skip);
+  const w = state.who;
+  if (w === 'north' || w === 'south') return full(w === 'north' ? 'North' : 'South') ? 'full' : 'free';
+  if (w !== 'all') {
+    if (all.some(l => l.staffCode === w)) return 'booked';
+    return full(regionOf(w), w) ? 'full' : 'free';
+  }
+  const n = full('North'), s = full('South');
+  return n && s ? 'full' : n || s ? 'limited' : 'free';
+}
+const AVWORD = { free: 'Free', limited: 'One region free', full: 'Full', booked: 'Already booked' };
+
+function monthCells(y, m) {
+  const out = [];
+  const days = new Date(y, m + 1, 0).getDate();
+  for (let d = 1; d <= days; d++) {
+    const k = toKey(new Date(y, m, d)), dow = dowOf(k);
+    if (dow >= 1 && dow <= 5) out.push({ k, d, dow });
+  }
+  return out;
+}
+
+function deskMonth(y, m, today) {
+  const cells = monthCells(y, m);
+  const person = !['all', 'north', 'south'].includes(state.who);
+  let h = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].map(x => `<div class="dow">${x}</div>`).join('');
+  for (let i = 1; i < cells[0].dow; i++) h += '<div class="mday pad"></div>';
+  for (const c of cells) {
+    const ph = data.publicHolidays[c.k], a = avail(c.k);
+    const lv = onDay(c.k).filter(matches);
+    const chips = lv.map(l => `<span class="chip p ${typeCls(l.leaveType)}" ${pc(l.staffCode)} title="${esc(first(l.staffCode, l.staffName))}: ${esc(typeName(l.leaveType))}${l.notes ? ': ' + esc(l.notes) : ''}">${esc(person ? typeShort(l.leaveType) : ini(l.staffCode, l.staffName))}</span>`).join('');
+    const cls = ['mday', ph ? 'off' : '', c.k === today ? 'today' : '', a === 'free' ? 'can' : a ? 'cant' : ''].join(' ');
+    h += `<div class="${cls}"><div class="d">${c.d}${a ? `<i class="av ${a}" title="${AVWORD[a]}"></i>` : ''}</div>` +
+      (ph ? `<div class="phn" title="${esc(ph)}">Public holiday</div>` : '') + `<div class="chips">${chips}</div></div>`;
+  }
+  return `<div class="week"><div class="view-label">${MONTHS[m]} ${y}</div><div class="month">${h}</div></div>`;
+}
+
+// By-person view: one row each, one thin column per weekday, six months to a block.
+function timeline(startIdx, nMonths, today) {
+  let out = '';
+  for (let b = 0; b < nMonths; b += 6) {
+    const ms = [];
+    for (let i = b; i < Math.min(b + 6, nMonths); i++) { const idx = startIdx + i; if (idx > lastMonth()) break; ms.push({ y: Math.floor(idx / 12), m: idx % 12, cells: monthCells(Math.floor(idx / 12), idx % 12) }); }
+    if (!ms.length) break;
+    const days = ms.flatMap(x => x.cells.map((c, i) => ({ ...c, m1: i === 0 })));
+    const head = `<div class="tlrow tlhead"><div class="tlname"></div><div class="tlcells">${ms.map(x => `<div class="tlm" style="flex:${x.cells.length}">${MONTHS[x.m]} ${x.y}</div>`).join('')}</div></div>`;
+    const cellCls = (c) => `tlc${c.m1 ? ' m1' : c.dow === 1 ? ' mon' : ''}${c.k === today ? ' now' : ''}${data.publicHolidays[c.k] ? ' ph' : ''}`;
+    const row = (s) => `<div class="tlrow"><div class="tlname"><i class="pdot" ${pc(s.code)}></i>${esc(first(s.code, s.name))}</div><div class="tlcells">${days.map(c => {
+      const l = data.leave.find(l => l.staffCode === s.code && l.startDate <= c.k && c.k <= l.endDate);
+      return `<i class="${cellCls(c)}${l ? ' p ' + typeCls(l.leaveType) : ''}" ${pc(s.code)} title="${sd(c.k)}${l ? ': ' + esc(first(s.code, s.name)) + ', ' + esc(typeName(l.leaveType)) + (l.notes ? ' (' + esc(l.notes) + ')' : '') : ''}"></i>`;
+    }).join('')}</div></div>`;
+    const sum = (r) => `<div class="tlrow tlsum"><div class="tlname">${r} free?</div><div class="tlcells">${days.map(c => {
+      const ph = data.publicHolidays[c.k], full = onDay(c.k).some(l => l.region === r);
+      return `<i class="${cellCls(c)}${ph ? '' : full ? ' full' : ' free'}" title="${sd(c.k)}: ${ph ? esc(ph) : r + (full ? ' full' : ' free')}"></i>`;
+    }).join('')}</div></div>`;
+    const grp = (r) => (state.who === 'south' && r === 'North') || (state.who === 'north' && r === 'South') ? '' :
+      `<div class="tlgrp">${r}</div>` + data.staff.filter(s => s.region === r && (['all', 'north', 'south'].includes(state.who) || s.code === state.who))
+        .sort((a, b) => a.name.split(' ').pop().localeCompare(b.name.split(' ').pop())).map(row).join('') + sum(r);
+    out += `<div class="tl">${head}${grp('North')}${grp('South')}</div>`;
+  }
+  return out;
+}
+
+function phoneMonth(y, m, today) {
+  const cells = monthCells(y, m);
+  let h = ['M', 'T', 'W', 'T', 'F'].map(x => `<div class="mh">${x}</div>`).join('');
+  for (let i = 1; i < cells[0].dow; i++) h += '<div class="mc pad"></div>';
+  for (const c of cells) {
+    const ph = data.publicHolidays[c.k], a = avail(c.k);
+    const lv = onDay(c.k).filter(matches);
+    const cls = ['mc', ph ? 'off' : '', c.k === today ? 'today' : '', c.k === state.sel ? 'sel' : '', a === 'free' ? 'can' : a ? 'cant' : ''].join(' ');
+    h += `<button class="${cls}" data-day="${c.k}"><span class="n">${c.d}</span>` +
+      (ph ? '<div class="phs">Holiday</div>' : `<div class="bars">${lv.map(l => `<i class="p ${typeCls(l.leaveType)}" ${pc(l.staffCode)}></i>`).join('')}</div>${a ? `<i class="av ${a}"></i>` : ''}`) + '</button>';
+  }
+  return `<div class="mcal">${h}</div>`;
+}
+
+function dayPanel(k) {
+  const d = parseKey(k), ph = data.publicHolidays[k], lv = onDay(k);
+  const rows = lv.map(l => `<div class="pl row-leave"><div class="l"><div><div class="t">${esc(first(l.staffCode, l.staffName))}</div><div class="s">${esc(typeName(l.leaveType))} · ${range(l)}${l.notes ? ' · ' + esc(l.notes) : ''}</div></div></div></div>`).join('');
+  const all = onDay(k), nf = all.some(l => l.region === 'North'), sf = all.some(l => l.region === 'South');
+  const line = ph ? `Public holiday: <b>${esc(ph)}</b>` : `North: <b>${nf ? 'full' : 'free'}</b> · South: <b>${sf ? 'full' : 'free'}</b>`;
+  return `<div class="paneltitle">${DOW3[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]}</div>
+    <div class="plist">${rows || '<div class="pl"><div class="nocons">Nobody away</div></div>'}<div class="pl quietline">${line}</div></div>`;
+}
+
+function render() {
+  const today = todayKey();
+  const now = parseKey(today);
+  const whoName = state.who === 'all' ? null : state.who === 'north' ? 'North' : state.who === 'south' ? 'South' : first(state.who);
+  const person = !['all', 'north', 'south'].includes(state.who);
+
+  const opt = (v, t) => `<option value="${v}"${state.who === v ? ' selected' : ''}>${esc(t)}</option>`;
+  const grp = (r) => data.staff.filter(s => s.region === r).sort((a, b) => a.name.split(' ').pop().localeCompare(b.name.split(' ').pop())).map(s => opt(s.code, s.name)).join('');
+  const select = (id, cls) => `<select id="${id}" class="${cls}" aria-label="Show leave for">${opt('all', 'Everyone')}${opt('north', 'North only')}${opt('south', 'South only')}<optgroup label="North">${grp('North')}</optgroup><optgroup label="South">${grp('South')}</optgroup></select>`;
+  const spanBtn = (n, t) => `<button data-span="${n}"${state.span === n ? ' class="cur"' : ''}>${t}</button>`;
+
+  const awayNow = onDay(today).filter(l => l.leaveType !== 'Unavailable');
+  const lvNow = awayNow.length ? awayNow.map(l => `<span class="lv p" ${pc(l.staffCode)}>${esc(first(l.staffCode, l.staffName))}</span>`).join('') : '<span class="stamp">Nobody on leave</span>';
+  const back = awayNow.map(l => `${esc(first(l.staffCode, l.staffName))} back ${sd(nextWorkday(l.endDate))}`).join(' · ');
+  const upcoming = data.leave.filter(l => l.startDate > today && matches(l)).sort((a, b) => a.startDate.localeCompare(b.startDate));
+  const upList = (n) => upcoming.slice(0, n).map(l => `<li><span><span class="w">${esc(first(l.staffCode, l.staffName))}</span> <span class="chip ${typeCls(l.leaveType)}">${esc(typeName(l.leaveType))}</span></span><span class="when">${range(l)}</span></li>`).join('') || '<li><span class="stamp">Nothing booked</span></li>';
+
+  const count = state.span === 0 ? 60 : state.span;
+  let months = '';
+  for (let i = 0; i < count; i++) {
+    const idx = now.getFullYear() * 12 + now.getMonth() + i;
+    if (idx > lastMonth()) break;
+    months += deskMonth(Math.floor(idx / 12), idx % 12, today);
+  }
+
+  if (state.pm == null) state.pm = now.getFullYear() * 12 + now.getMonth();
+  if (!state.sel) state.sel = dowOf(today) % 6 === 0 ? addDays(today, dowOf(today) === 6 ? 2 : 1) : today;
+  const py = Math.floor(state.pm / 12), pmo = state.pm % 12;
+
+  const key = `<div class="legend" style="margin-top:6px">
+      ${state.view === 'cal' ? byRegion().filter(matches2).map(s => `<span class="k"><span class="chip p t-annual" ${pc(s.code)}>${esc(ini(s.code, s.name))}</span> ${esc(first(s.code, s.name))}</span>`).join('') + '</div><div class="legend" style="margin-top:8px">' : ''}
+      <span class="k"><span class="chip p t-annual" style="--c:#475569">AB</span> Annual leave</span>
+      <span class="k"><span class="chip p t-tesl" style="--c:#475569">AB</span> Study leave (TESL)</span>
+      <span class="k"><span class="chip p t-lsl" style="--c:#475569">AB</span> Long service</span>
+      <span class="k"><span class="chip t-unavail">AB</span> Unavailable</span>
+      <span class="k"><i class="av free"></i> Leave is free</span>
+      ${person ? '<span class="k"><i class="av booked"></i> Already booked</span>' : '<span class="k"><i class="av limited"></i> One region free</span>'}
+      <span class="k"><i class="av full"></i> Full</span>
+    </div>`;
+  const hlLabel = person ? `Show days ${esc(whoName)} could take` : 'Show free days';
+  const startIdx = now.getFullYear() * 12 + now.getMonth();
+  const tools = `<button class="btn${state.view === 'cal' ? ' on' : ''}" data-view="cal">Calendar</button><button class="btn${state.view === 'people' ? ' on' : ''}" data-view="people">By person</button><span style="width:10px"></span><button class="btn${state.hl ? ' on' : ''}" data-hl>${hlLabel}</button>`;
+  const links = `<a class="btn" href="${SARA}" target="_blank" rel="noopener">Apply for leave →</a><button class="btn quiet" data-ics>Add to my calendar</button>`;
+
+  const manage = state.manage ? `<table class="manage" style="margin-top:12px"><thead><tr><th>Who</th><th>Dates</th><th>Type</th><th>Note</th><th></th></tr></thead><tbody>${
+    data.leave.filter(matches).sort((a, b) => b.startDate.localeCompare(a.startDate)).map(l =>
+      `<tr><td><b>${esc(l.staffName)}</b></td><td>${range(l)} ${parseKey(l.endDate).getFullYear()}</td><td>${esc(typeName(l.leaveType))}</td><td>${esc(l.notes || '')}</td><td><button class="btn quiet" data-edit="${esc(entryKey(l))}">Edit</button> <button class="btn danger" data-del="${esc(entryKey(l))}">Delete</button></td></tr>`).join('')
+      || '<tr><td colspan="5">No leave entries to show.</td></tr>'}</tbody></table>` : '';
+
+  document.title = 'Leave - ISLHD Palliative Care';
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div><span class="tag">Leave</span><h1>Leave calendar</h1>
+      <div class="sub">One consultant away at a time in the north, and one in the south</div></div>
+      <div class="nav desk">${select('who', '')}<span class="gap"></span>${spanBtn(6, '6 months')}${spanBtn(12, '12 months')}${spanBtn(0, 'All')}</div></div></header>
+    <div class="body${state.hl ? ' hl' : ''}">
+      <div class="phone" style="margin-bottom:10px">${select('whoP', 'field')}</div>
+      <div class="card lvcard phone"><h2>On leave today</h2>${lvNow}${back ? `<div class="next">${back}</div>` : ''}</div>
+      <div class="strip desk"><b>On leave today</b> ${lvNow}${back ? `<span class="stamp">${back}</span>` : ''}
+        <span class="sep"></span><b>Next${whoName ? ' · ' + esc(whoName) : ''}</b> ${upcoming.slice(0, 3).map(l => `<span>${esc(first(l.staffCode, l.staffName))} <span class="stamp">${range(l)}</span></span>`).join('') || '<span class="stamp">nothing booked</span>'}</div>
+
+      <div class="desk">
+        <div class="lvtools">${tools}<span class="spacer"></span>${links}</div>
+        ${key}
+        ${state.view === 'cal' ? `<div class="months">${months}</div>` : timeline(startIdx, count, today)}
+        <div class="editbox"><b>Editing</b><span>Password needed. Changes publish to the live site.</span><span class="spacer" style="flex:1"></span>
+          <button class="btn solid" data-add>Add leave</button><button class="btn${state.manage ? ' on' : ''}" data-manage>Manage entries</button></div>
+        ${manage}
+      </div>
+
+      <div class="phone">
+        <div class="mnav"><button data-pm="-1" aria-label="Previous month">‹</button><div class="paneltitle">${MONTHS[pmo]} ${py}</div><button data-pm="1" aria-label="Next month">›</button></div>
+        ${phoneMonth(py, pmo, today)}
+        <div class="dotkey"><span><i class="av free"></i> free</span>${person ? '<span><i class="av booked"></i> booked</span>' : '<span><i class="av limited"></i> one region free</span>'}<span><i class="av full"></i> full</span><span><i class="lvbar" style="width:14px;margin:0;display:inline-block"></i> someone away</span></div>
+        <button class="btn big${state.hl ? ' on' : ''}" data-hl style="width:100%">${hlLabel}</button>
+        ${dayPanel(state.sel)}
+        <div class="paneltitle">Coming up${whoName ? ' · ' + esc(whoName) : ''}</div>
+        <div class="plist">${upcoming.slice(0, 8).map(l => `<div class="pl"><div class="l"><div><div class="t">${esc(first(l.staffCode, l.staffName))}</div><div class="s">${esc(typeName(l.leaveType))}${l.notes ? ' · ' + esc(l.notes) : ''}</div></div></div><div class="r"><b>${range(l)}</b></div></div>`).join('') || '<div class="pl"><div class="nocons">Nothing booked</div></div>'}</div>
+        <a class="biglink" href="${SARA}" target="_blank" rel="noopener">Apply for leave →</a>
+        <button class="btn big quiet" data-add style="width:100%">Add leave (password needed)</button>
+      </div>
     </div>
-
-    <h1>Staff Specialist Leave Calendar</h1>
-    <p class="subtitle">ISLHD Palliative and End of Life Care</p>
-    <p class="last-updated">Last updated: <span id="lastUpdatedText">—</span></p>
-
-    <div class="toolbar">
-        <!-- Row 1: Filter + Administration -->
-        <div class="toolbar-row">
-            <div class="toolbar-group">
-                <div class="toolbar-group-label">Filter</div>
-                <div class="toolbar-group-buttons">
-                    <label for="staffFilter">Show:</label>
-                    <select id="staffFilter">
-                        <option value="all">All Staff</option>
-                        <option value="north">North Only</option>
-                        <option value="south">South Only</option>
-                        <optgroup label="North">
-                            <option value="BT">Benjamin Thomas</option>
-                            <option value="AL">Angela Lo</option>
-                            <option value="GB">Greg Barclay</option>
-                            <option value="HY">Helen Yourlo</option>
-                            <option value="MK">Muoi Khou</option>
-                            <option value="RW">Ron Wai</option>
-                            <option value="LS">Luke Scarborough</option>
-                        </optgroup>
-                        <optgroup label="South">
-                            <option value="SR">Stephanie Robinson</option>
-                            <option value="Fadz">Fadz wan Bahrum</option>
-                        </optgroup>
-                    </select>
-                    <label for="monthJump">Jump to:</label>
-                    <select id="monthJump"></select>
-                    <button onclick="jumpToMonth()">Go</button>
-                </div>
-            </div>
-
-            <div class="toolbar-group">
-                <div class="toolbar-group-label">Months shown</div>
-                <div class="toolbar-group-buttons">
-                    <label for="rangeFrom">From:</label>
-                    <select id="rangeFrom" onchange="onRangeChange('from')"></select>
-                    <label for="rangeTo">To:</label>
-                    <select id="rangeTo" onchange="onRangeChange('to')"></select>
-                    <button onclick="setRangePreset('current')" title="This month to the end of the calendar">From this month</button>
-                    <button onclick="setRangePreset('6')" title="This month and the next 5">Next 6 months</button>
-                    <button onclick="setRangePreset('12')" title="This month and the next 11">Next 12 months</button>
-                    <button onclick="setRangePreset('all')" title="Every month in the calendar, including past months">Show all</button>
-                </div>
-            </div>
-
-            <div class="toolbar-group admin" title="Administration — writes are password-protected and publish live to everyone">
-                <div class="toolbar-group-label">🔒 Administration</div>
-                <div class="toolbar-group-buttons">
-                    <button class="btn-add-leave" onclick="openAddLeaveModal()">+ Add leave</button>
-                    <button class="btn-manage" id="manageBtn" onclick="toggleManagePanel()">📋 Manage entries</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Row 2: Availability checker + Links -->
-        <div class="toolbar-row">
-            <div class="toolbar-group">
-                <div class="toolbar-group-label">When can I take leave?</div>
-                <div class="toolbar-group-buttons">
-                    <button onclick="showUpcoming()">My Upcoming Leave</button>
-                    <button class="btn-green" onclick="showAvailable()" title="Highlight days where leave would currently be approved (under the regional cap)">Available</button>
-                    <button class="btn-amber" onclick="showLimited()" title="Highlight days where one region already has someone on leave (the other region is still free)">Limited</button>
-                    <button class="btn-red" onclick="showRestricted()" title="Highlight days where leave is unlikely to be approved (cap reached)">Restricted</button>
-                    <button class="btn-outline" onclick="resetView()">Reset</button>
-                </div>
-            </div>
-
-            <div class="toolbar-group links">
-                <div class="toolbar-group-label">Links</div>
-                <div class="toolbar-group-buttons">
-                    <a href="summary.html" style="background: #1e40af; color: white; border-radius: 6px; text-decoration: none; font-weight: 500;">Entitlements Summary</a>
-                    <a href="https://sara.health.nsw.gov.au/customerportal?id=sc_cat_item&sys_id=160620bbdb9b6700b0d6bd16f49619cd" target="_blank" style="background: #7c3aed; color: white; border-radius: 6px; text-decoration: none; font-weight: 500;">Apply for Leave ↗</a>
-                    <a href="leave.ics" onclick="event.preventDefault(); navigator.clipboard.writeText('https://islhd-palliative.github.io/staff-tools/leave.ics').then(() => { const el = this; el.textContent = '✓ Link Copied!'; setTimeout(() => el.textContent = '📅 Subscribe to Calendar', 2000); });" style="background: #059669; color: white; border-radius: 6px; text-decoration: none; font-weight: 500; cursor: pointer;" title="Copy .ics subscription URL — paste into Outlook (File → Account Settings → Internet Calendars → New)">📅 Subscribe to Calendar</a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="type-filter">
-        <button class="type-filter-btn active" data-type="all" onclick="filterByType('all')">All Types</button>
-        <button class="type-filter-btn annual" data-type="annual" onclick="filterByType('annual')">Annual Leave</button>
-        <button class="type-filter-btn lsl" data-type="lsl" onclick="filterByType('lsl')">Long Service</button>
-        <button class="type-filter-btn tesl" data-type="tesl" onclick="filterByType('tesl')">TESL/Training</button>
-    </div>
-
-    <div class="legend">
-        <div class="legend-item">
-            <div class="legend-color" style="background: #dbeafe;"></div>
-            <span>Annual Leave</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color" style="background: #e9d5ff;"></div>
-            <span>Long Service Leave</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color" style="background: #fef3c7;"></div>
-            <span>TESL (Study Leave)</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color" style="background: #e5e7eb;"></div>
-            <span>Unavailable</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color" style="background: #fce7f3;"></div>
-            <span>Public Holiday</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color availability-indicator available" style="position:static;"></div>
-            <span>Leave Available</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color availability-indicator limited" style="position:static;"></div>
-            <span>Limited</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-color availability-indicator full" style="position:static;"></div>
-            <span>Full (unlikely approved)</span>
-        </div>
-    </div>
-
-    <div class="rules-info">
-        <strong>Leave Rules:</strong> North: Max 1 on leave at once | South: Max 1 on leave at once
-    </div>
-
-    <div id="upcomingPanel" class="status-panel" style="display:none;">
-        <h3>Upcoming Leave</h3>
-        <div id="upcomingList" class="upcoming-leave"></div>
-    </div>
-
-    <div id="managePanel" class="manage-panel">
-        <h3>Manage leave entries</h3>
-        <p class="manage-hint">Click Edit to adjust dates or type. Click Delete to remove an entry. Changes publish live to the website.</p>
-        <div class="manage-table-wrap">
-            <table class="manage-table">
-                <thead>
-                    <tr>
-                        <th>Staff</th>
-                        <th>Dates</th>
-                        <th>Type</th>
-                        <th>Notes</th>
-                        <th></th>
-                    </tr>
-                </thead>
-                <tbody id="manageTableBody"></tbody>
-            </table>
-        </div>
-    </div>
-
-    <div id="calendar" class="calendar-container"></div>
-
-    <script>
-        // Current type filter
-        let currentTypeFilter = 'all';
-
-        // Staff data
-        let staff = {
-            'BT': { name: 'Benjamin Thomas', region: 'North', role: 'Head of Service' },
-            'AL': { name: 'Angela Lo', region: 'North', role: 'Divisional Director' },
-            'GB': { name: 'Greg Barclay', region: 'North', role: 'Senior Staff Specialist' },
-            'HY': { name: 'Helen Yourlo', region: 'North', role: 'Staff Specialist' },
-            'MK': { name: 'Muoi Khou', region: 'North', role: 'Staff Specialist' },
-            'RW': { name: 'Ron Wai', region: 'North', role: 'Staff Specialist' },
-            'LS': { name: 'Luke Scarborough', region: 'North', role: 'Staff Specialist' }, // tentative start 1 Feb 2027
-            'SR': { name: 'Stephanie Robinson', region: 'South', role: 'Staff Specialist' },
-            'Fadz': { name: 'Fadz wan Bahrum', region: 'South', role: 'Staff Specialist' }
-        };
-
-        // NSW Public Holidays 2026-2027
-        let publicHolidays = {
-            // 2026
-            '2026-01-01': "New Year's Day",
-            '2026-01-26': 'Australia Day',
-            '2026-04-03': 'Good Friday',
-            '2026-04-04': 'Easter Saturday',
-            '2026-04-05': 'Easter Sunday',
-            '2026-04-06': 'Easter Monday',
-            '2026-04-25': 'ANZAC Day',
-            '2026-04-27': 'ANZAC Day (additional)',
-            '2026-06-08': "King's Birthday",
-            '2026-10-05': 'Labour Day',
-            '2026-12-25': 'Christmas Day',
-            '2026-12-26': 'Boxing Day',
-            '2026-12-28': 'Boxing Day (additional)',
-            '2026-12-31': 'Additional Public Holiday (NSW Health)',
-            // 2027
-            '2027-01-01': "New Year's Day",
-            '2027-01-26': 'Australia Day',
-            '2027-03-26': 'Good Friday',
-            '2027-03-27': 'Easter Saturday',
-            '2027-03-28': 'Easter Sunday',
-            '2027-03-29': 'Easter Monday',
-            '2027-04-25': 'ANZAC Day',
-            '2027-04-26': 'ANZAC Day (additional)',
-            '2027-06-14': "King's Birthday",
-            '2027-10-04': 'Labour Day',
-            '2027-12-25': 'Christmas Day',
-            '2027-12-26': 'Boxing Day',
-            '2027-12-27': 'Christmas Day (additional)',
-            '2027-12-28': 'Boxing Day (additional)'
-        };
-
-        // Leave data - will be populated from CSV
-        let leaveData = [];
-
-        // Parse Australian date format DD/MM/YYYY
-        function parseDate(dateStr) {
-            const parts = dateStr.split('/');
-            return new Date(parts[2], parts[1] - 1, parts[0]);
-        }
-
-        // Format date as YYYY-MM-DD for comparison (using local timezone)
-        function formatDateKey(date) {
-            const year = date.getFullYear();
-            const month = String(date.getMonth() + 1).padStart(2, '0');
-            const day = String(date.getDate()).padStart(2, '0');
-            return `${year}-${month}-${day}`;
-        }
-
-        // Format date for display
-        function formatDateDisplay(date) {
-            return date.toLocaleDateString('en-AU', { day: 'numeric', month: 'short' });
-        }
-
-        // Parse 'YYYY-MM-DD' as local date
-        function parseISODate(s) {
-            const [y, m, d] = s.split('-').map(Number);
-            return new Date(y, m - 1, d);
-        }
-
-        // Format an ISO date or YYYY-MM-DD for "Last updated" display
-        function formatLastUpdatedLabel(iso) {
-            if (!iso) return '—';
-            try {
-                const d = (typeof iso === 'string' && iso.length === 10) ? parseISODate(iso) : new Date(iso);
-                if (isNaN(d.getTime())) return iso;
-                return d.toLocaleDateString('en-AU', { day: 'numeric', month: 'long', year: 'numeric' });
-            } catch { return String(iso); }
-        }
-
-        // Load leave data - fetch data.json first, fall back to embedded
-        async function loadLeaveData() {
-            try {
-                const res = await fetch('v2/data.json', { cache: 'no-store' });
-                if (res.ok) {
-                    const data = await res.json();
-                    // Expose raw data globally so the leave editor can re-use it
-                    window.leaveEditorOriginalData = data;
-                    if (data.publicHolidays) publicHolidays = data.publicHolidays;
-                    if (data.leave) {
-                        leaveData = data.leave.map(l => ({
-                            staffCode: l.staffCode,
-                            staffName: l.staffName,
-                            region: l.region,
-                            startDate: parseISODate(l.startDate),
-                            endDate: parseISODate(l.endDate),
-                            leaveType: l.leaveType,
-                            notes: l.notes
-                        }));
-                        const lastEl = document.getElementById('lastUpdatedText');
-                        if (lastEl) lastEl.textContent = formatLastUpdatedLabel(data.generatedAt);
-                        console.log('[v2] Loaded leave from data.json');
-                        renderCalendar();
-                        return;
-                    }
-                }
-            } catch (e) {
-                console.warn('[v2] data.json fetch failed, using embedded fallback:', e);
-            }
-            loadEmbeddedData();
-            const lastEl = document.getElementById('lastUpdatedText');
-            if (lastEl) lastEl.textContent = '(embedded fallback)';
-        }
-
-        // Embedded fallback data
-        function loadEmbeddedData() {
-            leaveData = [
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 0, 27), endDate: new Date(2026, 0, 30), leaveType: 'Annual Leave' },
-                // BT Management Course dates
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 1, 18), endDate: new Date(2026, 1, 18), leaveType: 'Unavailable', notes: 'Stepping into leadership' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 2, 3), endDate: new Date(2026, 2, 3), leaveType: 'Unavailable', notes: 'Emotional intelligence' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 2, 19), endDate: new Date(2026, 2, 19), leaveType: 'Unavailable', notes: 'Communication and culture' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 3, 23), endDate: new Date(2026, 3, 23), leaveType: 'Unavailable', notes: 'Performance with purpose' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 4, 7), endDate: new Date(2026, 4, 7), leaveType: 'Unavailable', notes: 'Grievance and conflict' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 4, 26), endDate: new Date(2026, 4, 26), leaveType: 'Unavailable', notes: 'HR essentials' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 7, 5), endDate: new Date(2026, 7, 5), leaveType: 'Unavailable', notes: 'Work health and safety' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 8, 3), endDate: new Date(2026, 8, 3), leaveType: 'Unavailable', notes: 'Finance and procurement' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 8, 23), endDate: new Date(2026, 8, 23), leaveType: 'Unavailable', notes: 'Corporate governance' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 9, 20), endDate: new Date(2026, 9, 20), leaveType: 'Unavailable', notes: 'Clinical governance' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 1, 2), endDate: new Date(2026, 1, 6), leaveType: 'Annual Leave' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 4, 12), endDate: new Date(2026, 4, 18), leaveType: 'TESL', notes: 'EAPC Conference' },
-                { staffCode: 'BT', staffName: 'Benjamin Thomas', region: 'North', startDate: new Date(2026, 7, 10), endDate: new Date(2026, 10, 1), leaveType: 'Long Service Leave' },
-                { staffCode: 'AL', staffName: 'Angela Lo', region: 'North', startDate: new Date(2026, 0, 12), endDate: new Date(2026, 0, 23), leaveType: 'Annual Leave' },
-                { staffCode: 'AL', staffName: 'Angela Lo', region: 'North', startDate: new Date(2026, 4, 27), endDate: new Date(2026, 4, 28), leaveType: 'TESL' },
-                { staffCode: 'AL', staffName: 'Angela Lo', region: 'North', startDate: new Date(2026, 5, 1), endDate: new Date(2026, 5, 12), leaveType: 'Annual Leave' },
-                { staffCode: 'GB', staffName: 'Greg Barclay', region: 'North', startDate: new Date(2026, 2, 3), endDate: new Date(2026, 2, 7), leaveType: 'Annual Leave' },
-                { staffCode: 'GB', staffName: 'Greg Barclay', region: 'North', startDate: new Date(2026, 4, 25), endDate: new Date(2026, 5, 25), leaveType: 'Annual Leave' },
-                { staffCode: 'GB', staffName: 'Greg Barclay', region: 'North', startDate: new Date(2026, 6, 22), endDate: new Date(2026, 7, 28), leaveType: 'Annual Leave' },
-                { staffCode: 'HY', staffName: 'Helen Yourlo', region: 'North', startDate: new Date(2026, 1, 9), endDate: new Date(2026, 1, 13), leaveType: 'Annual Leave', notes: 'Moving house' },
-                { staffCode: 'HY', staffName: 'Helen Yourlo', region: 'North', startDate: new Date(2026, 4, 6), endDate: new Date(2026, 4, 8), leaveType: 'Annual Leave' },
-                { staffCode: 'HY', staffName: 'Helen Yourlo', region: 'North', startDate: new Date(2026, 10, 16), endDate: new Date(2026, 10, 22), leaveType: 'Annual Leave' },
-                { staffCode: 'MK', staffName: 'Muoi Khou', region: 'North', startDate: new Date(2026, 0, 1), endDate: new Date(2026, 0, 11), leaveType: 'Annual Leave' },
-                { staffCode: 'MK', staffName: 'Muoi Khou', region: 'North', startDate: new Date(2026, 3, 7), endDate: new Date(2026, 3, 13), leaveType: 'Annual Leave' },
-                { staffCode: 'MK', staffName: 'Muoi Khou', region: 'North', startDate: new Date(2026, 4, 7), endDate: new Date(2026, 4, 25), leaveType: 'Annual Leave' },
-                { staffCode: 'MK', staffName: 'Muoi Khou', region: 'North', startDate: new Date(2026, 6, 7), endDate: new Date(2026, 6, 14), leaveType: 'Annual Leave' },
-                { staffCode: 'MK', staffName: 'Muoi Khou', region: 'North', startDate: new Date(2027, 0, 5), endDate: new Date(2027, 0, 18), leaveType: 'Annual Leave' },
-                { staffCode: 'RW', staffName: 'Ron Wai', region: 'North', startDate: new Date(2026, 1, 23), endDate: new Date(2026, 1, 27), leaveType: 'Annual Leave', notes: '2 paid days' },
-                { staffCode: 'RW', staffName: 'Ron Wai', region: 'North', startDate: new Date(2026, 4, 11), endDate: new Date(2026, 4, 11), leaveType: 'Annual Leave' },
-                { staffCode: 'RW', staffName: 'Ron Wai', region: 'North', startDate: new Date(2026, 4, 12), endDate: new Date(2026, 4, 18), leaveType: 'TESL', notes: 'EAPC Conference' },
-                { staffCode: 'RW', staffName: 'Ron Wai', region: 'North', startDate: new Date(2026, 5, 15), endDate: new Date(2026, 5, 30), leaveType: 'Annual Leave' },
-                { staffCode: 'SR', staffName: 'Stephanie Robinson', region: 'South', startDate: new Date(2026, 0, 1), endDate: new Date(2026, 0, 9), leaveType: 'Annual Leave' },
-                { staffCode: 'SR', staffName: 'Stephanie Robinson', region: 'South', startDate: new Date(2026, 4, 31), endDate: new Date(2026, 6, 4), leaveType: 'Annual Leave' },
-                { staffCode: 'Fadz', staffName: 'Fadz wan Bahrum', region: 'South', startDate: new Date(2026, 0, 10), endDate: new Date(2026, 0, 20), leaveType: 'Annual Leave' },
-                { staffCode: 'Fadz', staffName: 'Fadz wan Bahrum', region: 'South', startDate: new Date(2026, 2, 23), endDate: new Date(2026, 2, 27), leaveType: 'Annual Leave' },
-                { staffCode: 'Fadz', staffName: 'Fadz wan Bahrum', region: 'South', startDate: new Date(2026, 4, 27), endDate: new Date(2026, 4, 31), leaveType: 'Annual Leave' }
-            ];
-            renderCalendar();
-        }
-
-        // Get leave for a specific date
-        function getLeaveForDate(date, filter = 'all') {
-            const dateKey = formatDateKey(date);
-            return leaveData.filter(leave => {
-                const inRange = date >= leave.startDate && date <= leave.endDate;
-                if (!inRange) return false;
-
-                // Staff/region filter
-                if (filter === 'all') { /* pass */ }
-                else if (filter === 'north') { if (leave.region !== 'North') return false; }
-                else if (filter === 'south') { if (leave.region !== 'South') return false; }
-                else { if (leave.staffCode !== filter) return false; }
-
-                // Leave type filter
-                if (currentTypeFilter === 'all') return true;
-                if (currentTypeFilter === 'annual') return leave.leaveType === 'Annual Leave';
-                if (currentTypeFilter === 'lsl') return leave.leaveType.includes('Long Service');
-                if (currentTypeFilter === 'tesl') return leave.leaveType === 'TESL' || leave.leaveType === 'Unavailable';
-
-                return true;
-            });
-        }
-
-        // Filter by leave type
-        function filterByType(type) {
-            currentTypeFilter = type;
-            // Update button states
-            document.querySelectorAll('.type-filter-btn').forEach(btn => {
-                btn.classList.remove('active');
-                if (btn.dataset.type === type) btn.classList.add('active');
-            });
-            renderCalendar();
-        }
-
-        // Calculate availability status for a date.
-        // Rule: max 1 on leave at once in each region (North, South).
-        // Whole-team view: green = both regions free, amber = one region at cap, red = both at cap.
-        // Region or person view: only that region counts (green = free, red = at cap).
-        function getAvailability(date, filter = 'all') {
-            const dayOfWeek = date.getDay();
-            if (dayOfWeek === 0 || dayOfWeek === 6) return null; // Weekend
-
-            const dateKey = formatDateKey(date);
-            if (publicHolidays[dateKey]) return null; // Public holiday
-
-            const countFor = region => leaveData.filter(l =>
-                l.region === region && date >= l.startDate && date <= l.endDate
-            ).length;
-            const REGION_CAP = 1;
-            const northFull = countFor('North') >= REGION_CAP;
-            const southFull = countFor('South') >= REGION_CAP;
-
-            let region = null;
-            if (filter === 'north') region = 'North';
-            else if (filter === 'south') region = 'South';
-            else if (filter !== 'all' && staff[filter]) region = staff[filter].region;
-
-            if (region) {
-                // For a single person, ignore their own leave when checking the cap
-                if (staff[filter]) {
-                    const others = leaveData.filter(l =>
-                        l.region === region && l.staffCode !== filter &&
-                        date >= l.startDate && date <= l.endDate
-                    ).length;
-                    return others >= REGION_CAP ? 'full' : 'available';
-                }
-                const full = region === 'North' ? northFull : southFull;
-                return full ? 'full' : 'available';
-            }
-
-            if (northFull && southFull) return 'full';
-            if (northFull || southFull) return 'limited';
-            return 'available';
-        }
-
-        // Render calendar
-        function renderCalendar() {
-            const container = document.getElementById('calendar');
-            const filter = document.getElementById('staffFilter').value;
-            container.innerHTML = '';
-
-            const months = ['January', 'February', 'March', 'April', 'May', 'June',
-                           'July', 'August', 'September', 'October', 'November', 'December'];
-            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-
-            // Months shown come from the From/To range (default: this month onward)
-            const calendarMonths = [];
-            for (let i = rangeFrom; i <= rangeTo; i++) {
-                calendarMonths.push({ year: Math.floor(i / 12), month: i % 12 });
-            }
-
-            calendarMonths.forEach(({ year, month }) => {
-                const monthCard = document.createElement('div');
-                monthCard.className = 'month-card';
-                monthCard.id = `month-${year}-${month}`;
-
-                const header = document.createElement('div');
-                header.className = 'month-header';
-                header.textContent = months[month] + ' ' + year;
-                monthCard.appendChild(header);
-
-                const grid = document.createElement('div');
-                grid.className = 'month-grid';
-
-                // Day headers
-                days.forEach(day => {
-                    const dayHeader = document.createElement('div');
-                    dayHeader.className = 'day-header';
-                    dayHeader.textContent = day;
-                    grid.appendChild(dayHeader);
-                });
-
-                // Get first day of month and number of days
-                const firstDay = new Date(year, month, 1).getDay();
-                const daysInMonth = new Date(year, month + 1, 0).getDate();
-
-                // Empty cells before first day
-                for (let i = 0; i < firstDay; i++) {
-                    const emptyCell = document.createElement('div');
-                    emptyCell.className = 'day-cell empty';
-                    grid.appendChild(emptyCell);
-                }
-
-                // Day cells
-                for (let day = 1; day <= daysInMonth; day++) {
-                    const date = new Date(year, month, day);
-                    const dateKey = formatDateKey(date);
-                    const dayOfWeek = date.getDay();
-                    const isWeekend = dayOfWeek === 0 || dayOfWeek === 6;
-                    const isHoliday = publicHolidays[dateKey];
-
-                    const cell = document.createElement('div');
-                    cell.className = 'day-cell';
-                    if (isWeekend) cell.className += ' weekend';
-                    if (isHoliday) cell.className += ' public-holiday';
-
-                    const dayNum = document.createElement('div');
-                    dayNum.className = 'day-number';
-                    dayNum.textContent = day;
-                    cell.appendChild(dayNum);
-
-                    if (isHoliday) {
-                        const holidayTag = document.createElement('span');
-                        holidayTag.className = 'leave-tag annual';
-                        holidayTag.textContent = isHoliday;
-                        holidayTag.title = isHoliday;
-                        cell.appendChild(holidayTag);
-                    }
-
-                    // Add leave entries
-                    const leaves = getLeaveForDate(date, filter);
-                    leaves.forEach(leave => {
-                        const tag = document.createElement('span');
-                        let typeClass = 'annual';
-                        if (leave.leaveType.includes('Long Service')) typeClass = 'lsl';
-                        if (leave.leaveType.includes('TESL')) typeClass = 'tesl';
-                        if (leave.leaveType.includes('Unavailable')) typeClass = 'unavailable';
-
-                        // Highlight if filtering by specific person
-                        if (filter !== 'all' && filter !== 'north' && filter !== 'south') {
-                            typeClass += ' highlight';
-                        }
-
-                        tag.className = `leave-tag ${typeClass}`;
-                        tag.textContent = leave.staffCode;
-                        tag.title = `${leave.staffName} - ${leave.leaveType}`;
-                        cell.appendChild(tag);
-                    });
-
-                    // Availability indicator (only for weekdays, non-holidays)
-                    if (!isWeekend && !isHoliday) {
-                        const availability = getAvailability(date, filter);
-                        if (availability) {
-                            const indicator = document.createElement('div');
-                            indicator.className = `availability-indicator ${availability}`;
-                            cell.appendChild(indicator);
-                        }
-                    }
-
-                    grid.appendChild(cell);
-                }
-
-                monthCard.appendChild(grid);
-                container.appendChild(monthCard);
-            });
-        }
-
-        // ---- Month range ----
-        // Months are numbered as year*12 + month so ranges are simple integers.
-        const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
-                             'July', 'August', 'September', 'October', 'November', 'December'];
-        const CAL_FIRST = 2026 * 12 + 0;                                   // January 2026 (earliest data)
-        const CAL_LAST = Math.max(2027, new Date().getFullYear() + 1) * 12 + 11; // December next year, at least Dec 2027
-        const clampMonth = i => Math.min(CAL_LAST, Math.max(CAL_FIRST, i));
-        const THIS_MONTH = clampMonth(new Date().getFullYear() * 12 + new Date().getMonth());
-        let rangeFrom = THIS_MONTH;
-        let rangeTo = CAL_LAST;
-
-        function monthLabel(i) { return MONTH_NAMES[i % 12] + ' ' + Math.floor(i / 12); }
-
-        function fillMonthSelect(sel, from, to, selected) {
-            sel.innerHTML = '';
-            for (let i = from; i <= to; i++) {
-                const opt = document.createElement('option');
-                opt.value = i;
-                opt.textContent = monthLabel(i);
-                if (i === selected) opt.selected = true;
-                sel.appendChild(opt);
-            }
-        }
-
-        function syncRangeControls() {
-            fillMonthSelect(document.getElementById('rangeFrom'), CAL_FIRST, CAL_LAST, rangeFrom);
-            fillMonthSelect(document.getElementById('rangeTo'), CAL_FIRST, CAL_LAST, rangeTo);
-            // Jump-to lists only the months on screen
-            const jump = document.getElementById('monthJump');
-            jump.innerHTML = '';
-            for (let i = rangeFrom; i <= rangeTo; i++) {
-                const opt = document.createElement('option');
-                opt.value = `${Math.floor(i / 12)}-${i % 12}`;
-                opt.textContent = monthLabel(i);
-                jump.appendChild(opt);
-            }
-        }
-
-        function onRangeChange(which) {
-            const from = parseInt(document.getElementById('rangeFrom').value, 10);
-            const to = parseInt(document.getElementById('rangeTo').value, 10);
-            rangeFrom = from;
-            rangeTo = to;
-            // Keep From before To: move the other end if they cross
-            if (rangeFrom > rangeTo) {
-                if (which === 'from') rangeTo = rangeFrom; else rangeFrom = rangeTo;
-            }
-            syncRangeControls();
-            renderCalendar();
-        }
-
-        function setRangePreset(preset) {
-            if (preset === 'all') { rangeFrom = CAL_FIRST; rangeTo = CAL_LAST; }
-            else if (preset === '6') { rangeFrom = THIS_MONTH; rangeTo = clampMonth(THIS_MONTH + 5); }
-            else if (preset === '12') { rangeFrom = THIS_MONTH; rangeTo = clampMonth(THIS_MONTH + 11); }
-            else { rangeFrom = THIS_MONTH; rangeTo = CAL_LAST; }
-            syncRangeControls();
-            renderCalendar();
-        }
-
-        // Jump to month
-        function jumpToMonth() {
-            const value = document.getElementById('monthJump').value;
-            const element = document.getElementById(`month-${value}`);
-            if (element) {
-                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }
-        }
-
-        // Show available dates (green zones)
-        function showAvailable() {
-            clearHighlight();
-            const cells = document.querySelectorAll('.day-cell');
-            cells.forEach(cell => {
-                const indicator = cell.querySelector('.availability-indicator');
-                if (indicator && indicator.classList.contains('available')) {
-                    cell.classList.add('highlight-available');
-                } else if (!cell.classList.contains('empty') && !cell.classList.contains('weekend') && !cell.classList.contains('public-holiday')) {
-                    cell.classList.add('dimmed');
-                }
-            });
-        }
-
-        // Show limited dates (amber zones)
-        function showLimited() {
-            clearHighlight();
-            const cells = document.querySelectorAll('.day-cell');
-            cells.forEach(cell => {
-                const indicator = cell.querySelector('.availability-indicator');
-                if (indicator && indicator.classList.contains('limited')) {
-                    cell.classList.add('highlight-limited');
-                } else if (!cell.classList.contains('empty') && !cell.classList.contains('weekend') && !cell.classList.contains('public-holiday')) {
-                    cell.classList.add('dimmed');
-                }
-            });
-        }
-
-        // Show restricted dates (red zones)
-        function showRestricted() {
-            clearHighlight();
-            const cells = document.querySelectorAll('.day-cell');
-            cells.forEach(cell => {
-                const indicator = cell.querySelector('.availability-indicator');
-                if (indicator && indicator.classList.contains('full')) {
-                    cell.classList.add('highlight-restricted');
-                } else if (!cell.classList.contains('empty') && !cell.classList.contains('weekend') && !cell.classList.contains('public-holiday')) {
-                    cell.classList.add('dimmed');
-                }
-            });
-        }
-
-        // Clear all highlights
-        function clearHighlight() {
-            const cells = document.querySelectorAll('.day-cell');
-            cells.forEach(cell => {
-                cell.classList.remove('highlight-available', 'highlight-restricted', 'highlight-limited', 'dimmed');
-            });
-        }
-
-        // Reset everything to default state
-        function resetView() {
-            // Clear highlights
-            clearHighlight();
-            // Hide upcoming leave panel
-            document.getElementById('upcomingPanel').style.display = 'none';
-            // Reset staff filter to "all"
-            document.getElementById('staffFilter').value = 'all';
-            // Reset type filter to "all"
-            currentTypeFilter = 'all';
-            document.querySelectorAll('.type-filter-btn').forEach(btn => {
-                btn.classList.remove('active');
-                if (btn.dataset.type === 'all') btn.classList.add('active');
-            });
-            // Back to the default range (this month onward)
-            rangeFrom = THIS_MONTH;
-            rangeTo = CAL_LAST;
-            syncRangeControls();
-            // Re-render calendar
-            renderCalendar();
-        }
-
-        // Show upcoming leave for selected person
-        function showUpcoming() {
-            const filter = document.getElementById('staffFilter').value;
-            const panel = document.getElementById('upcomingPanel');
-            const list = document.getElementById('upcomingList');
-
-            const today = new Date();
-            let upcoming = leaveData.filter(leave => leave.endDate >= today);
-
-            if (filter !== 'all' && filter !== 'north' && filter !== 'south') {
-                upcoming = upcoming.filter(l => l.staffCode === filter);
-            } else if (filter === 'north') {
-                upcoming = upcoming.filter(l => l.region === 'North');
-            } else if (filter === 'south') {
-                upcoming = upcoming.filter(l => l.region === 'South');
-            }
-
-            upcoming.sort((a, b) => a.startDate - b.startDate);
-
-            if (upcoming.length === 0) {
-                list.innerHTML = '<p style="color:#666;">No upcoming leave found.</p>';
-            } else {
-                list.innerHTML = upcoming.map(leave => {
-                    let typeClass = '';
-                    if (leave.leaveType.includes('Long Service')) typeClass = 'lsl';
-                    if (leave.leaveType.includes('TESL')) typeClass = 'tesl';
-                    if (leave.leaveType.includes('Unavailable')) typeClass = 'unavailable';
-
-                    return `
-                        <div class="leave-item ${typeClass}">
-                            <div>
-                                <div class="leave-item-name">${leave.staffName}</div>
-                                <div class="leave-item-dates">${formatDateDisplay(leave.startDate)} - ${formatDateDisplay(leave.endDate)}</div>
-                            </div>
-                            <span class="leave-item-type">${leave.leaveType}</span>
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            panel.style.display = 'block';
-        }
-
-        // Event listeners
-        document.getElementById('staffFilter').addEventListener('change', renderCalendar);
-
-        // Initial load
-        syncRangeControls();
-        loadLeaveData();
-    </script>
-
-    <!-- Leave editor modal -->
-    <div id="leaveModalOverlay" class="leave-modal-overlay" onclick="handleOverlayClick(event)">
-        <div class="leave-modal" onclick="event.stopPropagation()">
-            <h2 id="leaveModalTitle">Add leave</h2>
-            <p class="modal-subtitle" id="leaveModalSubtitle">Add a new leave entry. This will publish live to the website for everyone.</p>
-            <form id="leaveForm" onsubmit="submitLeaveForm(event)">
-                <label for="leaveStaff">Staff member</label>
-                <select id="leaveStaff" required>
-                    <option value="">Select staff…</option>
-                    <optgroup label="North">
-                        <option value="BT">Benjamin Thomas</option>
-                        <option value="AL">Angela Lo</option>
-                        <option value="GB">Greg Barclay</option>
-                        <option value="HY">Helen Yourlo</option>
-                        <option value="MK">Muoi Khou</option>
-                        <option value="RW">Ron Wai</option>
-                        <option value="LS">Luke Scarborough</option>
-                    </optgroup>
-                    <optgroup label="South">
-                        <option value="SR">Stephanie Robinson</option>
-                        <option value="Fadz">Fadz wan Bahrum</option>
-                    </optgroup>
-                </select>
-
-                <div class="date-row">
-                    <div>
-                        <label for="leaveStart">Start date</label>
-                        <input type="date" id="leaveStart" required>
-                    </div>
-                    <div>
-                        <label for="leaveEnd">End date</label>
-                        <input type="date" id="leaveEnd" required>
-                    </div>
-                </div>
-
-                <label for="leaveType">Leave type</label>
-                <select id="leaveType" required>
-                    <option value="Annual Leave">Annual Leave</option>
-                    <option value="Long Service Leave">Long Service Leave</option>
-                    <option value="TESL">TESL (Study Leave)</option>
-                    <option value="Unavailable">Unavailable</option>
-                </select>
-
-                <label for="leaveNotes">Notes (optional)</label>
-                <textarea id="leaveNotes" placeholder="e.g. EAPC Conference"></textarea>
-
-                <div class="modal-error" id="leaveModalError"></div>
-
-                <div class="modal-actions">
-                    <button type="button" class="btn-delete-modal" id="leaveModalDeleteBtn" style="display:none;" onclick="deleteCurrentLeave()">🗑️ Delete</button>
-                    <div class="modal-actions-right" style="margin-left:auto;">
-                        <button type="button" class="btn-cancel" onclick="closeLeaveModal()">Cancel</button>
-                        <button type="submit" class="btn-save" id="leaveModalSaveBtn">Save &amp; publish</button>
-                    </div>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <script>
-        // ---- Leave editor ----
-        const LEAVE_PUBLISH_ENDPOINT = 'https://staff-tools-publish.benjamin-thomas.workers.dev';
-        let leaveEditorEditingKey = null;   // composite key of entry being edited
-
-        function leaveEntryKey(entry) {
-            // entry is in-memory shape: startDate/endDate are Date objects
-            const s = formatDateKey(entry.startDate);
-            const e = formatDateKey(entry.endDate);
-            return [entry.staffCode, s, e, entry.leaveType, entry.notes || ''].join('|');
-        }
-
-        function leaveEntryKeyFromData(entry) {
-            // entry is data.json shape: startDate/endDate are 'YYYY-MM-DD' strings
-            return [entry.staffCode, entry.startDate, entry.endDate, entry.leaveType, entry.notes || ''].join('|');
-        }
-
-        function openAddLeaveModal() {
-            leaveEditorEditingKey = null;
-            document.getElementById('leaveModalTitle').textContent = 'Add leave';
-            document.getElementById('leaveModalSubtitle').textContent = 'Add a new leave entry. This will publish live to the website for everyone.';
-            document.getElementById('leaveModalSaveBtn').textContent = 'Save & publish';
-            document.getElementById('leaveModalDeleteBtn').style.display = 'none';
-            document.getElementById('leaveForm').reset();
-            document.getElementById('leaveModalError').classList.remove('visible');
-
-            // Pre-fill staff from current filter if it's a specific person
-            const filter = document.getElementById('staffFilter').value;
-            if (filter && filter !== 'all' && filter !== 'north' && filter !== 'south') {
-                document.getElementById('leaveStaff').value = filter;
-            }
-            document.getElementById('leaveType').value = 'Annual Leave';
-
-            document.getElementById('leaveModalOverlay').classList.add('visible');
-            setTimeout(() => document.getElementById('leaveStaff').focus(), 50);
-        }
-
-        function openEditLeaveModal(key) {
-            const entry = leaveData.find(l => leaveEntryKey(l) === key);
-            if (!entry) {
-                alert('Could not find that entry — it may have just been deleted. Refresh the page.');
-                return;
-            }
-            leaveEditorEditingKey = key;
-            document.getElementById('leaveModalTitle').textContent = 'Edit leave';
-            document.getElementById('leaveModalSubtitle').textContent = 'Update this leave entry. Changes publish live to the website.';
-            document.getElementById('leaveModalSaveBtn').textContent = 'Save changes';
-            document.getElementById('leaveModalDeleteBtn').style.display = 'inline-block';
-            document.getElementById('leaveModalError').classList.remove('visible');
-
-            document.getElementById('leaveStaff').value = entry.staffCode;
-            document.getElementById('leaveStart').value = formatDateKey(entry.startDate);
-            document.getElementById('leaveEnd').value = formatDateKey(entry.endDate);
-            document.getElementById('leaveType').value = entry.leaveType;
-            document.getElementById('leaveNotes').value = entry.notes || '';
-
-            document.getElementById('leaveModalOverlay').classList.add('visible');
-            setTimeout(() => document.getElementById('leaveStart').focus(), 50);
-        }
-
-        function closeLeaveModal() {
-            document.getElementById('leaveModalOverlay').classList.remove('visible');
-            leaveEditorEditingKey = null;
-        }
-
-        function handleOverlayClick(event) {
-            if (event.target.id === 'leaveModalOverlay') closeLeaveModal();
-        }
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && document.getElementById('leaveModalOverlay').classList.contains('visible')) {
-                closeLeaveModal();
-            }
-        });
-
-        function showModalError(msg) {
-            const el = document.getElementById('leaveModalError');
-            el.textContent = msg;
-            el.classList.add('visible');
-        }
-
-        async function submitLeaveForm(event) {
-            event.preventDefault();
-            const staffCode = document.getElementById('leaveStaff').value;
-            const startDate = document.getElementById('leaveStart').value;
-            const endDate = document.getElementById('leaveEnd').value;
-            const leaveType = document.getElementById('leaveType').value;
-            const notes = document.getElementById('leaveNotes').value.trim();
-
-            if (!staffCode || !startDate || !endDate || !leaveType) {
-                showModalError('Please fill in staff, dates and leave type.');
-                return;
-            }
-            if (endDate < startDate) {
-                showModalError('End date must be the same as or after the start date.');
-                return;
-            }
-
-            const password = prompt('Enter publish password:');
-            if (password === null) return;
-            if (!password.trim()) { alert('No password entered.'); return; }
-
-            const saveBtn = document.getElementById('leaveModalSaveBtn');
-            const origText = saveBtn.textContent;
-            saveBtn.disabled = true;
-            saveBtn.textContent = '⏳ Publishing…';
-
-            try {
-                // Fetch fresh data.json right before writing, to minimise stale-write risk
-                const res = await fetch('v2/data.json?' + Date.now(), { cache: 'no-store' });
-                if (!res.ok) throw new Error('Could not load latest leave data.');
-                const fresh = await res.json();
-                if (!Array.isArray(fresh.leave)) fresh.leave = [];
-
-                const newEntry = {
-                    staffCode,
-                    staffName: staff[staffCode] ? staff[staffCode].name : staffCode,
-                    region: staff[staffCode] ? staff[staffCode].region : '',
-                    startDate,
-                    endDate,
-                    leaveType
-                };
-                if (notes) newEntry.notes = notes;
-
-                if (leaveEditorEditingKey) {
-                    // Edit: find the matching entry in fresh data, replace it
-                    const idx = fresh.leave.findIndex(l => leaveEntryKeyFromData(l) === leaveEditorEditingKey);
-                    if (idx === -1) {
-                        showModalError('That entry no longer exists on the server (someone else changed it). Close and reopen to see the latest.');
-                        return;
-                    }
-                    fresh.leave[idx] = newEntry;
-                } else {
-                    // Add: check for exact duplicate
-                    const dupKey = leaveEntryKeyFromData(newEntry);
-                    if (fresh.leave.some(l => leaveEntryKeyFromData(l) === dupKey)) {
-                        showModalError('An identical leave entry already exists.');
-                        return;
-                    }
-                    fresh.leave.push(newEntry);
-                }
-
-                fresh.generatedAt = new Date().toISOString().slice(0, 10);
-
-                const action = leaveEditorEditingKey ? 'update' : 'add';
-                const postRes = await fetch(LEAVE_PUBLISH_ENDPOINT, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        password,
-                        data: fresh,
-                        message: `v2: ${action} leave for ${staffCode} ${startDate}..${endDate} (${leaveType})`
-                    })
-                });
-
-                let result = {};
-                try { result = await postRes.json(); } catch {}
-
-                if (postRes.ok && result.ok) {
-                    closeLeaveModal();
-                    alert(
-                        `✓ ${leaveEditorEditingKey ? 'Updated' : 'Added'}!\n\n` +
-                        `The live website will update in about 1 minute.`
-                    );
-                    await reloadLeaveDataAfterEdit();
-                } else if (postRes.status === 401) {
-                    showModalError('Wrong password — please try again.');
-                } else if (postRes.status === 409) {
-                    showModalError('Someone else just published. Close and reopen the editor, then try again.');
-                } else {
-                    const detail = result.error || result.detail || `HTTP ${postRes.status}`;
-                    showModalError(`Publish failed: ${detail}`);
-                }
-            } catch (e) {
-                showModalError(`Couldn't publish: ${e.message}`);
-            } finally {
-                saveBtn.disabled = false;
-                saveBtn.textContent = origText;
-            }
-        }
-
-        async function deleteCurrentLeave() {
-            if (!leaveEditorEditingKey) return;
-            await deleteLeaveByKey(leaveEditorEditingKey, true);
-        }
-
-        async function deleteLeaveFromManage(key) {
-            await deleteLeaveByKey(key, false);
-        }
-
-        async function deleteLeaveByKey(key, fromModal) {
-            // Find human label for confirmation
-            const entry = leaveData.find(l => leaveEntryKey(l) === key);
-            if (!entry) {
-                alert('That entry no longer exists.');
-                return;
-            }
-            const label = `${entry.staffName}: ${formatDateDisplay(entry.startDate)} – ${formatDateDisplay(entry.endDate)} (${entry.leaveType})`;
-            if (!confirm(`Delete this leave entry?\n\n${label}\n\nThis will publish live to the website.`)) return;
-
-            const password = prompt('Enter publish password:');
-            if (password === null) return;
-            if (!password.trim()) { alert('No password entered.'); return; }
-
-            try {
-                const res = await fetch('v2/data.json?' + Date.now(), { cache: 'no-store' });
-                if (!res.ok) throw new Error('Could not load latest leave data.');
-                const fresh = await res.json();
-                if (!Array.isArray(fresh.leave)) fresh.leave = [];
-
-                const idx = fresh.leave.findIndex(l => leaveEntryKeyFromData(l) === key);
-                if (idx === -1) {
-                    alert('That entry no longer exists on the server (someone else may have already deleted it).');
-                    await reloadLeaveDataAfterEdit();
-                    return;
-                }
-                fresh.leave.splice(idx, 1);
-                fresh.generatedAt = new Date().toISOString().slice(0, 10);
-
-                const postRes = await fetch(LEAVE_PUBLISH_ENDPOINT, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        password,
-                        data: fresh,
-                        message: `v2: delete leave for ${entry.staffCode} ${formatDateKey(entry.startDate)}..${formatDateKey(entry.endDate)}`
-                    })
-                });
-
-                let result = {};
-                try { result = await postRes.json(); } catch {}
-
-                if (postRes.ok && result.ok) {
-                    if (fromModal) closeLeaveModal();
-                    alert('✓ Deleted!\n\nThe live website will update in about 1 minute.');
-                    await reloadLeaveDataAfterEdit();
-                } else if (postRes.status === 401) {
-                    alert('Wrong password — please try again.');
-                } else if (postRes.status === 409) {
-                    alert('Someone else just published. Please try again in a moment.');
-                } else {
-                    const detail = result.error || result.detail || `HTTP ${postRes.status}`;
-                    alert(`Delete failed: ${detail}`);
-                }
-            } catch (e) {
-                alert(`Couldn't delete: ${e.message}`);
-            }
-        }
-
-        async function reloadLeaveDataAfterEdit() {
-            try {
-                const res = await fetch('v2/data.json?' + Date.now(), { cache: 'no-store' });
-                if (!res.ok) return;
-                const data = await res.json();
-                window.leaveEditorOriginalData = data;
-                if (data.publicHolidays) publicHolidays = data.publicHolidays;
-                if (Array.isArray(data.leave)) {
-                    leaveData = data.leave.map(l => ({
-                        staffCode: l.staffCode,
-                        staffName: l.staffName,
-                        region: l.region,
-                        startDate: parseISODate(l.startDate),
-                        endDate: parseISODate(l.endDate),
-                        leaveType: l.leaveType,
-                        notes: l.notes
-                    }));
-                }
-                document.getElementById('lastUpdatedText').textContent = formatLastUpdatedLabel(data.generatedAt);
-                renderCalendar();
-                if (document.getElementById('managePanel').classList.contains('visible')) {
-                    renderManageList();
-                }
-            } catch (e) {
-                console.warn('reload after edit failed:', e);
-            }
-        }
-
-        function toggleManagePanel() {
-            const panel = document.getElementById('managePanel');
-            const btn = document.getElementById('manageBtn');
-            const isVisible = panel.classList.toggle('visible');
-            btn.classList.toggle('active', isVisible);
-            if (isVisible) renderManageList();
-        }
-
-        // Keys of currently-displayed manage rows (index → composite key)
-        let manageRowKeys = [];
-
-        function escapeHtml(s) {
-            if (s == null) return '';
-            return String(s)
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;')
-                .replace(/'/g, '&#39;');
-        }
-
-        function renderManageList() {
-            const tbody = document.getElementById('manageTableBody');
-            const filter = document.getElementById('staffFilter').value;
-
-            // Filter by current staff filter
-            let rows = leaveData.slice();
-            if (filter && filter !== 'all') {
-                if (filter === 'north') rows = rows.filter(l => l.region === 'North');
-                else if (filter === 'south') rows = rows.filter(l => l.region === 'South');
-                else rows = rows.filter(l => l.staffCode === filter);
-            }
-
-            // Sort by start date descending (most recent first)
-            rows.sort((a, b) => b.startDate - a.startDate);
-
-            manageRowKeys = rows.map(r => leaveEntryKey(r));
-
-            if (rows.length === 0) {
-                tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:#6b7280;padding:20px;">No leave entries to show.</td></tr>';
-                return;
-            }
-
-            tbody.innerHTML = rows.map((entry, i) => {
-                const dateRange = entry.startDate.getTime() === entry.endDate.getTime()
-                    ? formatDateDisplay(entry.startDate) + ' ' + entry.startDate.getFullYear()
-                    : formatDateDisplay(entry.startDate) + ' – ' + formatDateDisplay(entry.endDate) + ' ' + entry.endDate.getFullYear();
-                return `
-                    <tr>
-                        <td>${escapeHtml(entry.staffName)}</td>
-                        <td>${escapeHtml(dateRange)}</td>
-                        <td>${escapeHtml(entry.leaveType)}</td>
-                        <td style="color:#6b7280;">${escapeHtml(entry.notes || '')}</td>
-                        <td class="manage-actions">
-                            <button data-action="edit" data-idx="${i}">✏️ Edit</button>
-                            <button class="btn-delete" data-action="delete" data-idx="${i}">🗑️ Delete</button>
-                        </td>
-                    </tr>
-                `;
-            }).join('');
-        }
-
-        // Event delegation on manage table
-        document.getElementById('manageTableBody').addEventListener('click', (e) => {
-            const btn = e.target.closest('button[data-action]');
-            if (!btn) return;
-            const idx = parseInt(btn.dataset.idx, 10);
-            const key = manageRowKeys[idx];
-            if (!key) return;
-            if (btn.dataset.action === 'edit') openEditLeaveModal(key);
-            else if (btn.dataset.action === 'delete') deleteLeaveFromManage(key);
-        });
-
-        // Re-render manage list when filter changes
-        document.getElementById('staffFilter').addEventListener('change', () => {
-            if (document.getElementById('managePanel').classList.contains('visible')) {
-                renderManageList();
-            }
-        });
-    </script>
+    ${footerHtml(data, 'leave')}`;
+}
+
+function nextWorkday(k) { let n = addDays(k, 1); while (dowOf(n) % 6 === 0 || data.publicHolidays[n]) n = addDays(n, 1); return n; }
+
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'who' || e.target.id === 'whoP') { state.who = e.target.value; render(); }
+});
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('button,[data-close]'); if (!t) return;
+  if (t.dataset.span != null) { state.span = +t.dataset.span; render(); }
+  else if (t.dataset.view) { state.view = t.dataset.view; render(); }
+  else if ('hl' in t.dataset) { state.hl = !state.hl; render(); }
+  else if ('manage' in t.dataset) { state.manage = !state.manage; render(); }
+  else if (t.dataset.pm) { state.pm += +t.dataset.pm; render(); }
+  else if (t.dataset.day) { state.sel = t.dataset.day; render(); }
+  else if ('add' in t.dataset) openModal(null);
+  else if (t.dataset.edit) openModal(t.dataset.edit);
+  else if (t.dataset.del) removeEntry(t.dataset.del);
+  else if (t.id === 'mDelete') removeEntry(editingKey);
+  else if ('close' in t.dataset) closeModal();
+  else if ('ics' in t.dataset) { navigator.clipboard && navigator.clipboard.writeText(ICS); t.textContent = 'Link copied'; }
+});
+
+// ---- Editor (same flow as the classic page: confirm, password, publish) ----
+const $ = (id) => document.getElementById(id);
+let editingKey = null;
+
+function modalError(msg) { const e = $('mErr'); e.textContent = msg || ''; e.style.display = msg ? 'block' : 'none'; }
+function openModal(key) {
+  const entry = key ? data.leave.find(l => entryKey(l) === key) : null;
+  if (key && !entry) { alert('Could not find that entry. It may have just been deleted. Reload the page.'); return; }
+  editingKey = key;
+  $('leaveForm').reset(); modalError('');
+  $('mTitle').textContent = entry ? 'Edit leave' : 'Add leave';
+  $('mSub').textContent = entry ? 'Changes publish to the live website.' : 'This publishes to the live website for everyone.';
+  $('mSave').textContent = entry ? 'Save changes' : 'Save and publish';
+  $('mDelete').style.display = entry ? '' : 'none';
+  if (entry) { $('mWho').value = entry.staffCode; $('mStart').value = entry.startDate; $('mEnd').value = entry.endDate; $('mType').value = entry.leaveType; $('mNotes').value = entry.notes || ''; }
+  else if (!['all', 'north', 'south'].includes(state.who)) $('mWho').value = state.who;
+  $('modal').classList.add('open');
+  setTimeout(() => $(entry ? 'mStart' : 'mWho').focus(), 50);
+}
+function closeModal() { $('modal').classList.remove('open'); editingKey = null; }
+function askPassword() {
+  const p = prompt('Enter publish password:');
+  if (p === null) return null;
+  if (!p.trim()) { alert('No password entered.'); return null; }
+  return p;
+}
+async function reload() { try { data = await loadData(); render(); } catch (e) { console.warn('reload after edit failed', e); } }
+
+$('leaveForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const fields = { staffCode: $('mWho').value, startDate: $('mStart').value, endDate: $('mEnd').value, leaveType: $('mType').value, notes: $('mNotes').value };
+  const bad = validate(fields); if (bad) { modalError(bad); return; }
+  const password = askPassword(); if (password === null) return;
+  const btn = $('mSave'), label = btn.textContent; btn.disabled = true; btn.textContent = 'Publishing…';
+  try {
+    const fresh = await fetchFresh();
+    const r = applySave(fresh, editingKey, makeEntry(fresh.staff || data.staff, fields));
+    if (r.error) { modalError(r.error); return; }
+    const out = await publish(password, fresh, r.message);
+    if (out.error) { modalError(out.error); return; }
+    const was = editingKey; closeModal();
+    alert(`${was ? 'Updated' : 'Added'}.\n\nThe live website will update in about 1 minute.`);
+    await reload();
+  } catch (e) { modalError(`Couldn't publish: ${e.message}`); }
+  finally { btn.disabled = false; btn.textContent = label; }
+});
+
+async function removeEntry(key) {
+  const entry = data.leave.find(l => entryKey(l) === key);
+  if (!entry) { alert('That entry no longer exists.'); return; }
+  if (!confirm(`Delete this leave entry?\n\n${entry.staffName}: ${range(entry)} (${entry.leaveType})\n\nThis will publish live to the website.`)) return;
+  const password = askPassword(); if (password === null) return;
+  try {
+    const fresh = await fetchFresh();
+    const r = applyDelete(fresh, key);
+    if (r.error) { alert(r.error); await reload(); return; }
+    const out = await publish(password, fresh, r.message);
+    if (out.error) { alert(out.error.replace('Close and reopen the editor, then try again.', 'Please try again in a moment.')); return; }
+    closeModal();
+    alert('Deleted.\n\nThe live website will update in about 1 minute.');
+    await reload();
+  } catch (e) { alert(`Couldn't delete: ${e.message}`); }
+}
+$('modal').addEventListener('mousedown', (e) => { if (e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('modal').classList.contains('open')) closeModal(); });
+
+loadData().then(d => {
+  data = d;
+  $('mWho').innerHTML = '<option value="">Select staff…</option>' + ['North', 'South'].map(r => `<optgroup label="${r}">${d.staff.filter(s => s.region === r).sort((a, b) => surname(a).localeCompare(surname(b))).map(s => `<option value="${esc(s.code)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('');
+  render(); onNewDay(render);
+}).catch(e => { showError(e.message); console.error(e); });
+</script>
 </body>
 </html>

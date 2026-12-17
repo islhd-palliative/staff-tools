@@ -5,7 +5,7 @@ import { parseKey, toKey, addDays, dowOf } from './cover-logic.js';
 // root set window.COVER_PAGES before loading (see scripts/build_cover_pages.py).
 export const PAGES = Object.assign({
   today: 'today-cover.html', roster: 'roster-cover.html', oncall: 'oncall-cover.html',
-  home: 'index.html', print: 'print-roster.html', lab: true, classic: null
+  home: 'home-cover.html', leave: 'leave-cover.html', admin: 'admin.html', print: 'print-roster.html', lab: true, classic: null
 }, (typeof window !== 'undefined' && window.COVER_PAGES) || {});
 
 export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
@@ -82,6 +82,7 @@ export function topbar(active) {
     ${link('today', PAGES.today, 'Today')}
     ${link('roster', PAGES.roster, 'Roster')}
     ${link('oncall', PAGES.oncall, 'On call')}
+    ${link('leave', PAGES.leave, 'Leave')}
     <span class="spacer"></span>${PAGES.lab ? '<span class="lab">LAB</span>' : ''}`;
 }
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the main Today / Roster / On call pages at the site root from the lab copies in v2/.
+"""Build the main Home / Today / Roster / On call / Leave pages at the site root from the lab copies in v2/.
 
 The root pages are the v2/*-cover.html pages with three differences: they load the
 stylesheet and modules from v2/lib/, they use the main page names, and they have no LAB tag.
@@ -8,10 +8,10 @@ Edit the v2 pages, then run:  python3 scripts/build_cover_pages.py
 import pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGES = {'today': 'today.html', 'roster': 'roster.html', 'oncall': 'oncall.html'}
+PAGES = {'today': 'today.html', 'roster': 'roster.html', 'oncall': 'oncall.html', 'leave': 'leave.html', 'home': 'index.html'}
 CONFIG = ("<script>window.COVER_PAGES = { today: 'today.html', roster: 'roster.html', oncall: 'oncall.html', "
-          "home: 'index.html', print: 'print-roster.html', lab: false, "
-          "classic: { today: 'today-classic.html', roster: 'roster-classic.html', oncall: 'oncall-classic.html' } };</script>\n")
+          "leave: 'leave.html', home: 'index.html', admin: 'admin.html', print: 'print-roster.html', lab: false, "
+          "classic: { today: 'today-classic.html', roster: 'roster-classic.html', oncall: 'oncall-classic.html', leave: 'leave-classic.html', home: 'index-classic.html' } };</script>\n")
 NOTE = "<!-- GENERATED from v2/%s by scripts/build_cover_pages.py. Edit that file, not this one. -->\n"
 
 for key, out in PAGES.items():

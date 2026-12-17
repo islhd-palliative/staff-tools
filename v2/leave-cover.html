@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Leave - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="lib/cover.css">
+</head>
+<body>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+
+<div class="modal-bg" id="modal"><form class="modal" id="leaveForm">
+  <div class="mh2" id="mTitle">Add leave</div>
+  <div class="mb">
+    <div class="stamp" id="mSub"></div>
+    <div><label for="mWho">Staff member</label><select id="mWho" required></select></div>
+    <div class="two"><div><label for="mStart">Start date</label><input type="date" id="mStart" required></div><div><label for="mEnd">End date</label><input type="date" id="mEnd" required></div></div>
+    <div><label for="mType">Leave type</label><select id="mType" required><option value="Annual Leave">Annual Leave</option><option value="Long Service Leave">Long Service Leave</option><option value="TESL">TESL (Study Leave)</option><option value="Unavailable">Unavailable</option></select></div>
+    <div><label for="mNotes">Notes (optional)</label><input type="text" id="mNotes" placeholder="e.g. EAPC Conference"></div>
+    <div class="err" id="mErr" style="display:none;margin:0"></div>
+    <div class="acts"><button type="button" class="btn danger" id="mDelete" style="margin-right:auto;display:none">Delete</button><button type="button" class="btn quiet" data-close>Cancel</button><button type="submit" class="btn solid" id="mSave">Save and publish</button></div>
+  </div>
+</form></div>
+
+<script type="module">
+import { addDays, dowOf, parseKey, toKey } from './lib/cover-logic.js';
+import { FIRST_NAMES, INITIALS } from './lib/cover-data.js';
+import { entryKey, validate, makeEntry, applySave, applyDelete, fetchFresh, publish } from './lib/leave-edit.js';
+import { esc, todayKey, loadData, showError, topbar, onNewDay, footerHtml, MONTHS } from './lib/cover-render.js';
+
+const SARA = 'https://sara.health.nsw.gov.au/customerportal?id=sc_cat_item&sys_id=160620bbdb9b6700b0d6bd16f49619cd';
+const ICS = 'https://islhd-palliative.github.io/staff-tools/leave.ics';
+const MON3 = MONTHS.map(m => m.slice(0, 3));
+const DOW3 = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+document.getElementById('topbar').innerHTML = topbar('leave');
+let data = null;
+const state = { who: 'all', view: 'cal', span: 6, hl: false, manage: false, pm: null, sel: null };
+
+const first = (code, full) => FIRST_NAMES[code] || (full || code).split(' ')[0];
+const ini = (code, full) => INITIALS[first(code, full)] || code;
+// One colour per person: cool shades in the north, warm in the south. Red is kept for "full" and today.
+const PCOL = { BT: '#1d4ed8', AL: '#6d3fc0', GB: '#0e7490', HY: '#0f7b52', MK: '#0284c7', RW: '#4d7c0f', LS: '#002664', SR: '#c2570c', Fadz: '#a3266f' };
+const pc = (code) => `style="--c:${PCOL[code] || '#475569'}"`;
+const typeCls = (t) => /Long Service/.test(t) ? 't-lsl' : /TESL/.test(t) ? 't-tesl' : /Unavailable/.test(t) ? 't-unavail' : 't-annual';
+const typeName = (t) => /Long Service/.test(t) ? 'Long service leave' : /TESL/.test(t) ? 'Study leave (TESL)' : /Unavailable/.test(t) ? 'Unavailable' : 'Annual leave';
+const typeShort = (t) => /Long Service/.test(t) ? 'LSL' : /TESL/.test(t) ? 'Study' : /Unavailable/.test(t) ? 'Unavail' : 'Leave';
+const sd = (k) => { const d = parseKey(k); return `${d.getDate()} ${MON3[d.getMonth()]}`; };
+const range = (l) => l.startDate === l.endDate ? sd(l.startDate) : `${sd(l.startDate)} – ${sd(l.endDate)}`;
+const regionOf = (code) => (data.staff.find(s => s.code === code) || {}).region;
+
+function matches(l) {
+  if (state.who === 'all') return true;
+  if (state.who === 'north') return l.region === 'North';
+  if (state.who === 'south') return l.region === 'South';
+  return l.staffCode === state.who;
+}
+const matches2 = (s) => state.who === 'all' || (state.who === 'north' && s.region === 'North') || (state.who === 'south' && s.region === 'South') || s.code === state.who;
+const surname = (s) => s.name.split(' ').pop();
+const byRegion = () => ['North', 'South'].flatMap(r => data.staff.filter(s => s.region === r).sort((a, b) => surname(a).localeCompare(surname(b))));
+// Last month the calendar reaches: December next year, or later if leave is booked beyond it.
+const lastMonth = () => { const y = new Date().getFullYear() + 1; const far = data.leave.reduce((m, l) => l.endDate > m ? l.endDate : m, ''); return Math.max(y * 12 + 11, far ? +far.slice(0, 4) * 12 + (+far.slice(5, 7) - 1) : 0); };
+const onDay = (k) => data.leave.filter(l => l.startDate <= k && k <= l.endDate);
+
+// Same rule as the current page: one away at a time in each region.
+function avail(k) {
+  const dow = dowOf(k);
+  if (dow === 0 || dow === 6 || data.publicHolidays[k]) return null;
+  const all = onDay(k);
+  const full = (r, skip) => all.some(l => l.region === r && l.staffCode !== skip);
+  const w = state.who;
+  if (w === 'north' || w === 'south') return full(w === 'north' ? 'North' : 'South') ? 'full' : 'free';
+  if (w !== 'all') {
+    if (all.some(l => l.staffCode === w)) return 'booked';
+    return full(regionOf(w), w) ? 'full' : 'free';
+  }
+  const n = full('North'), s = full('South');
+  return n && s ? 'full' : n || s ? 'limited' : 'free';
+}
+const AVWORD = { free: 'Free', limited: 'One region free', full: 'Full', booked: 'Already booked' };
+
+function monthCells(y, m) {
+  const out = [];
+  const days = new Date(y, m + 1, 0).getDate();
+  for (let d = 1; d <= days; d++) {
+    const k = toKey(new Date(y, m, d)), dow = dowOf(k);
+    if (dow >= 1 && dow <= 5) out.push({ k, d, dow });
+  }
+  return out;
+}
+
+function deskMonth(y, m, today) {
+  const cells = monthCells(y, m);
+  const person = !['all', 'north', 'south'].includes(state.who);
+  let h = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].map(x => `<div class="dow">${x}</div>`).join('');
+  for (let i = 1; i < cells[0].dow; i++) h += '<div class="mday pad"></div>';
+  for (const c of cells) {
+    const ph = data.publicHolidays[c.k], a = avail(c.k);
+    const lv = onDay(c.k).filter(matches);
+    const chips = lv.map(l => `<span class="chip p ${typeCls(l.leaveType)}" ${pc(l.staffCode)} title="${esc(first(l.staffCode, l.staffName))}: ${esc(typeName(l.leaveType))}${l.notes ? ': ' + esc(l.notes) : ''}">${esc(person ? typeShort(l.leaveType) : ini(l.staffCode, l.staffName))}</span>`).join('');
+    const cls = ['mday', ph ? 'off' : '', c.k === today ? 'today' : '', a === 'free' ? 'can' : a ? 'cant' : ''].join(' ');
+    h += `<div class="${cls}"><div class="d">${c.d}${a ? `<i class="av ${a}" title="${AVWORD[a]}"></i>` : ''}</div>` +
+      (ph ? `<div class="phn" title="${esc(ph)}">Public holiday</div>` : '') + `<div class="chips">${chips}</div></div>`;
+  }
+  return `<div class="week"><div class="view-label">${MONTHS[m]} ${y}</div><div class="month">${h}</div></div>`;
+}
+
+// By-person view: one row each, one thin column per weekday, six months to a block.
+function timeline(startIdx, nMonths, today) {
+  let out = '';
+  for (let b = 0; b < nMonths; b += 6) {
+    const ms = [];
+    for (let i = b; i < Math.min(b + 6, nMonths); i++) { const idx = startIdx + i; if (idx > lastMonth()) break; ms.push({ y: Math.floor(idx / 12), m: idx % 12, cells: monthCells(Math.floor(idx / 12), idx % 12) }); }
+    if (!ms.length) break;
+    const days = ms.flatMap(x => x.cells.map((c, i) => ({ ...c, m1: i === 0 })));
+    const head = `<div class="tlrow tlhead"><div class="tlname"></div><div class="tlcells">${ms.map(x => `<div class="tlm" style="flex:${x.cells.length}">${MONTHS[x.m]} ${x.y}</div>`).join('')}</div></div>`;
+    const cellCls = (c) => `tlc${c.m1 ? ' m1' : c.dow === 1 ? ' mon' : ''}${c.k === today ? ' now' : ''}${data.publicHolidays[c.k] ? ' ph' : ''}`;
+    const row = (s) => `<div class="tlrow"><div class="tlname"><i class="pdot" ${pc(s.code)}></i>${esc(first(s.code, s.name))}</div><div class="tlcells">${days.map(c => {
+      const l = data.leave.find(l => l.staffCode === s.code && l.startDate <= c.k && c.k <= l.endDate);
+      return `<i class="${cellCls(c)}${l ? ' p ' + typeCls(l.leaveType) : ''}" ${pc(s.code)} title="${sd(c.k)}${l ? ': ' + esc(first(s.code, s.name)) + ', ' + esc(typeName(l.leaveType)) + (l.notes ? ' (' + esc(l.notes) + ')' : '') : ''}"></i>`;
+    }).join('')}</div></div>`;
+    const sum = (r) => `<div class="tlrow tlsum"><div class="tlname">${r} free?</div><div class="tlcells">${days.map(c => {
+      const ph = data.publicHolidays[c.k], full = onDay(c.k).some(l => l.region === r);
+      return `<i class="${cellCls(c)}${ph ? '' : full ? ' full' : ' free'}" title="${sd(c.k)}: ${ph ? esc(ph) : r + (full ? ' full' : ' free')}"></i>`;
+    }).join('')}</div></div>`;
+    const grp = (r) => (state.who === 'south' && r === 'North') || (state.who === 'north' && r === 'South') ? '' :
+      `<div class="tlgrp">${r}</div>` + data.staff.filter(s => s.region === r && (['all', 'north', 'south'].includes(state.who) || s.code === state.who))
+        .sort((a, b) => a.name.split(' ').pop().localeCompare(b.name.split(' ').pop())).map(row).join('') + sum(r);
+    out += `<div class="tl">${head}${grp('North')}${grp('South')}</div>`;
+  }
+  return out;
+}
+
+function phoneMonth(y, m, today) {
+  const cells = monthCells(y, m);
+  let h = ['M', 'T', 'W', 'T', 'F'].map(x => `<div class="mh">${x}</div>`).join('');
+  for (let i = 1; i < cells[0].dow; i++) h += '<div class="mc pad"></div>';
+  for (const c of cells) {
+    const ph = data.publicHolidays[c.k], a = avail(c.k);
+    const lv = onDay(c.k).filter(matches);
+    const cls = ['mc', ph ? 'off' : '', c.k === today ? 'today' : '', c.k === state.sel ? 'sel' : '', a === 'free' ? 'can' : a ? 'cant' : ''].join(' ');
+    h += `<button class="${cls}" data-day="${c.k}"><span class="n">${c.d}</span>` +
+      (ph ? '<div class="phs">Holiday</div>' : `<div class="bars">${lv.map(l => `<i class="p ${typeCls(l.leaveType)}" ${pc(l.staffCode)}></i>`).join('')}</div>${a ? `<i class="av ${a}"></i>` : ''}`) + '</button>';
+  }
+  return `<div class="mcal">${h}</div>`;
+}
+
+function dayPanel(k) {
+  const d = parseKey(k), ph = data.publicHolidays[k], lv = onDay(k);
+  const rows = lv.map(l => `<div class="pl row-leave"><div class="l"><div><div class="t">${esc(first(l.staffCode, l.staffName))}</div><div class="s">${esc(typeName(l.leaveType))} · ${range(l)}${l.notes ? ' · ' + esc(l.notes) : ''}</div></div></div></div>`).join('');
+  const all = onDay(k), nf = all.some(l => l.region === 'North'), sf = all.some(l => l.region === 'South');
+  const line = ph ? `Public holiday: <b>${esc(ph)}</b>` : `North: <b>${nf ? 'full' : 'free'}</b> · South: <b>${sf ? 'full' : 'free'}</b>`;
+  return `<div class="paneltitle">${DOW3[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]}</div>
+    <div class="plist">${rows || '<div class="pl"><div class="nocons">Nobody away</div></div>'}<div class="pl quietline">${line}</div></div>`;
+}
+
+function render() {
+  const today = todayKey();
+  const now = parseKey(today);
+  const whoName = state.who === 'all' ? null : state.who === 'north' ? 'North' : state.who === 'south' ? 'South' : first(state.who);
+  const person = !['all', 'north', 'south'].includes(state.who);
+
+  const opt = (v, t) => `<option value="${v}"${state.who === v ? ' selected' : ''}>${esc(t)}</option>`;
+  const grp = (r) => data.staff.filter(s => s.region === r).sort((a, b) => a.name.split(' ').pop().localeCompare(b.name.split(' ').pop())).map(s => opt(s.code, s.name)).join('');
+  const select = (id, cls) => `<select id="${id}" class="${cls}" aria-label="Show leave for">${opt('all', 'Everyone')}${opt('north', 'North only')}${opt('south', 'South only')}<optgroup label="North">${grp('North')}</optgroup><optgroup label="South">${grp('South')}</optgroup></select>`;
+  const spanBtn = (n, t) => `<button data-span="${n}"${state.span === n ? ' class="cur"' : ''}>${t}</button>`;
+
+  const awayNow = onDay(today).filter(l => l.leaveType !== 'Unavailable');
+  const lvNow = awayNow.length ? awayNow.map(l => `<span class="lv p" ${pc(l.staffCode)}>${esc(first(l.staffCode, l.staffName))}</span>`).join('') : '<span class="stamp">Nobody on leave</span>';
+  const back = awayNow.map(l => `${esc(first(l.staffCode, l.staffName))} back ${sd(nextWorkday(l.endDate))}`).join(' · ');
+  const upcoming = data.leave.filter(l => l.startDate > today && matches(l)).sort((a, b) => a.startDate.localeCompare(b.startDate));
+  const upList = (n) => upcoming.slice(0, n).map(l => `<li><span><span class="w">${esc(first(l.staffCode, l.staffName))}</span> <span class="chip ${typeCls(l.leaveType)}">${esc(typeName(l.leaveType))}</span></span><span class="when">${range(l)}</span></li>`).join('') || '<li><span class="stamp">Nothing booked</span></li>';
+
+  const count = state.span === 0 ? 60 : state.span;
+  let months = '';
+  for (let i = 0; i < count; i++) {
+    const idx = now.getFullYear() * 12 + now.getMonth() + i;
+    if (idx > lastMonth()) break;
+    months += deskMonth(Math.floor(idx / 12), idx % 12, today);
+  }
+
+  if (state.pm == null) state.pm = now.getFullYear() * 12 + now.getMonth();
+  if (!state.sel) state.sel = dowOf(today) % 6 === 0 ? addDays(today, dowOf(today) === 6 ? 2 : 1) : today;
+  const py = Math.floor(state.pm / 12), pmo = state.pm % 12;
+
+  const key = `<div class="legend" style="margin-top:6px">
+      ${state.view === 'cal' ? byRegion().filter(matches2).map(s => `<span class="k"><span class="chip p t-annual" ${pc(s.code)}>${esc(ini(s.code, s.name))}</span> ${esc(first(s.code, s.name))}</span>`).join('') + '</div><div class="legend" style="margin-top:8px">' : ''}
+      <span class="k"><span class="chip p t-annual" style="--c:#475569">AB</span> Annual leave</span>
+      <span class="k"><span class="chip p t-tesl" style="--c:#475569">AB</span> Study leave (TESL)</span>
+      <span class="k"><span class="chip p t-lsl" style="--c:#475569">AB</span> Long service</span>
+      <span class="k"><span class="chip t-unavail">AB</span> Unavailable</span>
+      <span class="k"><i class="av free"></i> Leave is free</span>
+      ${person ? '<span class="k"><i class="av booked"></i> Already booked</span>' : '<span class="k"><i class="av limited"></i> One region free</span>'}
+      <span class="k"><i class="av full"></i> Full</span>
+    </div>`;
+  const hlLabel = person ? `Show days ${esc(whoName)} could take` : 'Show free days';
+  const startIdx = now.getFullYear() * 12 + now.getMonth();
+  const tools = `<button class="btn${state.view === 'cal' ? ' on' : ''}" data-view="cal">Calendar</button><button class="btn${state.view === 'people' ? ' on' : ''}" data-view="people">By person</button><span style="width:10px"></span><button class="btn${state.hl ? ' on' : ''}" data-hl>${hlLabel}</button>`;
+  const links = `<a class="btn" href="${SARA}" target="_blank" rel="noopener">Apply for leave →</a><button class="btn quiet" data-ics>Add to my calendar</button>`;
+
+  const manage = state.manage ? `<table class="manage" style="margin-top:12px"><thead><tr><th>Who</th><th>Dates</th><th>Type</th><th>Note</th><th></th></tr></thead><tbody>${
+    data.leave.filter(matches).sort((a, b) => b.startDate.localeCompare(a.startDate)).map(l =>
+      `<tr><td><b>${esc(l.staffName)}</b></td><td>${range(l)} ${parseKey(l.endDate).getFullYear()}</td><td>${esc(typeName(l.leaveType))}</td><td>${esc(l.notes || '')}</td><td><button class="btn quiet" data-edit="${esc(entryKey(l))}">Edit</button> <button class="btn danger" data-del="${esc(entryKey(l))}">Delete</button></td></tr>`).join('')
+      || '<tr><td colspan="5">No leave entries to show.</td></tr>'}</tbody></table>` : '';
+
+  document.title = 'Leave - ISLHD Palliative Care';
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div><span class="tag">Leave</span><h1>Leave calendar</h1>
+      <div class="sub">One consultant away at a time in the north, and one in the south</div></div>
+      <div class="nav desk">${select('who', '')}<span class="gap"></span>${spanBtn(6, '6 months')}${spanBtn(12, '12 months')}${spanBtn(0, 'All')}</div></div></header>
+    <div class="body${state.hl ? ' hl' : ''}">
+      <div class="phone" style="margin-bottom:10px">${select('whoP', 'field')}</div>
+      <div class="card lvcard phone"><h2>On leave today</h2>${lvNow}${back ? `<div class="next">${back}</div>` : ''}</div>
+      <div class="strip desk"><b>On leave today</b> ${lvNow}${back ? `<span class="stamp">${back}</span>` : ''}
+        <span class="sep"></span><b>Next${whoName ? ' · ' + esc(whoName) : ''}</b> ${upcoming.slice(0, 3).map(l => `<span>${esc(first(l.staffCode, l.staffName))} <span class="stamp">${range(l)}</span></span>`).join('') || '<span class="stamp">nothing booked</span>'}</div>
+
+      <div class="desk">
+        <div class="lvtools">${tools}<span class="spacer"></span>${links}</div>
+        ${key}
+        ${state.view === 'cal' ? `<div class="months">${months}</div>` : timeline(startIdx, count, today)}
+        <div class="editbox"><b>Editing</b><span>Password needed. Changes publish to the live site.</span><span class="spacer" style="flex:1"></span>
+          <button class="btn solid" data-add>Add leave</button><button class="btn${state.manage ? ' on' : ''}" data-manage>Manage entries</button></div>
+        ${manage}
+      </div>
+
+      <div class="phone">
+        <div class="mnav"><button data-pm="-1" aria-label="Previous month">‹</button><div class="paneltitle">${MONTHS[pmo]} ${py}</div><button data-pm="1" aria-label="Next month">›</button></div>
+        ${phoneMonth(py, pmo, today)}
+        <div class="dotkey"><span><i class="av free"></i> free</span>${person ? '<span><i class="av booked"></i> booked</span>' : '<span><i class="av limited"></i> one region free</span>'}<span><i class="av full"></i> full</span><span><i class="lvbar" style="width:14px;margin:0;display:inline-block"></i> someone away</span></div>
+        <button class="btn big${state.hl ? ' on' : ''}" data-hl style="width:100%">${hlLabel}</button>
+        ${dayPanel(state.sel)}
+        <div class="paneltitle">Coming up${whoName ? ' · ' + esc(whoName) : ''}</div>
+        <div class="plist">${upcoming.slice(0, 8).map(l => `<div class="pl"><div class="l"><div><div class="t">${esc(first(l.staffCode, l.staffName))}</div><div class="s">${esc(typeName(l.leaveType))}${l.notes ? ' · ' + esc(l.notes) : ''}</div></div></div><div class="r"><b>${range(l)}</b></div></div>`).join('') || '<div class="pl"><div class="nocons">Nothing booked</div></div>'}</div>
+        <a class="biglink" href="${SARA}" target="_blank" rel="noopener">Apply for leave →</a>
+        <button class="btn big quiet" data-add style="width:100%">Add leave (password needed)</button>
+      </div>
+    </div>
+    ${footerHtml(data, 'leave')}`;
+}
+
+function nextWorkday(k) { let n = addDays(k, 1); while (dowOf(n) % 6 === 0 || data.publicHolidays[n]) n = addDays(n, 1); return n; }
+
+document.addEventListener('change', (e) => {
+  if (e.target.id === 'who' || e.target.id === 'whoP') { state.who = e.target.value; render(); }
+});
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('button,[data-close]'); if (!t) return;
+  if (t.dataset.span != null) { state.span = +t.dataset.span; render(); }
+  else if (t.dataset.view) { state.view = t.dataset.view; render(); }
+  else if ('hl' in t.dataset) { state.hl = !state.hl; render(); }
+  else if ('manage' in t.dataset) { state.manage = !state.manage; render(); }
+  else if (t.dataset.pm) { state.pm += +t.dataset.pm; render(); }
+  else if (t.dataset.day) { state.sel = t.dataset.day; render(); }
+  else if ('add' in t.dataset) openModal(null);
+  else if (t.dataset.edit) openModal(t.dataset.edit);
+  else if (t.dataset.del) removeEntry(t.dataset.del);
+  else if (t.id === 'mDelete') removeEntry(editingKey);
+  else if ('close' in t.dataset) closeModal();
+  else if ('ics' in t.dataset) { navigator.clipboard && navigator.clipboard.writeText(ICS); t.textContent = 'Link copied'; }
+});
+
+// ---- Editor (same flow as the classic page: confirm, password, publish) ----
+const $ = (id) => document.getElementById(id);
+let editingKey = null;
+
+function modalError(msg) { const e = $('mErr'); e.textContent = msg || ''; e.style.display = msg ? 'block' : 'none'; }
+function openModal(key) {
+  const entry = key ? data.leave.find(l => entryKey(l) === key) : null;
+  if (key && !entry) { alert('Could not find that entry. It may have just been deleted. Reload the page.'); return; }
+  editingKey = key;
+  $('leaveForm').reset(); modalError('');
+  $('mTitle').textContent = entry ? 'Edit leave' : 'Add leave';
+  $('mSub').textContent = entry ? 'Changes publish to the live website.' : 'This publishes to the live website for everyone.';
+  $('mSave').textContent = entry ? 'Save changes' : 'Save and publish';
+  $('mDelete').style.display = entry ? '' : 'none';
+  if (entry) { $('mWho').value = entry.staffCode; $('mStart').value = entry.startDate; $('mEnd').value = entry.endDate; $('mType').value = entry.leaveType; $('mNotes').value = entry.notes || ''; }
+  else if (!['all', 'north', 'south'].includes(state.who)) $('mWho').value = state.who;
+  $('modal').classList.add('open');
+  setTimeout(() => $(entry ? 'mStart' : 'mWho').focus(), 50);
+}
+function closeModal() { $('modal').classList.remove('open'); editingKey = null; }
+function askPassword() {
+  const p = prompt('Enter publish password:');
+  if (p === null) return null;
+  if (!p.trim()) { alert('No password entered.'); return null; }
+  return p;
+}
+async function reload() { try { data = await loadData(); render(); } catch (e) { console.warn('reload after edit failed', e); } }
+
+$('leaveForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const fields = { staffCode: $('mWho').value, startDate: $('mStart').value, endDate: $('mEnd').value, leaveType: $('mType').value, notes: $('mNotes').value };
+  const bad = validate(fields); if (bad) { modalError(bad); return; }
+  const password = askPassword(); if (password === null) return;
+  const btn = $('mSave'), label = btn.textContent; btn.disabled = true; btn.textContent = 'Publishing…';
+  try {
+    const fresh = await fetchFresh();
+    const r = applySave(fresh, editingKey, makeEntry(fresh.staff || data.staff, fields));
+    if (r.error) { modalError(r.error); return; }
+    const out = await publish(password, fresh, r.message);
+    if (out.error) { modalError(out.error); return; }
+    const was = editingKey; closeModal();
+    alert(`${was ? 'Updated' : 'Added'}.\n\nThe live website will update in about 1 minute.`);
+    await reload();
+  } catch (e) { modalError(`Couldn't publish: ${e.message}`); }
+  finally { btn.disabled = false; btn.textContent = label; }
+});
+
+async function removeEntry(key) {
+  const entry = data.leave.find(l => entryKey(l) === key);
+  if (!entry) { alert('That entry no longer exists.'); return; }
+  if (!confirm(`Delete this leave entry?\n\n${entry.staffName}: ${range(entry)} (${entry.leaveType})\n\nThis will publish live to the website.`)) return;
+  const password = askPassword(); if (password === null) return;
+  try {
+    const fresh = await fetchFresh();
+    const r = applyDelete(fresh, key);
+    if (r.error) { alert(r.error); await reload(); return; }
+    const out = await publish(password, fresh, r.message);
+    if (out.error) { alert(out.error.replace('Close and reopen the editor, then try again.', 'Please try again in a moment.')); return; }
+    closeModal();
+    alert('Deleted.\n\nThe live website will update in about 1 minute.');
+    await reload();
+  } catch (e) { alert(`Couldn't delete: ${e.message}`); }
+}
+$('modal').addEventListener('mousedown', (e) => { if (e.target.id === 'modal') closeModal(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && $('modal').classList.contains('open')) closeModal(); });
+
+loadData().then(d => {
+  data = d;
+  $('mWho').innerHTML = '<option value="">Select staff…</option>' + ['North', 'South'].map(r => `<optgroup label="${r}">${d.staff.filter(s => s.region === r).sort((a, b) => surname(a).localeCompare(surname(b))).map(s => `<option value="${esc(s.code)}">${esc(s.name)}</option>`).join('')}</optgroup>`).join('');
+  render(); onNewDay(render);
+}).catch(e => { showError(e.message); console.error(e); });
+</script>
+</body>
+</html>
