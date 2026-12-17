@@ -441,7 +441,8 @@
             try {
                 const node = document.getElementById('rosterRoot');
                 const canvas = await h2c(node, { scale: 2, useCORS: true, backgroundColor: '#ffffff' });
-                const pdf = new JsPDF({ unit: 'mm', format: 'a4', orientation: 'landscape' });
+                // compress: true deflates the page image; without it the PDF is ~12 MB.
+                const pdf = new JsPDF({ unit: 'mm', format: 'a4', orientation: 'landscape', compress: true });
                 const margin = 5;
                 const availW = pdf.internal.pageSize.getWidth() - margin * 2;   // 287mm
                 const availH = pdf.internal.pageSize.getHeight() - margin * 2;  // 200mm
@@ -451,7 +452,7 @@
                 let h = (canvas.height * w) / canvas.width;
                 if (h > availH) { h = availH; w = (canvas.width * h) / canvas.height; }
                 const x = margin + (availW - w) / 2; // centre horizontally
-                pdf.addImage(canvas.toDataURL('image/png'), 'PNG', x, margin, w, h);
+                pdf.addImage(canvas.toDataURL('image/png'), 'PNG', x, margin, w, h, undefined, 'FAST');
                 pdf.save(document.title + '.pdf');
                 status.textContent = 'Saved.';
                 status.className = '';
