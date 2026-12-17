@@ -35,7 +35,9 @@ export const ROWS = [
 ];
 
 // Weekly models. Each person maps day-of-week (1 = Mon ... 5 = Fri) to a row key.
-// 'cover' is what shows where no consultant is on site.
+// 'cover' could name non-consultant cover for a row and day. It is left empty: these
+// pages show consultants only in the site cells (per Ben, 17 Dec 2026). Registrars have
+// their own column on Today.
 // A model with from: null is held back and never used.
 export const MODELS = [
   {
@@ -53,11 +55,7 @@ export const MODELS = [
       SR:   { 1: 'sthHosp', 2: 'sthHosp', 3: 'sthComm', 4: 'sthComm', 5: 'sthHosp' },
       Fadz: { 1: 'sthComm', 3: 'sthComm', 4: 'sthHosp', 5: 'sthComm' }
     },
-    cover: {
-      pcu: { 3: 'Registrar' },
-      twh: { 2: 'CNS + Registrar', 4: 'CNS + Registrar' },
-      shh: { 2: 'CNS' }
-    }
+    cover: {}
   },
   {
     id: 'y2027',
@@ -78,11 +76,7 @@ export const MODELS = [
       SR:   { 1: 'sthHosp', 2: 'sthHosp', 3: 'sthComm', 4: 'sthComm', 5: 'sthHosp' },
       Fadz: { 1: 'sthComm', 3: 'sthComm', 4: 'sthHosp', 5: 'sthComm' }
     },
-    cover: {
-      pcu: { 3: 'Registrar' },
-      twh: { 2: 'CNS + Registrar', 4: 'CNS + Registrar' },
-      shh: { 2: 'CNS' }
-    }
+    cover: {}
   }
 ];
 

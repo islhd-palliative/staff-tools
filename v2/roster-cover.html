@@ -21,7 +21,6 @@ document.getElementById('topbar').innerHTML = topbar('roster');
 let data = null;
 
 const ini = (name) => INITIALS[name] || name;
-const SHORT = { 'CNS + Registrar': 'CNS+Reg', 'Registrar': 'Reg', 'CNS': 'CNS' };
 
 // One compact chip per service for the month view.
 function chip(row, cell) {
@@ -29,7 +28,7 @@ function chip(row, cell) {
   let text, cls = `chip c-${row.key}`, title = row.label + ': ';
   if (cell.t === 'name') { text = cell.names.map(ini).join('+'); title += cell.names.join(' + '); }
   else if (cell.t === 'tele') { text = ini(cell.label.split(' ')[0]); cls += ' tele'; title += cell.label; }
-  else { text = SHORT[cell.label] || cell.label; cls += ' cov'; title += cell.label + ' (consultant advice available)'; }
+  else { text = cell.label; cls += ' cov'; title += cell.label; }
   if (cell.note) title += ` (${cell.note})`;
   return `<span class="${cls}" title="${esc(title)}">${esc(text)}</span>`;
 }

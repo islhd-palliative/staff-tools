@@ -105,8 +105,7 @@ t('weekly model outside the holiday period: Tue 8 Dec 2026', () => {
   assert.equal(d.label, 'November 2026 weekly model');
   assert.equal(names(d.cells.pcu), 'Greg');
   assert.equal(names(d.cells.comm), 'Muoi');
-  assert.equal(names(d.cells.twh), 'CNS + Registrar');
-  assert.equal(d.cells.twh.t, 'cover');
+  assert.equal(d.cells.twh.t, 'none');                // consultants only: no CNS or registrar labels
   assert.equal(names(d.cells.support), 'Angela');
   assert.equal(names(d.cells.sthHosp), 'Steph');
 });
@@ -126,7 +125,7 @@ t('2027 model starts Mon 1 Feb 2027, with Luke and the new registrars', () => {
   assert.equal(d.label, '2027 weekly model (provisional)');
   assert.equal(names(d.cells.comm), 'Luke');
   assert.equal(names(d.cells.shh), 'Helen');
-  assert.equal(names(d.cells.twh), 'CNS + Registrar');
+  assert.equal(d.cells.twh.t, 'none');
   assert.deepEqual(d.regs.twh.map(r => r.name), ['Emily Murray', 'Mian Yang']);
   assert.deepEqual(d.regs.pcu.map(r => r.name), ['Michelle Petersen']);
   assert.equal(d.regs.sthHosp, undefined);

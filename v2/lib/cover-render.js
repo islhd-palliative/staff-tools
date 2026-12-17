@@ -152,7 +152,6 @@ export function legendHtml(opts = {}) {
     <span class="k"><span class="swatch smo"></span><b>On-site consultant</b></span>
     <span class="k"><span class="swatch tl"></span><b>Telesupport</b>&nbsp;(phone and video)</span>
     ${opts.registrar ? '<span class="k"><span class="swatch rg"></span><b>Registrar</b></span>' : ''}
-    <span class="k"><i>CNS / Registrar</i>&nbsp;led, consultant advice available</span>
     <span class="k"><b>–</b>&nbsp;no consultant on site</span>
     ${opts.chg ? '<span class="k"><span class="swatch cg"></span>Differs from the November model</span>' : ''}
   </div>`;
