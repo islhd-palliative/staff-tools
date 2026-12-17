@@ -14,7 +14,7 @@
 <script type="module">
 import { dayView, weekView, mondayOf, addDays, dayName, isValidKey } from './lib/cover-logic.js';
 import { esc, todayKey, longDate, weekLabel, loadData, showError, stamp, cellHtml, regHtml,
-         topbar, param, onNewDay, weekHtml, legendHtml, dayListHtml } from './lib/cover-render.js';
+         topbar, param, onNewDay, weekHtml, legendHtml, dayListHtml, PAGES, footerHtml } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('today');
 let data = null;
@@ -40,7 +40,7 @@ function render() {
   }).join('');
   const nav = `<div class="nav">
       <a href="?date=${addDays(key, -1)}" aria-label="Previous day">‹</a>
-      <a href="today-cover.html"${key === today ? ' class="cur"' : ''}>Today</a>
+      <a href="${PAGES.today}"${key === today ? ' class="cur"' : ''}>Today</a>
       <a href="?date=${next}" aria-label="Next day">›</a>
       <span class="gap"></span>${chips}
     </div>`;
@@ -96,15 +96,15 @@ function render() {
       <div class="desk">
         ${sites}
         <div class="wk" style="margin-top:24px"><div class="view-label">This week · ${weekLabel(monday)}</div>
-          <a class="stamp" href="roster-cover.html?date=${key}">Open the roster →</a></div>
+          <a class="stamp" href="${PAGES.roster}?date=${key}">Open the roster →</a></div>
         ${w.anySites ? weekHtml(w, key) : '<div class="quiet">No site roster is held for this week.</div>'}
       </div>
       <div class="phone">
         ${dayListHtml(v)}
-        <a class="biglink" href="roster-cover.html?date=${key}">Week and month view →</a>
+        <a class="biglink" href="${PAGES.roster}?date=${key}">Week and month view →</a>
       </div>
     </div>
-    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+    ${footerHtml(data, 'today')}`;
 }
 
 loadData().then(d => { data = d; render(); onNewDay(render); })

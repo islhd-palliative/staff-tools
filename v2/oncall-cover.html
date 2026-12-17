@@ -13,7 +13,7 @@
 <div class="sheet" id="sheet"></div>
 <script type="module">
 import { onCallFor, parseKey, toKey, isValidKey } from './lib/cover-logic.js';
-import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, isPhone, MONTHS } from './lib/cover-render.js';
+import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, isPhone, MONTHS, PAGES, footerHtml } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('oncall');
 let data = null;
@@ -62,7 +62,7 @@ function render() {
   const monthParam = `${y}-${String(m + 1).padStart(2, '0')}`;
   const nav = `<div class="nav">
       <a href="?date=${prev}" aria-label="Previous month">‹</a>
-      <a href="oncall-cover.html">This month</a>
+      <a href="${PAGES.oncall}">This month</a>
       <a href="?date=${next}" aria-label="Next month">›</a>
       <span class="gap"></span>
       <select id="hl" aria-label="Highlight a doctor">${opts}</select>
@@ -78,11 +78,11 @@ function render() {
         <span class="k"><span class="swatch" style="background:var(--wash)"></span>Weekend</span>
         <span class="k"><span class="swatch" style="background:#fdeef1"></span>Public holiday</span>
         <span class="k"><span class="swatch" style="outline:2px solid var(--red)"></span>Today</span>
-        ${rostered ? `<span class="k"><a href="print-roster.html?month=${monthParam}">Printable version with contact numbers →</a></span>` : ''}
+        ${rostered ? `<span class="k"><a href="${PAGES.print}?month=${monthParam}">Printable version with contact numbers →</a></span>` : ''}
       </div>
       <p class="tbl-note">If one doctor is not available, try the next. Check your email for changes made after publication.</p>
     </div>
-    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+    ${footerHtml(data, 'oncall')}`;
   document.getElementById('hl').addEventListener('change', e => { highlight = e.target.value; render(); });
   // On a phone the month is a list: start at today, not at the 1st.
   const now = document.querySelector('.ocday.today');

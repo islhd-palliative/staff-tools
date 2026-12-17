@@ -15,7 +15,7 @@
 import { weekView, dayView, resolveDay, onCallFor, mondayOf, addDays, parseKey, toKey, isValidKey } from './lib/cover-logic.js';
 import { ROWS, INITIALS, FIRST_NAMES } from './lib/cover-data.js';
 import { esc, todayKey, weekLabel, loadData, showError, stamp, topbar, param, onNewDay,
-         weekHtml, legendHtml, dayListHtml, longDate, MONTHS } from './lib/cover-render.js';
+         weekHtml, legendHtml, dayListHtml, longDate, MONTHS, PAGES, footerHtml } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('roster');
 let data = null;
@@ -57,7 +57,7 @@ function monthHtml(year, month, today) {
       const away = day.leave.map(n => `<span class="chip lv" title="On leave: ${esc(n)}">${esc(ini(n))}</span>`).join('');
       inner = `<div class="chips">${chips}</div>${away ? `<div class="chips">${away}</div>` : ''}`;
     }
-    h += `<a class="mday${key === today ? ' today' : ''}${day.ph ? ' off' : ''}" href="today-cover.html?date=${key}"><div class="d">${label}</div>${inner}</a>`;
+    h += `<a class="mday${key === today ? ' today' : ''}${day.ph ? ' off' : ''}" href="${PAGES.today}?date=${key}"><div class="d">${label}</div>${inner}</a>`;
   }
   h += '</div>';
   const keyRows = ROWS.map(r => `<span class="chip c-${r.key}">${esc(r.label)}</span>`).join(' ');
@@ -99,7 +99,7 @@ function showDay(key, selector) {
   document.querySelectorAll(selector).forEach(b => b.classList.toggle(selector === '.mc' ? 'sel' : 'on', b.dataset.key === key));
   panel.innerHTML = `<div class="paneltitle">${longDate(key)}</div>` +
     dayListHtml(dayView(key, data), { leave: true, oncall: true }) +
-    `<a class="biglink" href="today-cover.html?date=${key}">Open this day →</a>`;
+    `<a class="biglink" href="${PAGES.today}?date=${key}">Open this day →</a>`;
 }
 
 function render() {
@@ -145,7 +145,7 @@ function render() {
   document.getElementById('sheet').innerHTML = `
     <header><div class="row"><div><span class="tag">Roster</span><h1>${title}</h1><div class="sub">${sub}</div></div>${nav}</div></header>
     <div class="body">${body}</div>
-    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+    ${footerHtml(data, 'roster')}`;
 
   const buttons = [...document.querySelectorAll(daySelector)].filter(b => b.dataset.key);
   buttons.forEach(b => b.addEventListener('click', () => showDay(b.dataset.key, daySelector)));

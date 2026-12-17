@@ -1,6 +1,13 @@
 // Shared rendering helpers for the cover-style pages (Today, Roster, On call).
 import { parseKey, toKey, addDays, dowOf } from './cover-logic.js';
 
+// Page names. The lab copies under /v2/ use the defaults; the main pages at the site
+// root set window.COVER_PAGES before loading (see scripts/build_cover_pages.py).
+export const PAGES = Object.assign({
+  today: 'today-cover.html', roster: 'roster-cover.html', oncall: 'oncall-cover.html',
+  home: 'index.html', print: 'print-roster.html', lab: true, classic: null
+}, (typeof window !== 'undefined' && window.COVER_PAGES) || {});
+
 export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
   'August', 'September', 'October', 'November', 'December'];
 export const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -30,7 +37,8 @@ export function weekLabel(monday) {
 export async function loadData() {
   let res;
   try {
-    res = await fetch('data.json?t=' + Date.now(), { cache: 'no-store' });
+    // data.json sits beside lib/, wherever the page itself lives
+    res = await fetch(new URL('../data.json?t=' + Date.now(), import.meta.url), { cache: 'no-store' });
   } catch (e) {
     throw new Error('Could not reach the roster data. Check your connection and reload.');
   }
@@ -70,11 +78,11 @@ export const regHtml = (regs) => (regs || [])
 // Navigation strip above the sheet. active: 'today' | 'roster' | 'oncall'
 export function topbar(active) {
   const link = (id, href, label) => `<a href="${href}"${active === id ? ' class="on"' : ''}>${label}</a>`;
-  return `<a class="back" href="index.html">← Staff tools</a>
-    ${link('today', 'today-cover.html', 'Today')}
-    ${link('roster', 'roster-cover.html', 'Roster')}
-    ${link('oncall', 'oncall-cover.html', 'On call')}
-    <span class="spacer"></span><span class="lab">LAB</span>`;
+  return `<a class="back" href="${PAGES.home}">← Staff tools</a>
+    ${link('today', PAGES.today, 'Today')}
+    ${link('roster', PAGES.roster, 'Roster')}
+    ${link('oncall', PAGES.oncall, 'On call')}
+    <span class="spacer"></span>${PAGES.lab ? '<span class="lab">LAB</span>' : ''}`;
 }
 
 export function param(name) { return new URLSearchParams(location.search).get(name); }
@@ -89,7 +97,7 @@ export { parseKey, toKey, addDays, dowOf };
 
 // ---------- week grid (table on desktop, stacked day cards on phones) ----------
 
-const dayHref = (key) => `today-cover.html?date=${key}`;
+const dayHref = (key) => `${PAGES.today}?date=${key}`;
 
 function leaveCell(d) {
   return d.leave.length ? d.leave.map(n => `<span class="lv">${esc(n)}</span>`).join('') : '<span class="none">–</span>';
@@ -175,3 +183,10 @@ export function dayListHtml(v, opts = {}) {
 }
 
 export const isPhone = () => window.matchMedia('(max-width:760px)').matches;
+
+// Footer shared by the pages. On the main pages it links back to the previous version.
+export function footerHtml(data, page) {
+  const old = PAGES.classic && PAGES.classic[page];
+  return `<footer><span>${esc(stamp(data))}${old ? ` · <a href="${old}">Previous version of this page</a>` : ''}</span>` +
+    '<span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>';
+}
