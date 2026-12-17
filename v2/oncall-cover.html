@@ -13,11 +13,12 @@
 <div class="sheet" id="sheet"></div>
 <script type="module">
 import { onCallFor, parseKey, toKey, isValidKey } from './lib/cover-logic.js';
-import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, MONTHS } from './lib/cover-render.js';
+import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, isPhone, MONTHS } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('oncall');
 let data = null;
 let highlight = '';
+let scrolled = false;
 
 function render() {
   const today = todayKey();
@@ -39,6 +40,7 @@ function render() {
     if (dow === 0 || dow === 6) cls.push('we');
     if (ph[k]) cls.push('ph');
     if (k === today) cls.push('today');
+    if (k < today) cls.push('past');
     let who;
     if (oc) {
       rostered++;
@@ -82,6 +84,9 @@ function render() {
     </div>
     <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
   document.getElementById('hl').addEventListener('change', e => { highlight = e.target.value; render(); });
+  // On a phone the month is a list: start at today, not at the 1st.
+  const now = document.querySelector('.ocday.today');
+  if (now && isPhone() && !scrolled) { scrolled = true; now.scrollIntoView({ block: 'center' }); }
 }
 
 loadData().then(d => { data = d; render(); onNewDay(render); })

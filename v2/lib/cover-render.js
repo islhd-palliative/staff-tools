@@ -128,23 +128,7 @@ export function weekHtml(w, nowKey) {
   }
   const table = `<div class="wkt wk-table"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
 
-  let cards = '<div class="wk-cards">';
-  for (const d of w.days) {
-    const i = w.days.indexOf(d);
-    cards += `<div class="daycard${d.key === nowKey ? ' now' : ''}"><h3><a href="${dayHref(d.key)}">${DAYS[d.dow]} ${parseKey(d.key).getDate()} ${MONTHS[parseKey(d.key).getMonth()]}</a></h3>`;
-    if (d.ph) {
-      const p = phText(d);
-      cards += `<div class="phline">${p.name}<br><span class="stamp">${p.oc}</span></div>`;
-    } else {
-      if (d.leave.length) cards += `<div class="ln"><span class="svc">On leave</span><span class="v">${leaveCell(d)}</span></div>`;
-      for (const r of w.rows) {
-        cards += `<div class="ln"><span class="svc">${esc(r.label)}</span><span class="v">${cellHtml(r.cells[i])}</span></div>`;
-      }
-    }
-    cards += '</div>';
-  }
-  cards += '</div>';
-  return table + cards;
+  return table;
 }
 
 export function legendHtml(opts = {}) {
@@ -156,3 +140,38 @@ export function legendHtml(opts = {}) {
     ${opts.chg ? '<span class="k"><span class="swatch cg"></span>Differs from the November model</span>' : ''}
   </div>`;
 }
+
+// ---------- phone: one compact line per service ----------
+// v is a dayView(). opts.leave / opts.oncall add those lines at the top.
+export function dayListHtml(v, opts = {}) {
+  let h = '<div class="plist">';
+  if (opts.oncall) {
+    const oc = v.onCall;
+    h += `<div class="pl pl-oc"><div class="l"><div><div class="t">On call</div><div class="s">${oc ? esc(oc.hours) : 'No roster published'}</div></div></div>` +
+         `<div class="r"><b>${oc ? esc(oc.first) : 'Not yet rostered'}</b>${oc && oc.second ? `<div class="s">2nd ${esc(oc.second)}</div>` : ''}</div></div>`;
+  }
+  if (opts.leave && v.leave.length) {
+    h += `<div class="pl row-leave"><div class="l"><span class="dot"></span><div><div class="t">On leave</div></div></div>` +
+         `<div class="r">${v.leave.map(n => `<span class="lv">${esc(n)}</span>`).join('')}</div></div>`;
+  }
+  if (!v.hasSites) {
+    const why = v.ph ? `${esc(v.ph)}. On-call cover only.` : v.weekend ? 'Weekend. On-call cover only.' : 'No site roster is held for this date.';
+    return h + `<div class="pl quietline">${why}</div></div>`;
+  }
+  const empty = [];
+  for (const r of v.rows) {
+    const noCons = r.cell.t === 'none';
+    if (noCons && !r.regs.length) { empty.push(r.label); continue; }
+    const sub = [];
+    if (r.regs.length) sub.push('Registrar: ' + r.regs.map(x => `${esc(x.name)} (${esc(x.grade)})`).join(', '));
+    if (r.cell.t === 'tele') sub.push('Phone and video');
+    else if (r.cell.note) sub.push(esc(r.cell.note === 'morning' ? 'Morning' : r.cell.note));
+    h += `<div class="pl ${r.cls}"><div class="l"><span class="dot"></span><div><div class="t">${esc(r.label)}</div>` +
+         `${sub.length ? `<div class="s">${sub.join(' · ')}</div>` : ''}</div></div>` +
+         `<div class="r">${noCons ? '<span class="nocons">No consultant</span>' : cellHtml(r.cell, false)}</div></div>`;
+  }
+  if (empty.length) h += `<div class="pl quietline"><b>No consultant:</b> ${empty.map(esc).join(', ')}</div>`;
+  return h + '</div>';
+}
+
+export const isPhone = () => window.matchMedia('(max-width:760px)').matches;

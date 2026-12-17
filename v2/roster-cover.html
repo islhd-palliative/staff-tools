@@ -12,10 +12,10 @@
 <div id="error" style="max-width:1180px;margin:0 auto"></div>
 <div class="sheet" id="sheet"></div>
 <script type="module">
-import { weekView, resolveDay, onCallFor, mondayOf, addDays, dowOf, parseKey, toKey, isValidKey, inHoliday } from './lib/cover-logic.js';
+import { weekView, dayView, resolveDay, onCallFor, mondayOf, addDays, parseKey, toKey, isValidKey } from './lib/cover-logic.js';
 import { ROWS, INITIALS, FIRST_NAMES } from './lib/cover-data.js';
 import { esc, todayKey, weekLabel, loadData, showError, stamp, topbar, param, onNewDay,
-         weekHtml, legendHtml, MONTHS } from './lib/cover-render.js';
+         weekHtml, legendHtml, dayListHtml, longDate, MONTHS } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('roster');
 let data = null;
@@ -36,7 +36,7 @@ function chip(row, cell) {
 function monthHtml(year, month, today) {
   const first = new Date(year, month, 1);
   const last = new Date(year, month + 1, 0);
-  let h = '<div class="month">' + ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(d => `<div class="dow">${d}</div>`).join('');
+  let h = '<div class="desk"><div class="month">' + ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(d => `<div class="dow">${d}</div>`).join('');
   // leading blanks so the 1st lands under its weekday (weekends are not shown)
   let lead = first.getDay() === 0 || first.getDay() === 6 ? 0 : first.getDay() - 1;
   for (let i = 0; i < lead; i++) h += '<div class="mday pad"></div>';
@@ -63,8 +63,43 @@ function monthHtml(year, month, today) {
   const keyRows = ROWS.map(r => `<span class="chip c-${r.key}">${esc(r.label)}</span>`).join(' ');
   const people = Object.entries(FIRST_NAMES).map(([c, n]) => `<b>${esc(INITIALS[n] || c)}</b> ${esc(n)}`).join(' · ');
   h += `<div class="keys">${keyRows} <span class="chip c-twh tele">XX</span> telesupport <span class="chip lv">XX</span> on leave</div>
-        <div class="keys">${people}</div>`;
-  return h;
+        <div class="keys">${people}</div></div>`;
+
+  // Phone: a five-column mini calendar; tapping a day shows it underneath.
+  let m = '<div class="phone"><div class="mcal">' + ['M', 'T', 'W', 'T', 'F'].map(d => `<div class="mh">${d}</div>`).join('');
+  for (let i = 0; i < lead; i++) m += '<div class="mc pad"></div>';
+  for (let d = new Date(first); d <= last; d.setDate(d.getDate() + 1)) {
+    const dow = d.getDay();
+    if (dow === 0 || dow === 6) continue;
+    const key = toKey(d);
+    const day = resolveDay(key, data);
+    let inner;
+    if (day.ph) inner = '<div class="phs">Public holiday</div>';
+    else {
+      const dots = ROWS.map(r => {
+        const c = day.cells[r.key];
+        if (!c || c.t === 'none' || c.t === 'closed') return '';
+        return `<span class="dt c-${r.key}${c.t === 'tele' ? ' hollow' : ''}"${c.t === 'tele' ? ' style="color:var(--twh)"' : ''}></span>`;
+      }).join('');
+      inner = `<div class="dots">${dots}</div>${day.leave.length ? '<div class="lvbar"></div>' : ''}`;
+    }
+    m += `<button type="button" class="mc${key === today ? ' today' : ''}${day.ph ? ' off' : ''}" data-key="${key}" aria-label="${longDate(key)}"><span class="n">${d.getDate()}</span>${inner}</button>`;
+  }
+  m += '</div>';
+  m += `<div class="dotkey">${ROWS.filter(r => !r.optional).map(r => `<span><i class="dt c-${r.key}"></i>${esc(r.label)}</span>`).join('')}
+        <span><i class="dt hollow" style="color:var(--twh)"></i>Telesupport</span><span><i class="lvbar" style="width:14px;margin:0"></i>Someone on leave</span></div>
+        <div id="panel"></div></div>`;
+  return h + m;
+}
+
+// Phone: show one day in the panel under the tabs or mini calendar.
+function showDay(key, selector) {
+  const panel = document.getElementById('panel');
+  if (!panel) return;
+  document.querySelectorAll(selector).forEach(b => b.classList.toggle(selector === '.mc' ? 'sel' : 'on', b.dataset.key === key));
+  panel.innerHTML = `<div class="paneltitle">${longDate(key)}</div>` +
+    dayListHtml(dayView(key, data), { leave: true, oncall: true }) +
+    `<a class="biglink" href="today-cover.html?date=${key}">Open this day →</a>`;
 }
 
 function render() {
@@ -73,22 +108,30 @@ function render() {
   const key = isValidKey(asked) ? asked : today;
   const view = param('view') === 'month' ? 'month' : 'week';
   const d = parseKey(key);
-  let title, prev, next, body, sub;
+  let title, prev, next, body, sub, startKey, daySelector;
 
   if (view === 'month') {
     const y = d.getFullYear(), m = d.getMonth();
     title = `${MONTHS[m]} ${y}`;
     prev = toKey(new Date(y, m - 1, 1)); next = toKey(new Date(y, m + 1, 1));
-    sub = 'Initials by service. Select a day for the detail.';
+    sub = '<span class="phonehide">Initials by service. </span>Select a day for the detail.';
     body = monthHtml(y, m, today);
+    // open on the asked-for date if it is a weekday in this month, otherwise the first weekday
+    const dw = d.getDay();
+    startKey = (dw >= 1 && dw <= 5) ? key : null;
+    daySelector = '.mc';
   } else {
     const monday = mondayOf(key);
     const w = weekView(key, data);
     title = weekLabel(monday) + ' ' + parseKey(addDays(monday, 4)).getFullYear();
     prev = addDays(monday, -7); next = addDays(monday, 7);
     sub = w.labels.length ? esc(w.labels.join(' · ')) + (w.anyHoliday ? ' is in place' : '') : 'No site roster held for this week';
-    body = (w.anySites ? weekHtml(w, today) : '<div class="quiet">No site roster is held for this week.</div>')
-         + legendHtml({ chg: w.anyHoliday });
+    const tabs = w.days.map(x => `<button type="button" data-key="${x.key}" class="${x.key === today ? 'today' : ''}${x.ph ? ' off' : ''}">` +
+      `${['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri'][x.dow]}<small>${parseKey(x.key).getDate()}</small></button>`).join('');
+    body = `<div class="desk">${w.anySites ? weekHtml(w, today) : '<div class="quiet">No site roster is held for this week.</div>'}${legendHtml({ chg: w.anyHoliday })}</div>
+            <div class="phone"><div class="tabs">${tabs}</div><div id="panel"></div></div>`;
+    startKey = w.days.some(x => x.key === key) ? key : w.days[0].key;
+    daySelector = '.tabs button';
   }
   const q = (k, v) => `?date=${k}${v === 'month' ? '&view=month' : ''}`;
   const nav = `<div class="nav">
@@ -103,6 +146,11 @@ function render() {
     <header><div class="row"><div><span class="tag">Roster</span><h1>${title}</h1><div class="sub">${sub}</div></div>${nav}</div></header>
     <div class="body">${body}</div>
     <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+
+  const buttons = [...document.querySelectorAll(daySelector)].filter(b => b.dataset.key);
+  buttons.forEach(b => b.addEventListener('click', () => showDay(b.dataset.key, daySelector)));
+  const first = buttons.find(b => b.dataset.key === startKey) || buttons[0];
+  if (first) showDay(first.dataset.key, daySelector);
 }
 
 loadData().then(d => { data = d; render(); onNewDay(render); })

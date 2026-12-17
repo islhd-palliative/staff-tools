@@ -14,7 +14,7 @@
 <script type="module">
 import { dayView, weekView, mondayOf, addDays, dayName, isValidKey } from './lib/cover-logic.js';
 import { esc, todayKey, longDate, weekLabel, loadData, showError, stamp, cellHtml, regHtml,
-         topbar, param, onNewDay, weekHtml, legendHtml } from './lib/cover-render.js';
+         topbar, param, onNewDay, weekHtml, legendHtml, dayListHtml } from './lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('today');
 let data = null;
@@ -90,13 +90,19 @@ function render() {
     <div class="body">
       <div class="top">
         <div class="card"><h2>${key === today ? 'On call tonight' : 'On call'}</h2>${oc}</div>
-        <div class="card"><h2>${key === today ? 'On leave today' : 'On leave'}</h2>${lv}<div class="next">${key === today ? 'Tomorrow' : dayName(next)}: ${lvNext}</div></div>
+        <div class="card lvcard"><h2>${key === today ? 'On leave today' : 'On leave'}</h2>${lv}<div class="next">${key === today ? 'Tomorrow' : dayName(next)}: ${lvNext}</div></div>
       </div>
       <div class="view-label">${key === today ? 'Where everyone is today' : 'Where everyone is'}</div>
-      ${sites}
-      <div class="wk" style="margin-top:24px"><div class="view-label">This week · ${weekLabel(monday)}</div>
-        <a class="stamp" href="roster-cover.html?date=${key}">Open the roster →</a></div>
-      ${w.anySites ? weekHtml(w, key) : '<div class="quiet">No site roster is held for this week.</div>'}
+      <div class="desk">
+        ${sites}
+        <div class="wk" style="margin-top:24px"><div class="view-label">This week · ${weekLabel(monday)}</div>
+          <a class="stamp" href="roster-cover.html?date=${key}">Open the roster →</a></div>
+        ${w.anySites ? weekHtml(w, key) : '<div class="quiet">No site roster is held for this week.</div>'}
+      </div>
+      <div class="phone">
+        ${dayListHtml(v)}
+        <a class="biglink" href="roster-cover.html?date=${key}">Week and month view →</a>
+      </div>
     </div>
     <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
 }
