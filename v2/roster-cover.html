@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Roster - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="lib/cover.css">
+</head>
+<body>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+<script type="module">
+import { weekView, resolveDay, onCallFor, mondayOf, addDays, dowOf, parseKey, toKey, isValidKey, inHoliday } from './lib/cover-logic.js';
+import { ROWS, INITIALS, FIRST_NAMES } from './lib/cover-data.js';
+import { esc, todayKey, weekLabel, loadData, showError, stamp, topbar, param, onNewDay,
+         weekHtml, legendHtml, MONTHS } from './lib/cover-render.js';
+
+document.getElementById('topbar').innerHTML = topbar('roster');
+let data = null;
+
+const ini = (name) => INITIALS[name] || name;
+const SHORT = { 'CNS + Registrar': 'CNS+Reg', 'Registrar': 'Reg', 'CNS': 'CNS' };
+
+// One compact chip per service for the month view.
+function chip(row, cell) {
+  if (!cell || cell.t === 'none' || cell.t === 'closed') return '';
+  let text, cls = `chip c-${row.key}`, title = row.label + ': ';
+  if (cell.t === 'name') { text = cell.names.map(ini).join('+'); title += cell.names.join(' + '); }
+  else if (cell.t === 'tele') { text = ini(cell.label.split(' ')[0]); cls += ' tele'; title += cell.label; }
+  else { text = SHORT[cell.label] || cell.label; cls += ' cov'; title += cell.label + ' (consultant advice available)'; }
+  if (cell.note) title += ` (${cell.note})`;
+  return `<span class="${cls}" title="${esc(title)}">${esc(text)}</span>`;
+}
+
+function monthHtml(year, month, today) {
+  const first = new Date(year, month, 1);
+  const last = new Date(year, month + 1, 0);
+  let h = '<div class="month">' + ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'].map(d => `<div class="dow">${d}</div>`).join('');
+  // leading blanks so the 1st lands under its weekday (weekends are not shown)
+  let lead = first.getDay() === 0 || first.getDay() === 6 ? 0 : first.getDay() - 1;
+  for (let i = 0; i < lead; i++) h += '<div class="mday pad"></div>';
+  for (let d = new Date(first); d <= last; d.setDate(d.getDate() + 1)) {
+    const dow = d.getDay();
+    if (dow === 0 || dow === 6) continue;
+    const key = toKey(d);
+    const day = resolveDay(key, data);
+    const label = `${d.getDate()}<span>${['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri'][dow]}</span>`;
+    let inner;
+    if (day.ph) {
+      const oc = onCallFor(key, data);
+      inner = `<div class="phn">${esc(day.ph)}</div><div class="stamp">On call: ${oc ? esc(oc.first) : 'not yet rostered'}</div>`;
+    } else if (day.source === 'unknown') {
+      inner = '<div class="stamp" style="margin-top:8px">No roster held</div>';
+    } else {
+      const chips = ROWS.map(r => chip(r, day.cells[r.key])).join('');
+      const away = day.leave.map(n => `<span class="chip lv" title="On leave: ${esc(n)}">${esc(ini(n))}</span>`).join('');
+      inner = `<div class="chips">${chips}</div>${away ? `<div class="chips">${away}</div>` : ''}`;
+    }
+    h += `<a class="mday${key === today ? ' today' : ''}${day.ph ? ' off' : ''}" href="today-cover.html?date=${key}"><div class="d">${label}</div>${inner}</a>`;
+  }
+  h += '</div>';
+  const keyRows = ROWS.map(r => `<span class="chip c-${r.key}">${esc(r.label)}</span>`).join(' ');
+  const people = Object.entries(FIRST_NAMES).map(([c, n]) => `<b>${esc(INITIALS[n] || c)}</b> ${esc(n)}`).join(' · ');
+  h += `<div class="keys">${keyRows} <span class="chip c-twh tele">XX</span> telesupport <span class="chip lv">XX</span> on leave</div>
+        <div class="keys">${people}</div>`;
+  return h;
+}
+
+function render() {
+  const today = todayKey();
+  const asked = param('date');
+  const key = isValidKey(asked) ? asked : today;
+  const view = param('view') === 'month' ? 'month' : 'week';
+  const d = parseKey(key);
+  let title, prev, next, body, sub;
+
+  if (view === 'month') {
+    const y = d.getFullYear(), m = d.getMonth();
+    title = `${MONTHS[m]} ${y}`;
+    prev = toKey(new Date(y, m - 1, 1)); next = toKey(new Date(y, m + 1, 1));
+    sub = 'Initials by service. Select a day for the detail.';
+    body = monthHtml(y, m, today);
+  } else {
+    const monday = mondayOf(key);
+    const w = weekView(key, data);
+    title = weekLabel(monday) + ' ' + parseKey(addDays(monday, 4)).getFullYear();
+    prev = addDays(monday, -7); next = addDays(monday, 7);
+    sub = w.labels.length ? esc(w.labels.join(' · ')) + (w.anyHoliday ? ' is in place' : '') : 'No site roster held for this week';
+    body = (w.anySites ? weekHtml(w, today) : '<div class="quiet">No site roster is held for this week.</div>')
+         + legendHtml({ chg: w.anyHoliday });
+  }
+  const q = (k, v) => `?date=${k}${v === 'month' ? '&view=month' : ''}`;
+  const nav = `<div class="nav">
+      <a href="${q(prev, view)}" aria-label="Previous">‹</a>
+      <a href="${q(today, view)}">${view === 'month' ? 'This month' : 'This week'}</a>
+      <a href="${q(next, view)}" aria-label="Next">›</a>
+      <span class="gap"></span>
+      <a href="${q(key, 'week')}"${view === 'week' ? ' class="cur"' : ''}>Week</a>
+      <a href="${q(key, 'month')}"${view === 'month' ? ' class="cur"' : ''}>Month</a>
+    </div>`;
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div><span class="tag">Roster</span><h1>${title}</h1><div class="sub">${sub}</div></div>${nav}</div></header>
+    <div class="body">${body}</div>
+    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+}
+
+loadData().then(d => { data = d; render(); onNewDay(render); })
+  .catch(e => { showError(e.message); console.error(e); });
+</script>
+</body>
+</html>

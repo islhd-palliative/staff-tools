@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>On call - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="lib/cover.css">
+</head>
+<body>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+<script type="module">
+import { onCallFor, parseKey, toKey, isValidKey } from './lib/cover-logic.js';
+import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, MONTHS } from './lib/cover-render.js';
+
+document.getElementById('topbar').innerHTML = topbar('oncall');
+let data = null;
+let highlight = '';
+
+function render() {
+  const today = todayKey();
+  const asked = param('date');
+  const key = isValidKey(asked) ? asked : today;
+  const y = parseKey(key).getFullYear(), m = parseKey(key).getMonth();
+  const first = new Date(y, m, 1), last = new Date(y, m + 1, 0);
+  const ph = data.publicHolidays || {};
+  const names = new Set();
+  let rostered = 0;
+
+  let grid = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map(d => `<div class="dow">${d}</div>`).join('');
+  const lead = (first.getDay() + 6) % 7;
+  for (let i = 0; i < lead; i++) grid += '<div class="ocday pad"></div>';
+  for (let d = new Date(first); d <= last; d.setDate(d.getDate() + 1)) {
+    const k = toKey(d), dow = d.getDay();
+    const oc = onCallFor(k, data);
+    const cls = ['ocday'];
+    if (dow === 0 || dow === 6) cls.push('we');
+    if (ph[k]) cls.push('ph');
+    if (k === today) cls.push('today');
+    let who;
+    if (oc) {
+      rostered++;
+      names.add(oc.first); if (oc.second) names.add(oc.second);
+      if (highlight && (oc.first === highlight || oc.second === highlight)) cls.push('hl');
+      who = oc.second
+        ? `<div class="who">${esc(oc.first)}<small>1st on call · 2nd ${esc(oc.second)}</small></div>`
+        : `<div class="who">${esc(oc.first)}</div>`;
+    } else {
+      who = '<div class="who pending">Not yet rostered</div>';
+    }
+    const dn = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][dow];
+    grid += `<div class="${cls.join(' ')}"><div class="d"><span>${d.getDate()}<span class="dn">${dn}</span></span>${ph[k] ? `<em>${esc(ph[k])}</em>` : ''}</div>${who}</div>`;
+  }
+
+  const prev = toKey(new Date(y, m - 1, 1)), next = toKey(new Date(y, m + 1, 1));
+  const opts = ['<option value="">Highlight a doctor</option>']
+    .concat([...names].sort().map(n => `<option${n === highlight ? ' selected' : ''}>${esc(n)}</option>`)).join('');
+  const monthParam = `${y}-${String(m + 1).padStart(2, '0')}`;
+  const nav = `<div class="nav">
+      <a href="?date=${prev}" aria-label="Previous month">‹</a>
+      <a href="oncall-cover.html">This month</a>
+      <a href="?date=${next}" aria-label="Next month">›</a>
+      <span class="gap"></span>
+      <select id="hl" aria-label="Highlight a doctor">${opts}</select>
+    </div>`;
+  const sub = rostered === 0 ? 'No on-call roster has been published for this month'
+    : rostered < last.getDate() ? 'Roster published for part of this month'
+    : 'Mon to Fri 4.30 pm to 8 am next day. Weekends and public holidays 8 am to 8 am.';
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div><span class="tag">After hours on call</span><h1>${MONTHS[m]} ${y}</h1><div class="sub">${sub}</div></div>${nav}</div></header>
+    <div class="body">
+      <div class="oc">${grid}</div>
+      <div class="legend">
+        <span class="k"><span class="swatch" style="background:var(--wash)"></span>Weekend</span>
+        <span class="k"><span class="swatch" style="background:#fdeef1"></span>Public holiday</span>
+        <span class="k"><span class="swatch" style="outline:2px solid var(--red)"></span>Today</span>
+        ${rostered ? `<span class="k"><a href="print-roster.html?month=${monthParam}">Printable version with contact numbers →</a></span>` : ''}
+      </div>
+      <p class="tbl-note">If one doctor is not available, try the next. Check your email for changes made after publication.</p>
+    </div>
+    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+  document.getElementById('hl').addEventListener('change', e => { highlight = e.target.value; render(); });
+}
+
+loadData().then(d => { data = d; render(); onNewDay(render); })
+  .catch(e => { showError(e.message); console.error(e); });
+</script>
+</body>
+</html>

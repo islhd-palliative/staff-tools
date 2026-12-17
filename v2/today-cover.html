@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Today - ISLHD Palliative Care</title>
+<link rel="stylesheet" href="lib/cover.css">
+</head>
+<body>
+<div class="topbar" id="topbar"></div>
+<div id="error" style="max-width:1180px;margin:0 auto"></div>
+<div class="sheet" id="sheet"></div>
+<script type="module">
+import { dayView, weekView, mondayOf, addDays, dayName, isValidKey } from './lib/cover-logic.js';
+import { esc, todayKey, longDate, weekLabel, loadData, showError, stamp, cellHtml, regHtml,
+         topbar, param, onNewDay, weekHtml, legendHtml } from './lib/cover-render.js';
+
+document.getElementById('topbar').innerHTML = topbar('today');
+let data = null;
+
+function render() {
+  const today = todayKey();
+  const asked = param('date');
+  const key = isValidKey(asked) ? asked : today;
+  const v = dayView(key, data);
+  const next = addDays(key, 1);
+  const monday = mondayOf(key);
+  const w = weekView(key, data);
+
+  const tag = key === today ? 'Today' : key === addDays(today, 1) ? 'Tomorrow' : key === addDays(today, -1) ? 'Yesterday' : '';
+  const sub = v.ph ? `Public holiday: ${esc(v.ph)}`
+    : v.weekend ? 'Weekend'
+    : v.source === 'holiday' ? 'Holiday period cover is in place'
+    : v.label ? esc(v.label) : 'No site roster held for this date';
+
+  const chips = [0, 1, 2, 3, 4].map(i => {
+    const k = addDays(monday, i);
+    return `<a href="?date=${k}"${k === key ? ' class="cur"' : ''}>${dayName(k).slice(0, 3)}</a>`;
+  }).join('');
+  const nav = `<div class="nav">
+      <a href="?date=${addDays(key, -1)}" aria-label="Previous day">‹</a>
+      <a href="today-cover.html"${key === today ? ' class="cur"' : ''}>Today</a>
+      <a href="?date=${next}" aria-label="Next day">›</a>
+      <span class="gap"></span>${chips}
+    </div>`;
+
+  // On call card
+  let oc = '';
+  if (key === today && new Date().getHours() < 8 && v.onCallPrev) {
+    oc += `<div class="nowline">On call now, until 8 am: ${esc(v.onCallPrev.first)}${v.onCallPrev.second ? ' (second: ' + esc(v.onCallPrev.second) + ')' : ''}</div>`;
+  }
+  if (v.onCall) {
+    oc += `<div class="oncall"><span class="big">${esc(v.onCall.first)}</span><span class="when">${esc(v.onCall.hours)}</span></div>`;
+    if (v.onCall.second) oc += `<div class="second">Second on call: <b>${esc(v.onCall.second)}</b></div>`;
+  } else {
+    oc += `<div class="oncall"><span class="big pending">Not yet rostered</span><span class="when">No on-call roster has been published for this date</span></div>`;
+  }
+  const nextAllDay = v.onCallNext && v.onCallNext.hours.startsWith('8 am');
+  const nextLabel = (key === today ? 'Tomorrow' : dayName(next)) + (nextAllDay ? '' : ' night');
+  oc += `<div class="next">${nextLabel}: <b>${v.onCallNext ? esc(v.onCallNext.first) + (v.onCallNext.second ? ' / ' + esc(v.onCallNext.second) : '') : 'not yet rostered'}</b></div>`;
+
+  // Leave card
+  const lv = v.leave.length ? v.leave.map(n => `<span class="lv">${esc(n)}</span>`).join('') : '<span class="stamp">Nobody on leave</span>';
+  const lvNext = v.leaveNext.length ? v.leaveNext.map(n => `<b>${esc(n)}</b>`).join(', ') : 'nobody';
+
+  // Sites
+  let sites;
+  if (v.hasSites) {
+    const anyReg = v.rows.some(r => r.regs.length);
+    const trs = v.rows.map(r => {
+      const emptyC = r.cell.t === 'none', emptyR = !r.regs.length;
+      return `<tr class="${r.cls}"><th><span class="svc"><span class="dot"></span>${esc(r.label)}</span></th>` +
+        `<td class="what${emptyC ? ' empty' : ''}">${cellHtml(r.cell, false)}</td>` +
+        `<td class="reg${emptyR ? ' empty' : ''}">${emptyR ? '<span class="none">–</span>' : regHtml(r.regs)}</td>` +
+        `<td class="why">${esc(r.note)}</td></tr>`;
+    }).join('');
+    sites = `<table class="today"><thead><tr><th>Service</th><th>Consultant</th><th>Registrar</th><th>Note</th></tr></thead><tbody>${trs}</tbody></table>`;
+    sites += legendHtml({ registrar: anyReg, chg: false });
+  } else {
+    const why = v.ph ? 'Public holiday. On-call cover only.'
+      : v.weekend ? 'Weekend. On-call cover only.'
+      : 'No site roster is held for this date.';
+    sites = `<div class="quiet">${why}</div>`;
+  }
+
+  document.title = `${tag || dayName(key)} - ISLHD Palliative Care`;
+  document.getElementById('sheet').innerHTML = `
+    <header><div class="row"><div>${tag ? `<span class="tag">${tag}</span>` : ''}<h1>${longDate(key)}</h1><div class="sub">${sub}</div></div>${nav}</div></header>
+    <div class="body">
+      <div class="top">
+        <div class="card"><h2>${key === today ? 'On call tonight' : 'On call'}</h2>${oc}</div>
+        <div class="card"><h2>${key === today ? 'On leave today' : 'On leave'}</h2>${lv}<div class="next">${key === today ? 'Tomorrow' : dayName(next)}: ${lvNext}</div></div>
+      </div>
+      <div class="view-label">${key === today ? 'Where everyone is today' : 'Where everyone is'}</div>
+      ${sites}
+      <div class="wk" style="margin-top:24px"><div class="view-label">This week · ${weekLabel(monday)}</div>
+        <a class="stamp" href="roster-cover.html?date=${key}">Open the roster →</a></div>
+      ${w.anySites ? weekHtml(w, key) : '<div class="quiet">No site roster is held for this week.</div>'}
+    </div>
+    <footer><span>${esc(stamp(data))}</span><span>Division of Palliative &amp; End of Life Care · ISLHD</span></footer>`;
+}
+
+loadData().then(d => { data = d; render(); onNewDay(render); })
+  .catch(e => { showError(e.message); console.error(e); });
+</script>
+</body>
+</html>
