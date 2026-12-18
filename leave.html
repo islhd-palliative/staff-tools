@@ -214,18 +214,17 @@ function render() {
       <div class="sub">One consultant away at a time in the north, and one in the south</div></div>
       <div class="nav desk">${select('who', '')}<span class="gap"></span>${spanBtn(6, '6 months')}${spanBtn(12, '12 months')}${spanBtn(0, 'All')}</div></div></header>
     <div class="body${state.hl ? ' hl' : ''}">
-      <div class="phone" style="margin-bottom:10px">${select('whoP', 'field')}</div>
+      <div class="phone phonerow">${select('whoP', 'field')}<button class="btn solid" data-add>Add leave</button></div>
       <div class="card lvcard phone"><h2>On leave today</h2>${lvNow}${back ? `<div class="next">${back}</div>` : ''}</div>
       <div class="strip desk"><b>On leave today</b> ${lvNow}${back ? `<span class="stamp">${back}</span>` : ''}
         <span class="sep"></span><b>Next${whoName ? ' · ' + esc(whoName) : ''}</b> ${upcoming.slice(0, 3).map(l => `<span>${esc(first(l.staffCode, l.staffName))} <span class="stamp">${range(l)}</span></span>`).join('') || '<span class="stamp">nothing booked</span>'}</div>
 
       <div class="desk">
-        <div class="lvtools">${tools}<span class="spacer"></span>${links}</div>
+        <div class="lvtools">${tools}<span class="spacer"></span>${links}<span style="width:10px"></span>
+          <button class="btn solid" data-add title="Password needed. Publishes to the live site.">Add leave</button><button class="btn${state.manage ? ' on' : ''}" data-manage>Manage entries</button></div>
+        ${manage}
         ${key}
         ${state.view === 'cal' ? `<div class="months">${months}</div>` : timeline(startIdx, count, today)}
-        <div class="editbox"><b>Editing</b><span>Password needed. Changes publish to the live site.</span><span class="spacer" style="flex:1"></span>
-          <button class="btn solid" data-add>Add leave</button><button class="btn${state.manage ? ' on' : ''}" data-manage>Manage entries</button></div>
-        ${manage}
       </div>
 
       <div class="phone">
@@ -237,7 +236,6 @@ function render() {
         <div class="paneltitle">Coming up${whoName ? ' · ' + esc(whoName) : ''}</div>
         <div class="plist">${upcoming.slice(0, 8).map(l => `<div class="pl"><div class="l"><div><div class="t">${esc(first(l.staffCode, l.staffName))}</div><div class="s">${esc(typeName(l.leaveType))}${l.notes ? ' · ' + esc(l.notes) : ''}</div></div></div><div class="r"><b>${range(l)}</b></div></div>`).join('') || '<div class="pl"><div class="nocons">Nothing booked</div></div>'}</div>
         <a class="biglink" href="${SARA}" target="_blank" rel="noopener">Apply for leave →</a>
-        <button class="btn big quiet" data-add style="width:100%">Add leave (password needed)</button>
       </div>
     </div>
     ${footerHtml(data, 'leave')}`;

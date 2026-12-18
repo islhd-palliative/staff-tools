@@ -8,20 +8,22 @@ Writes one feed per doctor (cal/oncall-<code>.ics, code in lower case) with only
 that doctor's shifts, and cal/oncall-all.ics with the whole roster. The On call
 page's "Add my on call to my calendar" button points subscribers at these.
 
-Hours match the On call page: Monday to Friday 4.30 pm to 8 am next day;
-weekends and public holidays 8 am to 8 am. Back-to-back shifts for the same
-doctor in the same role are joined into one event (a weekend is one block).
+Each shift is an all-day entry on its roster date, the same date the On call
+page and the emailed roster show it under, with the hours in the title
+(Monday to Friday 4.30 pm to 8 am next day; weekends and public holidays 8 am
+to 8 am). Timed entries were tried first and dropped on 18 Dec 2026: a shift
+that ends at 8 am also painted the next day in month views, which read as
+being on call that day too. Same-titled entries on consecutive dates are
+joined, so a weekend is one two-day entry.
 
 Output is deterministic for the same data.json, so an unchanged roster
 produces no diff. No phone numbers are written to these files.
 """
 from __future__ import annotations
 import json
-from datetime import date, datetime, time, timedelta, timezone
+from datetime import date, timedelta
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
-SYDNEY = ZoneInfo("Australia/Sydney")
 SITE = "https://www.palliative.page/oncall.html"
 
 # Names as shown on the On call page (v2/lib/cover-data.js ONCALL_NAMES).
@@ -41,16 +43,14 @@ def display_name(code: str, entry: dict) -> str:
     return NAMES.get(code, code)
 
 
-def shift_window(day: date, public_holidays: dict) -> tuple[datetime, datetime]:
-    """Start and end of the on-call shift that begins on this date, Sydney time."""
-    all_day = day.weekday() >= 5 or day.isoformat() in public_holidays
-    start = datetime.combine(day, time(8, 0) if all_day else time(16, 30), SYDNEY)
-    end = datetime.combine(day + timedelta(days=1), time(8, 0), SYDNEY)
-    return start, end
+def is_24h(day: date, public_holidays: dict) -> bool:
+    """Weekends and public holidays are 8 am to 8 am; other days 4.30 pm to 8 am."""
+    return day.weekday() >= 5 or day.isoformat() in public_holidays
 
 
-def utc(dt: datetime) -> str:
-    return dt.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+HOURS = {True: "24 hours from 8 am", False: "4.30 pm to 8 am next day"}
+# Alert offset from the start of the roster date: one hour before the shift starts.
+ALERT = {True: "PT7H", False: "PT15H30M"}
 
 
 def escape_text(s: str) -> str:
@@ -68,16 +68,16 @@ def fold_line(line: str, limit: int = 75) -> str:
 
 
 def shifts(data: dict) -> list[dict]:
-    """One record per rostered date: start, end, first, second (codes) and display names."""
+    """One record per rostered date: the date, whether it is a 24-hour shift, codes and names."""
     ph = data.get("publicHolidays") or {}
     out = []
     for key in sorted(data.get("oncallRoster") or {}):
         e = data["oncallRoster"][key]
         if not e or not e.get("first"):
             continue
-        start, end = shift_window(date.fromisoformat(key), ph)
+        day = date.fromisoformat(key)
         out.append({
-            "start": start, "end": end,
+            "start": day, "end": day + timedelta(days=1), "long": is_24h(day, ph),
             "first": e["first"], "second": e.get("second") or None,
             "firstName": display_name(e["first"], e),
             "secondName": display_name(e["second"], e) if e.get("second") else None,
@@ -86,7 +86,7 @@ def shifts(data: dict) -> list[dict]:
 
 
 def merge(blocks: list[dict]) -> list[dict]:
-    """Join blocks that touch (one ends when the next starts) and share the same label."""
+    """Join blocks on consecutive dates that share the same title and description."""
     out: list[dict] = []
     for b in blocks:
         if out and out[-1]["end"] == b["start"] and out[-1]["label"] == b["label"] and out[-1]["desc"] == b["desc"]:
@@ -100,16 +100,17 @@ def event(uid: str, b: dict, alarm: bool) -> list[str]:
     lines = [
         "BEGIN:VEVENT",
         f"UID:{uid}",
-        f"DTSTAMP:{utc(b['start'])}",
-        f"DTSTART:{utc(b['start'])}",
-        f"DTEND:{utc(b['end'])}",
+        f"DTSTAMP:{b['start']:%Y%m%d}T000000Z",
+        f"DTSTART;VALUE=DATE:{b['start']:%Y%m%d}",
+        f"DTEND;VALUE=DATE:{b['end']:%Y%m%d}",
         fold_line(f"SUMMARY:{escape_text(b['label'])}"),
         fold_line(f"DESCRIPTION:{escape_text(b['desc'])}"),
         f"URL:{SITE}",
+        "TRANSP:TRANSPARENT",
     ]
     if alarm:
         lines += ["BEGIN:VALARM", "ACTION:DISPLAY", fold_line(f"DESCRIPTION:{escape_text(b['label'])}"),
-                  "TRIGGER:-PT1H", "END:VALARM"]
+                  f"TRIGGER:{ALERT[b['long']]}", "END:VALARM"]
     lines.append("END:VEVENT")
     return lines
 
@@ -135,13 +136,12 @@ NOTE = "Check palliative.page for changes made after publication."
 def person_feed(code: str, all_shifts: list[dict]) -> str:
     blocks = []
     for s in all_shifts:
+        base = {"start": s["start"], "end": s["end"], "long": s["long"]}
         if s["first"] == code:
             desc = (f"Second on call: {s['secondName']}. " if s["secondName"] else "") + NOTE
-            blocks.append({"start": s["start"], "end": s["end"], "role": "first",
-                           "label": "On call (palliative care)", "desc": desc})
+            blocks.append({**base, "role": "first", "label": f"On call, {HOURS[s['long']]}", "desc": desc})
         elif s["second"] == code:
-            blocks.append({"start": s["start"], "end": s["end"], "role": "second",
-                           "label": "Second on call (palliative care)",
+            blocks.append({**base, "role": "second", "label": f"Second on call, {HOURS[s['long']]}",
                            "desc": f"First on call: {s['firstName']}. " + NOTE})
     events = [event(f"oncall-{code.lower()}-{b['role']}-{b['start']:%Y%m%d}@islhd-palliative", b, True)
               for b in merge(blocks)]
@@ -150,9 +150,9 @@ def person_feed(code: str, all_shifts: list[dict]) -> str:
 
 
 def all_feed(all_shifts: list[dict]) -> str:
-    blocks = [{"start": s["start"], "end": s["end"],
+    blocks = [{"start": s["start"], "end": s["end"], "long": s["long"],
                "label": f"On call: {s['firstName']}" + (f" (2nd {s['secondName']})" if s["secondName"] else ""),
-               "desc": NOTE} for s in all_shifts]
+               "desc": f"{HOURS[s['long']].capitalize()}. " + NOTE} for s in all_shifts]
     events = [event(f"oncall-all-{b['start']:%Y%m%d}@islhd-palliative", b, False) for b in merge(blocks)]
     return calendar("Palliative care on call", "After-hours on-call roster, ISLHD Palliative Care", events)
 

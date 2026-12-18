@@ -9,654 +9,700 @@ X-PUBLISHED-TTL:PT6H
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:oncall-al-first-20260101@islhd-palliative
-DTSTAMP:20251231T210000Z
-DTSTART:20251231T210000Z
-DTEND:20260101T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260109@islhd-palliative
-DTSTAMP:20260109T053000Z
-DTSTART:20260109T053000Z
-DTEND:20260109T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260109T000000Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260127@islhd-palliative
-DTSTAMP:20260127T053000Z
-DTSTART:20260127T053000Z
-DTEND:20260127T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260127T000000Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260131@islhd-palliative
-DTSTAMP:20260130T210000Z
-DTSTART:20260130T210000Z
-DTEND:20260201T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260131T000000Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260202
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260212@islhd-palliative
-DTSTAMP:20260212T053000Z
-DTSTART:20260212T053000Z
-DTEND:20260212T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260212T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260217@islhd-palliative
-DTSTAMP:20260217T053000Z
-DTSTART:20260217T053000Z
-DTEND:20260217T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260217T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260227@islhd-palliative
-DTSTAMP:20260227T053000Z
-DTSTART:20260227T053000Z
-DTEND:20260227T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260227T000000Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260305@islhd-palliative
-DTSTAMP:20260305T053000Z
-DTSTART:20260305T053000Z
-DTEND:20260305T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260305T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260313@islhd-palliative
-DTSTAMP:20260313T053000Z
-DTSTART:20260313T053000Z
-DTEND:20260313T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260313T000000Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260324@islhd-palliative
-DTSTAMP:20260324T053000Z
-DTSTART:20260324T053000Z
-DTEND:20260324T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260324T000000Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260410@islhd-palliative
-DTSTAMP:20260410T063000Z
-DTSTART:20260410T063000Z
-DTEND:20260410T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260410T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260416@islhd-palliative
-DTSTAMP:20260416T063000Z
-DTSTART:20260416T063000Z
-DTEND:20260416T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260416T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260427@islhd-palliative
-DTSTAMP:20260426T220000Z
-DTSTART:20260426T220000Z
-DTEND:20260427T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260427T000000Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260504@islhd-palliative
-DTSTAMP:20260504T063000Z
-DTSTART:20260504T063000Z
-DTEND:20260504T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260504T000000Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260512@islhd-palliative
-DTSTAMP:20260512T063000Z
-DTSTART:20260512T063000Z
-DTEND:20260512T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260512T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260516@islhd-palliative
-DTSTAMP:20260515T220000Z
-DTSTART:20260515T220000Z
-DTEND:20260517T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260516T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260518
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260521@islhd-palliative
-DTSTAMP:20260521T063000Z
-DTSTART:20260521T063000Z
-DTEND:20260521T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260521T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260617@islhd-palliative
-DTSTAMP:20260617T063000Z
-DTSTART:20260617T063000Z
-DTEND:20260617T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260622@islhd-palliative
-DTSTAMP:20260622T063000Z
-DTSTART:20260622T063000Z
-DTEND:20260622T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260622T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260627@islhd-palliative
-DTSTAMP:20260626T220000Z
-DTSTART:20260626T220000Z
-DTEND:20260628T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260627T000000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260703@islhd-palliative
-DTSTAMP:20260703T063000Z
-DTSTART:20260703T063000Z
-DTEND:20260703T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260703T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260708@islhd-palliative
-DTSTAMP:20260708T063000Z
-DTSTART:20260708T063000Z
-DTEND:20260708T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260708T000000Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20260715@islhd-palliative
-DTSTAMP:20260715T063000Z
-DTSTART:20260715T063000Z
-DTEND:20260715T220000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20260715T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260728@islhd-palliative
-DTSTAMP:20260728T063000Z
-DTSTART:20260728T063000Z
-DTEND:20260728T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260728T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260805@islhd-palliative
-DTSTAMP:20260805T063000Z
-DTSTART:20260805T063000Z
-DTEND:20260805T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260805T000000Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260810@islhd-palliative
-DTSTAMP:20260810T063000Z
-DTSTART:20260810T063000Z
-DTEND:20260810T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260810T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20260815@islhd-palliative
-DTSTAMP:20260814T220000Z
-DTSTART:20260814T220000Z
-DTEND:20260816T220000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20260815T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260817
+SUMMARY:Second on call\, 24 hours from 8 am
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260820@islhd-palliative
-DTSTAMP:20260820T063000Z
-DTSTART:20260820T063000Z
-DTEND:20260820T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260820T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260825@islhd-palliative
-DTSTAMP:20260825T063000Z
-DTSTART:20260825T063000Z
-DTEND:20260825T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260825T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20260901@islhd-palliative
-DTSTAMP:20260901T063000Z
-DTSTART:20260901T063000Z
-DTEND:20260901T220000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20260901T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260907@islhd-palliative
-DTSTAMP:20260907T063000Z
-DTSTART:20260907T063000Z
-DTEND:20260907T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20260915@islhd-palliative
-DTSTAMP:20260915T063000Z
-DTSTART:20260915T063000Z
-DTEND:20260915T220000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20260915T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20260923@islhd-palliative
-DTSTAMP:20260923T063000Z
-DTSTART:20260923T063000Z
-DTEND:20260923T220000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20260923T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20261002@islhd-palliative
-DTSTAMP:20261002T063000Z
-DTSTART:20261002T063000Z
-DTEND:20261002T220000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20261002T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20261010@islhd-palliative
-DTSTAMP:20261009T210000Z
-DTSTART:20261009T210000Z
-DTEND:20261011T210000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20261010T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261012
+SUMMARY:Second on call\, 24 hours from 8 am
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261019@islhd-palliative
-DTSTAMP:20261019T053000Z
-DTSTART:20261019T053000Z
-DTEND:20261019T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261026@islhd-palliative
-DTSTAMP:20261026T053000Z
-DTSTART:20261026T053000Z
-DTEND:20261026T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261106@islhd-palliative
-DTSTAMP:20261106T053000Z
-DTSTART:20261106T053000Z
-DTEND:20261106T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261116@islhd-palliative
-DTSTAMP:20261116T053000Z
-DTSTART:20261116T053000Z
-DTEND:20261116T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261116T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261123@islhd-palliative
-DTSTAMP:20261123T053000Z
-DTSTART:20261123T053000Z
-DTEND:20261123T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261205@islhd-palliative
-DTSTAMP:20261204T210000Z
-DTSTART:20261204T210000Z
-DTEND:20261206T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20261210@islhd-palliative
-DTSTAMP:20261210T053000Z
-DTSTART:20261210T053000Z
-DTEND:20261210T210000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20261216@islhd-palliative
-DTSTAMP:20261216T053000Z
-DTSTART:20261216T053000Z
-DTEND:20261216T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-second-20270105@islhd-palliative
-DTSTAMP:20270105T053000Z
-DTSTART:20270105T053000Z
-DTEND:20270105T210000Z
-SUMMARY:Second on call (palliative care)
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Second on call\, 4.30 pm to 8 am next day
 DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
  ade after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Second on call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:Second on call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20270113@islhd-palliative
-DTSTAMP:20270113T053000Z
-DTSTART:20270113T053000Z
-DTEND:20270113T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:On call\, 4.30 pm to 8 am next day
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 4.30 pm to 8 am next day
+TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-al-first-20270116@islhd-palliative
-DTSTAMP:20270115T210000Z
-DTSTART:20270115T210000Z
-DTEND:20270117T210000Z
-SUMMARY:On call (palliative care)
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:On call\, 24 hours from 8 am
 DESCRIPTION:Check palliative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call (palliative care)
-TRIGGER:-PT1H
+DESCRIPTION:On call\, 24 hours from 8 am
+TRIGGER:PT7H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

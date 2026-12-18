@@ -9,3053 +9,3720 @@ X-PUBLISHED-TTL:PT6H
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:oncall-all-20260101@islhd-palliative
-DTSTAMP:20251231T210000Z
-DTSTART:20251231T210000Z
-DTEND:20260101T210000Z
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260102@islhd-palliative
-DTSTAMP:20260102T053000Z
-DTSTART:20260102T053000Z
-DTEND:20260102T210000Z
+DTSTAMP:20260102T000000Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260103@islhd-palliative
-DTSTAMP:20260102T210000Z
-DTSTART:20260102T210000Z
-DTEND:20260104T210000Z
+DTSTAMP:20260103T000000Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260105
 SUMMARY:On call: Dr Petersen (2nd Dr Wan Bahrum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260105@islhd-palliative
-DTSTAMP:20260105T053000Z
-DTSTART:20260105T053000Z
-DTEND:20260105T210000Z
+DTSTAMP:20260105T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260106@islhd-palliative
-DTSTAMP:20260106T053000Z
-DTSTART:20260106T053000Z
-DTEND:20260106T210000Z
+DTSTAMP:20260106T000000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
 SUMMARY:On call: Dr Sellers (2nd Dr Wai)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260107@islhd-palliative
-DTSTAMP:20260107T053000Z
-DTSTART:20260107T053000Z
-DTEND:20260107T210000Z
+DTSTAMP:20260107T000000Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260108@islhd-palliative
-DTSTAMP:20260108T053000Z
-DTSTART:20260108T053000Z
-DTEND:20260108T210000Z
+DTSTAMP:20260108T000000Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260109@islhd-palliative
-DTSTAMP:20260109T053000Z
-DTSTART:20260109T053000Z
-DTEND:20260109T210000Z
+DTSTAMP:20260109T000000Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260110@islhd-palliative
-DTSTAMP:20260109T210000Z
-DTSTART:20260109T210000Z
-DTEND:20260111T210000Z
+DTSTAMP:20260110T000000Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260112
 SUMMARY:On call: Dr Sellers (2nd Dr Thomas)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260112@islhd-palliative
-DTSTAMP:20260112T053000Z
-DTSTART:20260112T053000Z
-DTEND:20260112T210000Z
+DTSTAMP:20260112T000000Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260113@islhd-palliative
-DTSTAMP:20260113T053000Z
-DTSTART:20260113T053000Z
-DTEND:20260113T210000Z
+DTSTAMP:20260113T000000Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260114@islhd-palliative
-DTSTAMP:20260114T053000Z
-DTSTART:20260114T053000Z
-DTEND:20260114T210000Z
+DTSTAMP:20260114T000000Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260115@islhd-palliative
-DTSTAMP:20260115T053000Z
-DTSTART:20260115T053000Z
-DTEND:20260115T210000Z
+DTSTAMP:20260115T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260116@islhd-palliative
-DTSTAMP:20260116T053000Z
-DTSTART:20260116T053000Z
-DTEND:20260116T210000Z
+DTSTAMP:20260116T000000Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260117@islhd-palliative
-DTSTAMP:20260116T210000Z
-DTSTART:20260116T210000Z
-DTEND:20260118T210000Z
+DTSTAMP:20260117T000000Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260119
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260119@islhd-palliative
-DTSTAMP:20260119T053000Z
-DTSTART:20260119T053000Z
-DTEND:20260119T210000Z
+DTSTAMP:20260119T000000Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260120@islhd-palliative
-DTSTAMP:20260120T053000Z
-DTSTART:20260120T053000Z
-DTEND:20260120T210000Z
+DTSTAMP:20260120T000000Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260121@islhd-palliative
-DTSTAMP:20260121T053000Z
-DTSTART:20260121T053000Z
-DTEND:20260121T210000Z
+DTSTAMP:20260121T000000Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
 SUMMARY:On call: Dr Loui (2nd Dr Khou)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260122@islhd-palliative
-DTSTAMP:20260122T053000Z
-DTSTART:20260122T053000Z
-DTEND:20260122T210000Z
+DTSTAMP:20260122T000000Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260123@islhd-palliative
-DTSTAMP:20260123T053000Z
-DTSTART:20260123T053000Z
-DTEND:20260123T210000Z
+DTSTAMP:20260123T000000Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
 SUMMARY:On call: Dr Sellers (2nd Dr Yourlo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260124@islhd-palliative
-DTSTAMP:20260123T210000Z
-DTSTART:20260123T210000Z
-DTEND:20260125T210000Z
+DTSTAMP:20260124T000000Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260126
 SUMMARY:On call: Dr Loui (2nd Dr Wai)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260126@islhd-palliative
-DTSTAMP:20260125T210000Z
-DTSTART:20260125T210000Z
-DTEND:20260126T210000Z
+DTSTAMP:20260126T000000Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260127@islhd-palliative
-DTSTAMP:20260127T053000Z
-DTSTART:20260127T053000Z
-DTEND:20260127T210000Z
+DTSTAMP:20260127T000000Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260128@islhd-palliative
-DTSTAMP:20260128T053000Z
-DTSTART:20260128T053000Z
-DTEND:20260128T210000Z
+DTSTAMP:20260128T000000Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260129@islhd-palliative
-DTSTAMP:20260129T053000Z
-DTSTART:20260129T053000Z
-DTEND:20260129T210000Z
+DTSTAMP:20260129T000000Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260130@islhd-palliative
-DTSTAMP:20260130T053000Z
-DTSTART:20260130T053000Z
-DTEND:20260130T210000Z
+DTSTAMP:20260130T000000Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260131@islhd-palliative
-DTSTAMP:20260130T210000Z
-DTSTART:20260130T210000Z
-DTEND:20260201T210000Z
+DTSTAMP:20260131T000000Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260202
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260202@islhd-palliative
-DTSTAMP:20260202T053000Z
-DTSTART:20260202T053000Z
-DTEND:20260202T210000Z
+DTSTAMP:20260202T000000Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260203@islhd-palliative
-DTSTAMP:20260203T053000Z
-DTSTART:20260203T053000Z
-DTEND:20260203T210000Z
+DTSTAMP:20260203T000000Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260204@islhd-palliative
-DTSTAMP:20260204T053000Z
-DTSTART:20260204T053000Z
-DTEND:20260204T210000Z
+DTSTAMP:20260204T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260205@islhd-palliative
-DTSTAMP:20260205T053000Z
-DTSTART:20260205T053000Z
-DTEND:20260205T210000Z
+DTSTAMP:20260205T000000Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260206@islhd-palliative
-DTSTAMP:20260206T053000Z
-DTSTART:20260206T053000Z
-DTEND:20260206T210000Z
+DTSTAMP:20260206T000000Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260207@islhd-palliative
-DTSTAMP:20260206T210000Z
-DTSTART:20260206T210000Z
-DTEND:20260208T210000Z
+DTSTAMP:20260207T000000Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260209
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260209@islhd-palliative
-DTSTAMP:20260209T053000Z
-DTSTART:20260209T053000Z
-DTEND:20260209T210000Z
+DTSTAMP:20260209T000000Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260210@islhd-palliative
-DTSTAMP:20260210T053000Z
-DTSTART:20260210T053000Z
-DTEND:20260210T210000Z
+DTSTAMP:20260210T000000Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260211@islhd-palliative
-DTSTAMP:20260211T053000Z
-DTSTART:20260211T053000Z
-DTEND:20260211T210000Z
+DTSTAMP:20260211T000000Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260212@islhd-palliative
-DTSTAMP:20260212T053000Z
-DTSTART:20260212T053000Z
-DTEND:20260212T210000Z
+DTSTAMP:20260212T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260213@islhd-palliative
-DTSTAMP:20260213T053000Z
-DTSTART:20260213T053000Z
-DTEND:20260213T210000Z
+DTSTAMP:20260213T000000Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260214@islhd-palliative
-DTSTAMP:20260213T210000Z
-DTSTART:20260213T210000Z
-DTEND:20260215T210000Z
+DTSTAMP:20260214T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260216
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260216@islhd-palliative
-DTSTAMP:20260216T053000Z
-DTSTART:20260216T053000Z
-DTEND:20260216T210000Z
+DTSTAMP:20260216T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260217@islhd-palliative
-DTSTAMP:20260217T053000Z
-DTSTART:20260217T053000Z
-DTEND:20260217T210000Z
+DTSTAMP:20260217T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260218@islhd-palliative
-DTSTAMP:20260218T053000Z
-DTSTART:20260218T053000Z
-DTEND:20260218T210000Z
+DTSTAMP:20260218T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260219@islhd-palliative
-DTSTAMP:20260219T053000Z
-DTSTART:20260219T053000Z
-DTEND:20260219T210000Z
+DTSTAMP:20260219T000000Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260220@islhd-palliative
-DTSTAMP:20260220T053000Z
-DTSTART:20260220T053000Z
-DTEND:20260220T210000Z
+DTSTAMP:20260220T000000Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260221@islhd-palliative
-DTSTAMP:20260220T210000Z
-DTSTART:20260220T210000Z
-DTEND:20260222T210000Z
+DTSTAMP:20260221T000000Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260223
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260223@islhd-palliative
-DTSTAMP:20260223T053000Z
-DTSTART:20260223T053000Z
-DTEND:20260223T210000Z
+DTSTAMP:20260223T000000Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260224@islhd-palliative
-DTSTAMP:20260224T053000Z
-DTSTART:20260224T053000Z
-DTEND:20260224T210000Z
+DTSTAMP:20260224T000000Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260225@islhd-palliative
-DTSTAMP:20260225T053000Z
-DTSTART:20260225T053000Z
-DTEND:20260225T210000Z
+DTSTAMP:20260225T000000Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260226@islhd-palliative
-DTSTAMP:20260226T053000Z
-DTSTART:20260226T053000Z
-DTEND:20260226T210000Z
+DTSTAMP:20260226T000000Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260227@islhd-palliative
-DTSTAMP:20260227T053000Z
-DTSTART:20260227T053000Z
-DTEND:20260227T210000Z
+DTSTAMP:20260227T000000Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260228@islhd-palliative
-DTSTAMP:20260227T210000Z
-DTSTART:20260227T210000Z
-DTEND:20260301T210000Z
+DTSTAMP:20260228T000000Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260302
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260302@islhd-palliative
-DTSTAMP:20260302T053000Z
-DTSTART:20260302T053000Z
-DTEND:20260302T210000Z
+DTSTAMP:20260302T000000Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260303@islhd-palliative
-DTSTAMP:20260303T053000Z
-DTSTART:20260303T053000Z
-DTEND:20260303T210000Z
+DTSTAMP:20260303T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260304@islhd-palliative
-DTSTAMP:20260304T053000Z
-DTSTART:20260304T053000Z
-DTEND:20260304T210000Z
+DTSTAMP:20260304T000000Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260305@islhd-palliative
-DTSTAMP:20260305T053000Z
-DTSTART:20260305T053000Z
-DTEND:20260305T210000Z
+DTSTAMP:20260305T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260306@islhd-palliative
-DTSTAMP:20260306T053000Z
-DTSTART:20260306T053000Z
-DTEND:20260306T210000Z
+DTSTAMP:20260306T000000Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260307@islhd-palliative
-DTSTAMP:20260306T210000Z
-DTSTART:20260306T210000Z
-DTEND:20260308T210000Z
+DTSTAMP:20260307T000000Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260309
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260309@islhd-palliative
-DTSTAMP:20260309T053000Z
-DTSTART:20260309T053000Z
-DTEND:20260309T210000Z
+DTSTAMP:20260309T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260310@islhd-palliative
-DTSTAMP:20260310T053000Z
-DTSTART:20260310T053000Z
-DTEND:20260310T210000Z
+DTSTAMP:20260310T000000Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260311@islhd-palliative
-DTSTAMP:20260311T053000Z
-DTSTART:20260311T053000Z
-DTEND:20260311T210000Z
+DTSTAMP:20260311T000000Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260312@islhd-palliative
-DTSTAMP:20260312T053000Z
-DTSTART:20260312T053000Z
-DTEND:20260312T210000Z
+DTSTAMP:20260312T000000Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260313@islhd-palliative
-DTSTAMP:20260313T053000Z
-DTSTART:20260313T053000Z
-DTEND:20260313T210000Z
+DTSTAMP:20260313T000000Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260314@islhd-palliative
-DTSTAMP:20260313T210000Z
-DTSTART:20260313T210000Z
-DTEND:20260315T210000Z
+DTSTAMP:20260314T000000Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260316
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260316@islhd-palliative
-DTSTAMP:20260316T053000Z
-DTSTART:20260316T053000Z
-DTEND:20260316T210000Z
+DTSTAMP:20260316T000000Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260317@islhd-palliative
-DTSTAMP:20260317T053000Z
-DTSTART:20260317T053000Z
-DTEND:20260317T210000Z
+DTSTAMP:20260317T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260318@islhd-palliative
-DTSTAMP:20260318T053000Z
-DTSTART:20260318T053000Z
-DTEND:20260318T210000Z
+DTSTAMP:20260318T000000Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260319@islhd-palliative
-DTSTAMP:20260319T053000Z
-DTSTART:20260319T053000Z
-DTEND:20260319T210000Z
+DTSTAMP:20260319T000000Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260320@islhd-palliative
-DTSTAMP:20260320T053000Z
-DTSTART:20260320T053000Z
-DTEND:20260320T210000Z
+DTSTAMP:20260320T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260321@islhd-palliative
-DTSTAMP:20260320T210000Z
-DTSTART:20260320T210000Z
-DTEND:20260322T210000Z
+DTSTAMP:20260321T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260323
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260323@islhd-palliative
-DTSTAMP:20260323T053000Z
-DTSTART:20260323T053000Z
-DTEND:20260323T210000Z
+DTSTAMP:20260323T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260324@islhd-palliative
-DTSTAMP:20260324T053000Z
-DTSTART:20260324T053000Z
-DTEND:20260324T210000Z
+DTSTAMP:20260324T000000Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260325@islhd-palliative
-DTSTAMP:20260325T053000Z
-DTSTART:20260325T053000Z
-DTEND:20260325T210000Z
+DTSTAMP:20260325T000000Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260326@islhd-palliative
-DTSTAMP:20260326T053000Z
-DTSTART:20260326T053000Z
-DTEND:20260326T210000Z
+DTSTAMP:20260326T000000Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260327@islhd-palliative
-DTSTAMP:20260327T053000Z
-DTSTART:20260327T053000Z
-DTEND:20260327T210000Z
+DTSTAMP:20260327T000000Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260328@islhd-palliative
-DTSTAMP:20260327T210000Z
-DTSTART:20260327T210000Z
-DTEND:20260329T210000Z
+DTSTAMP:20260328T000000Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260330
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260330@islhd-palliative
-DTSTAMP:20260330T053000Z
-DTSTART:20260330T053000Z
-DTEND:20260330T210000Z
+DTSTAMP:20260330T000000Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260331@islhd-palliative
-DTSTAMP:20260331T053000Z
-DTSTART:20260331T053000Z
-DTEND:20260331T210000Z
+DTSTAMP:20260331T000000Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260402
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
-END:VEVENT
-BEGIN:VEVENT
-UID:oncall-all-20260401@islhd-palliative
-DTSTAMP:20260401T053000Z
-DTSTART:20260401T053000Z
-DTEND:20260401T210000Z
-SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
-URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260402@islhd-palliative
-DTSTAMP:20260402T053000Z
-DTSTART:20260402T053000Z
-DTEND:20260402T210000Z
+DTSTAMP:20260402T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260403@islhd-palliative
-DTSTAMP:20260402T210000Z
-DTSTART:20260402T210000Z
-DTEND:20260403T210000Z
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260404@islhd-palliative
-DTSTAMP:20260403T210000Z
-DTSTART:20260403T210000Z
-DTEND:20260405T220000Z
+DTSTAMP:20260404T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260406
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260406@islhd-palliative
-DTSTAMP:20260405T220000Z
-DTSTART:20260405T220000Z
-DTEND:20260406T220000Z
+DTSTAMP:20260406T000000Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260407@islhd-palliative
-DTSTAMP:20260407T063000Z
-DTSTART:20260407T063000Z
-DTEND:20260407T220000Z
+DTSTAMP:20260407T000000Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
 SUMMARY:On call: Dr Petersen (2nd Dr Wai)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260408@islhd-palliative
-DTSTAMP:20260408T063000Z
-DTSTART:20260408T063000Z
-DTEND:20260408T220000Z
+DTSTAMP:20260408T000000Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260409@islhd-palliative
-DTSTAMP:20260409T063000Z
-DTSTART:20260409T063000Z
-DTEND:20260409T220000Z
+DTSTAMP:20260409T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260410@islhd-palliative
-DTSTAMP:20260410T063000Z
-DTSTART:20260410T063000Z
-DTEND:20260410T220000Z
+DTSTAMP:20260410T000000Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260411@islhd-palliative
-DTSTAMP:20260410T220000Z
-DTSTART:20260410T220000Z
-DTEND:20260412T220000Z
+DTSTAMP:20260411T000000Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260413
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260413@islhd-palliative
-DTSTAMP:20260413T063000Z
-DTSTART:20260413T063000Z
-DTEND:20260413T220000Z
+DTSTAMP:20260413T000000Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260414@islhd-palliative
-DTSTAMP:20260414T063000Z
-DTSTART:20260414T063000Z
-DTEND:20260414T220000Z
+DTSTAMP:20260414T000000Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260415@islhd-palliative
-DTSTAMP:20260415T063000Z
-DTSTART:20260415T063000Z
-DTEND:20260415T220000Z
+DTSTAMP:20260415T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260416@islhd-palliative
-DTSTAMP:20260416T063000Z
-DTSTART:20260416T063000Z
-DTEND:20260416T220000Z
+DTSTAMP:20260416T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260417@islhd-palliative
-DTSTAMP:20260417T063000Z
-DTSTART:20260417T063000Z
-DTEND:20260417T220000Z
+DTSTAMP:20260417T000000Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260418@islhd-palliative
-DTSTAMP:20260417T220000Z
-DTSTART:20260417T220000Z
-DTEND:20260419T220000Z
+DTSTAMP:20260418T000000Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260420
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260420@islhd-palliative
-DTSTAMP:20260420T063000Z
-DTSTART:20260420T063000Z
-DTEND:20260420T220000Z
+DTSTAMP:20260420T000000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260421@islhd-palliative
-DTSTAMP:20260421T063000Z
-DTSTART:20260421T063000Z
-DTEND:20260421T220000Z
+DTSTAMP:20260421T000000Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260422@islhd-palliative
-DTSTAMP:20260422T063000Z
-DTSTART:20260422T063000Z
-DTEND:20260422T220000Z
+DTSTAMP:20260422T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260423@islhd-palliative
-DTSTAMP:20260423T063000Z
-DTSTART:20260423T063000Z
-DTEND:20260423T220000Z
+DTSTAMP:20260423T000000Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260424@islhd-palliative
-DTSTAMP:20260424T063000Z
-DTSTART:20260424T063000Z
-DTEND:20260424T220000Z
+DTSTAMP:20260424T000000Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260425@islhd-palliative
-DTSTAMP:20260424T220000Z
-DTSTART:20260424T220000Z
-DTEND:20260426T220000Z
+DTSTAMP:20260425T000000Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260427
 SUMMARY:On call: Dr Petersen (2nd Dr Khou)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260427@islhd-palliative
-DTSTAMP:20260426T220000Z
-DTSTART:20260426T220000Z
-DTEND:20260427T220000Z
+DTSTAMP:20260427T000000Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260428@islhd-palliative
-DTSTAMP:20260428T063000Z
-DTSTART:20260428T063000Z
-DTEND:20260428T220000Z
+DTSTAMP:20260428T000000Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260429@islhd-palliative
-DTSTAMP:20260429T063000Z
-DTSTART:20260429T063000Z
-DTEND:20260429T220000Z
+DTSTAMP:20260429T000000Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260430@islhd-palliative
-DTSTAMP:20260430T063000Z
-DTSTART:20260430T063000Z
-DTEND:20260430T220000Z
+DTSTAMP:20260430T000000Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260501@islhd-palliative
-DTSTAMP:20260501T063000Z
-DTSTART:20260501T063000Z
-DTEND:20260501T220000Z
+DTSTAMP:20260501T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260502@islhd-palliative
-DTSTAMP:20260501T220000Z
-DTSTART:20260501T220000Z
-DTEND:20260503T220000Z
+DTSTAMP:20260502T000000Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260504
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260504@islhd-palliative
-DTSTAMP:20260504T063000Z
-DTSTART:20260504T063000Z
-DTEND:20260504T220000Z
+DTSTAMP:20260504T000000Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260505@islhd-palliative
-DTSTAMP:20260505T063000Z
-DTSTART:20260505T063000Z
-DTEND:20260505T220000Z
+DTSTAMP:20260505T000000Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260506@islhd-palliative
-DTSTAMP:20260506T063000Z
-DTSTART:20260506T063000Z
-DTEND:20260506T220000Z
+DTSTAMP:20260506T000000Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260507@islhd-palliative
-DTSTAMP:20260507T063000Z
-DTSTART:20260507T063000Z
-DTEND:20260507T220000Z
+DTSTAMP:20260507T000000Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260508@islhd-palliative
-DTSTAMP:20260508T063000Z
-DTSTART:20260508T063000Z
-DTEND:20260508T220000Z
+DTSTAMP:20260508T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260509@islhd-palliative
-DTSTAMP:20260508T220000Z
-DTSTART:20260508T220000Z
-DTEND:20260510T220000Z
+DTSTAMP:20260509T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260511
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260511@islhd-palliative
-DTSTAMP:20260511T063000Z
-DTSTART:20260511T063000Z
-DTEND:20260511T220000Z
+DTSTAMP:20260511T000000Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260512@islhd-palliative
-DTSTAMP:20260512T063000Z
-DTSTART:20260512T063000Z
-DTEND:20260512T220000Z
+DTSTAMP:20260512T000000Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260513@islhd-palliative
-DTSTAMP:20260513T063000Z
-DTSTART:20260513T063000Z
-DTEND:20260513T220000Z
+DTSTAMP:20260513T000000Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260514@islhd-palliative
-DTSTAMP:20260514T063000Z
-DTSTART:20260514T063000Z
-DTEND:20260514T220000Z
+DTSTAMP:20260514T000000Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260515@islhd-palliative
-DTSTAMP:20260515T063000Z
-DTSTART:20260515T063000Z
-DTEND:20260515T220000Z
+DTSTAMP:20260515T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260516@islhd-palliative
-DTSTAMP:20260515T220000Z
-DTSTART:20260515T220000Z
-DTEND:20260517T220000Z
+DTSTAMP:20260516T000000Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260518
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260518@islhd-palliative
-DTSTAMP:20260518T063000Z
-DTSTART:20260518T063000Z
-DTEND:20260518T220000Z
+DTSTAMP:20260518T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260519@islhd-palliative
-DTSTAMP:20260519T063000Z
-DTSTART:20260519T063000Z
-DTEND:20260519T220000Z
+DTSTAMP:20260519T000000Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260520@islhd-palliative
-DTSTAMP:20260520T063000Z
-DTSTART:20260520T063000Z
-DTEND:20260520T220000Z
+DTSTAMP:20260520T000000Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260521@islhd-palliative
-DTSTAMP:20260521T063000Z
-DTSTART:20260521T063000Z
-DTEND:20260521T220000Z
+DTSTAMP:20260521T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260522@islhd-palliative
-DTSTAMP:20260522T063000Z
-DTSTART:20260522T063000Z
-DTEND:20260522T220000Z
+DTSTAMP:20260522T000000Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260523@islhd-palliative
-DTSTAMP:20260522T220000Z
-DTSTART:20260522T220000Z
-DTEND:20260524T220000Z
+DTSTAMP:20260523T000000Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260525
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260525@islhd-palliative
-DTSTAMP:20260525T063000Z
-DTSTART:20260525T063000Z
-DTEND:20260525T220000Z
+DTSTAMP:20260525T000000Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260526@islhd-palliative
-DTSTAMP:20260526T063000Z
-DTSTART:20260526T063000Z
-DTEND:20260526T220000Z
+DTSTAMP:20260526T000000Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260527@islhd-palliative
-DTSTAMP:20260527T063000Z
-DTSTART:20260527T063000Z
-DTEND:20260527T220000Z
+DTSTAMP:20260527T000000Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
 SUMMARY:On call: JK
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260528@islhd-palliative
-DTSTAMP:20260528T063000Z
-DTSTART:20260528T063000Z
-DTEND:20260528T220000Z
+DTSTAMP:20260528T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260529@islhd-palliative
-DTSTAMP:20260529T063000Z
-DTSTART:20260529T063000Z
-DTEND:20260529T220000Z
+DTSTAMP:20260529T000000Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260530@islhd-palliative
-DTSTAMP:20260529T220000Z
-DTSTART:20260529T220000Z
-DTEND:20260531T220000Z
+DTSTAMP:20260530T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260601
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260601@islhd-palliative
-DTSTAMP:20260601T063000Z
-DTSTART:20260601T063000Z
-DTEND:20260601T220000Z
+DTSTAMP:20260601T000000Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260602@islhd-palliative
-DTSTAMP:20260602T063000Z
-DTSTART:20260602T063000Z
-DTEND:20260602T220000Z
+DTSTAMP:20260602T000000Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260603@islhd-palliative
-DTSTAMP:20260603T063000Z
-DTSTART:20260603T063000Z
-DTEND:20260603T220000Z
+DTSTAMP:20260603T000000Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260604@islhd-palliative
-DTSTAMP:20260604T063000Z
-DTSTART:20260604T063000Z
-DTEND:20260604T220000Z
+DTSTAMP:20260604T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260605@islhd-palliative
-DTSTAMP:20260605T063000Z
-DTSTART:20260605T063000Z
-DTEND:20260605T220000Z
+DTSTAMP:20260605T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260606@islhd-palliative
-DTSTAMP:20260605T220000Z
-DTSTART:20260605T220000Z
-DTEND:20260608T220000Z
+DTSTAMP:20260606T000000Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260609
 SUMMARY:On call: Locum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260609@islhd-palliative
-DTSTAMP:20260609T063000Z
-DTSTART:20260609T063000Z
-DTEND:20260609T220000Z
+DTSTAMP:20260609T000000Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260610@islhd-palliative
-DTSTAMP:20260610T063000Z
-DTSTART:20260610T063000Z
-DTEND:20260610T220000Z
+DTSTAMP:20260610T000000Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260611@islhd-palliative
-DTSTAMP:20260611T063000Z
-DTSTART:20260611T063000Z
-DTEND:20260611T220000Z
+DTSTAMP:20260611T000000Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260612@islhd-palliative
-DTSTAMP:20260612T063000Z
-DTSTART:20260612T063000Z
-DTEND:20260612T220000Z
+DTSTAMP:20260612T000000Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260613@islhd-palliative
-DTSTAMP:20260612T220000Z
-DTSTART:20260612T220000Z
-DTEND:20260614T220000Z
+DTSTAMP:20260613T000000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260615
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260615@islhd-palliative
-DTSTAMP:20260615T063000Z
-DTSTART:20260615T063000Z
-DTEND:20260615T220000Z
+DTSTAMP:20260615T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260616@islhd-palliative
-DTSTAMP:20260616T063000Z
-DTSTART:20260616T063000Z
-DTEND:20260616T220000Z
+DTSTAMP:20260616T000000Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260617@islhd-palliative
-DTSTAMP:20260617T063000Z
-DTSTART:20260617T063000Z
-DTEND:20260617T220000Z
+DTSTAMP:20260617T000000Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260618@islhd-palliative
-DTSTAMP:20260618T063000Z
-DTSTART:20260618T063000Z
-DTEND:20260618T220000Z
+DTSTAMP:20260618T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260619@islhd-palliative
-DTSTAMP:20260619T063000Z
-DTSTART:20260619T063000Z
-DTEND:20260619T220000Z
+DTSTAMP:20260619T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260620@islhd-palliative
-DTSTAMP:20260619T220000Z
-DTSTART:20260619T220000Z
-DTEND:20260621T220000Z
+DTSTAMP:20260620T000000Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260622
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260622@islhd-palliative
-DTSTAMP:20260622T063000Z
-DTSTART:20260622T063000Z
-DTEND:20260622T220000Z
+DTSTAMP:20260622T000000Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260623@islhd-palliative
-DTSTAMP:20260623T063000Z
-DTSTART:20260623T063000Z
-DTEND:20260623T220000Z
+DTSTAMP:20260623T000000Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260624@islhd-palliative
-DTSTAMP:20260624T063000Z
-DTSTART:20260624T063000Z
-DTEND:20260624T220000Z
+DTSTAMP:20260624T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260625@islhd-palliative
-DTSTAMP:20260625T063000Z
-DTSTART:20260625T063000Z
-DTEND:20260625T220000Z
+DTSTAMP:20260625T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260626@islhd-palliative
-DTSTAMP:20260626T063000Z
-DTSTART:20260626T063000Z
-DTEND:20260626T220000Z
+DTSTAMP:20260626T000000Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260627@islhd-palliative
-DTSTAMP:20260626T220000Z
-DTSTART:20260626T220000Z
-DTEND:20260628T220000Z
+DTSTAMP:20260627T000000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260629@islhd-palliative
-DTSTAMP:20260629T063000Z
-DTSTART:20260629T063000Z
-DTEND:20260629T220000Z
+DTSTAMP:20260629T000000Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260630@islhd-palliative
-DTSTAMP:20260630T063000Z
-DTSTART:20260630T063000Z
-DTEND:20260630T220000Z
+DTSTAMP:20260630T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260701@islhd-palliative
-DTSTAMP:20260701T063000Z
-DTSTART:20260701T063000Z
-DTEND:20260701T220000Z
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260702@islhd-palliative
-DTSTAMP:20260702T063000Z
-DTSTART:20260702T063000Z
-DTEND:20260702T220000Z
+DTSTAMP:20260702T000000Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
 SUMMARY:On call: Dr Petersen (2nd Dr Thomas)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260703@islhd-palliative
-DTSTAMP:20260703T063000Z
-DTSTART:20260703T063000Z
-DTEND:20260703T220000Z
+DTSTAMP:20260703T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260704@islhd-palliative
-DTSTAMP:20260703T220000Z
-DTSTART:20260703T220000Z
-DTEND:20260705T220000Z
+DTSTAMP:20260704T000000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260706
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260706@islhd-palliative
-DTSTAMP:20260706T063000Z
-DTSTART:20260706T063000Z
-DTEND:20260706T220000Z
+DTSTAMP:20260706T000000Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260707@islhd-palliative
-DTSTAMP:20260707T063000Z
-DTSTART:20260707T063000Z
-DTEND:20260707T220000Z
+DTSTAMP:20260707T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260708@islhd-palliative
-DTSTAMP:20260708T063000Z
-DTSTART:20260708T063000Z
-DTEND:20260708T220000Z
+DTSTAMP:20260708T000000Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260709@islhd-palliative
-DTSTAMP:20260709T063000Z
-DTSTART:20260709T063000Z
-DTEND:20260709T220000Z
+DTSTAMP:20260709T000000Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260710@islhd-palliative
-DTSTAMP:20260710T063000Z
-DTSTART:20260710T063000Z
-DTEND:20260710T220000Z
+DTSTAMP:20260710T000000Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260711@islhd-palliative
-DTSTAMP:20260710T220000Z
-DTSTART:20260710T220000Z
-DTEND:20260712T220000Z
+DTSTAMP:20260711T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260713
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260713@islhd-palliative
-DTSTAMP:20260713T063000Z
-DTSTART:20260713T063000Z
-DTEND:20260713T220000Z
+DTSTAMP:20260713T000000Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260714@islhd-palliative
-DTSTAMP:20260714T063000Z
-DTSTART:20260714T063000Z
-DTEND:20260714T220000Z
+DTSTAMP:20260714T000000Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260715@islhd-palliative
-DTSTAMP:20260715T063000Z
-DTSTART:20260715T063000Z
-DTEND:20260715T220000Z
+DTSTAMP:20260715T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260716@islhd-palliative
-DTSTAMP:20260716T063000Z
-DTSTART:20260716T063000Z
-DTEND:20260716T220000Z
+DTSTAMP:20260716T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260717@islhd-palliative
-DTSTAMP:20260717T063000Z
-DTSTART:20260717T063000Z
-DTEND:20260717T220000Z
+DTSTAMP:20260717T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260718@islhd-palliative
-DTSTAMP:20260717T220000Z
-DTSTART:20260717T220000Z
-DTEND:20260719T220000Z
+DTSTAMP:20260718T000000Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260720
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260720@islhd-palliative
-DTSTAMP:20260720T063000Z
-DTSTART:20260720T063000Z
-DTEND:20260720T220000Z
+DTSTAMP:20260720T000000Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260721@islhd-palliative
-DTSTAMP:20260721T063000Z
-DTSTART:20260721T063000Z
-DTEND:20260721T220000Z
+DTSTAMP:20260721T000000Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260722@islhd-palliative
-DTSTAMP:20260722T063000Z
-DTSTART:20260722T063000Z
-DTEND:20260722T220000Z
+DTSTAMP:20260722T000000Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260723@islhd-palliative
-DTSTAMP:20260723T063000Z
-DTSTART:20260723T063000Z
-DTEND:20260723T220000Z
+DTSTAMP:20260723T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260724@islhd-palliative
-DTSTAMP:20260724T063000Z
-DTSTART:20260724T063000Z
-DTEND:20260724T220000Z
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260725@islhd-palliative
-DTSTAMP:20260724T220000Z
-DTSTART:20260724T220000Z
-DTEND:20260726T220000Z
+DTSTAMP:20260725T000000Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260727
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260727@islhd-palliative
-DTSTAMP:20260727T063000Z
-DTSTART:20260727T063000Z
-DTEND:20260727T220000Z
+DTSTAMP:20260727T000000Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260728@islhd-palliative
-DTSTAMP:20260728T063000Z
-DTSTART:20260728T063000Z
-DTEND:20260728T220000Z
+DTSTAMP:20260728T000000Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260729@islhd-palliative
-DTSTAMP:20260729T063000Z
-DTSTART:20260729T063000Z
-DTEND:20260729T220000Z
+DTSTAMP:20260729T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260730@islhd-palliative
-DTSTAMP:20260730T063000Z
-DTSTART:20260730T063000Z
-DTEND:20260730T220000Z
+DTSTAMP:20260730T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260731@islhd-palliative
-DTSTAMP:20260731T063000Z
-DTSTART:20260731T063000Z
-DTEND:20260731T220000Z
+DTSTAMP:20260731T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260801@islhd-palliative
-DTSTAMP:20260731T220000Z
-DTSTART:20260731T220000Z
-DTEND:20260802T220000Z
+DTSTAMP:20260801T000000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260803
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260803@islhd-palliative
-DTSTAMP:20260803T063000Z
-DTSTART:20260803T063000Z
-DTEND:20260803T220000Z
+DTSTAMP:20260803T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260804@islhd-palliative
-DTSTAMP:20260804T063000Z
-DTSTART:20260804T063000Z
-DTEND:20260804T220000Z
+DTSTAMP:20260804T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260805@islhd-palliative
-DTSTAMP:20260805T063000Z
-DTSTART:20260805T063000Z
-DTEND:20260805T220000Z
+DTSTAMP:20260805T000000Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260806@islhd-palliative
-DTSTAMP:20260806T063000Z
-DTSTART:20260806T063000Z
-DTEND:20260806T220000Z
+DTSTAMP:20260806T000000Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260807@islhd-palliative
-DTSTAMP:20260807T063000Z
-DTSTART:20260807T063000Z
-DTEND:20260807T220000Z
+DTSTAMP:20260807T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260808@islhd-palliative
-DTSTAMP:20260807T220000Z
-DTSTART:20260807T220000Z
-DTEND:20260809T220000Z
+DTSTAMP:20260808T000000Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260810
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260810@islhd-palliative
-DTSTAMP:20260810T063000Z
-DTSTART:20260810T063000Z
-DTEND:20260810T220000Z
+DTSTAMP:20260810T000000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260811@islhd-palliative
-DTSTAMP:20260811T063000Z
-DTSTART:20260811T063000Z
-DTEND:20260811T220000Z
+DTSTAMP:20260811T000000Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260812@islhd-palliative
-DTSTAMP:20260812T063000Z
-DTSTART:20260812T063000Z
-DTEND:20260812T220000Z
+DTSTAMP:20260812T000000Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
 SUMMARY:On call: Dr Chatterji (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260813@islhd-palliative
-DTSTAMP:20260813T063000Z
-DTSTART:20260813T063000Z
-DTEND:20260813T220000Z
+DTSTAMP:20260813T000000Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260814@islhd-palliative
-DTSTAMP:20260814T063000Z
-DTSTART:20260814T063000Z
-DTEND:20260814T220000Z
+DTSTAMP:20260814T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260815@islhd-palliative
-DTSTAMP:20260814T220000Z
-DTSTART:20260814T220000Z
-DTEND:20260816T220000Z
+DTSTAMP:20260815T000000Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260817
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260817@islhd-palliative
-DTSTAMP:20260817T063000Z
-DTSTART:20260817T063000Z
-DTEND:20260817T220000Z
+DTSTAMP:20260817T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
 SUMMARY:On call: Dr Chatterji (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260818@islhd-palliative
-DTSTAMP:20260818T063000Z
-DTSTART:20260818T063000Z
-DTEND:20260818T220000Z
+DTSTAMP:20260818T000000Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
 SUMMARY:On call: Dr Petersen (2nd Dr Khou)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260819@islhd-palliative
-DTSTAMP:20260819T063000Z
-DTSTART:20260819T063000Z
-DTEND:20260819T220000Z
+DTSTAMP:20260819T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260820@islhd-palliative
-DTSTAMP:20260820T063000Z
-DTSTART:20260820T063000Z
-DTEND:20260820T220000Z
+DTSTAMP:20260820T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260821@islhd-palliative
-DTSTAMP:20260821T063000Z
-DTSTART:20260821T063000Z
-DTEND:20260821T220000Z
+DTSTAMP:20260821T000000Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260822@islhd-palliative
-DTSTAMP:20260821T220000Z
-DTSTART:20260821T220000Z
-DTEND:20260823T220000Z
+DTSTAMP:20260822T000000Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260824
 SUMMARY:On call: Dr Chatterji (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260824@islhd-palliative
-DTSTAMP:20260824T063000Z
-DTSTART:20260824T063000Z
-DTEND:20260824T220000Z
+DTSTAMP:20260824T000000Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260825@islhd-palliative
-DTSTAMP:20260825T063000Z
-DTSTART:20260825T063000Z
-DTEND:20260825T220000Z
+DTSTAMP:20260825T000000Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260826@islhd-palliative
-DTSTAMP:20260826T063000Z
-DTSTART:20260826T063000Z
-DTEND:20260826T220000Z
+DTSTAMP:20260826T000000Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
 SUMMARY:On call: Dr Petersen (2nd Dr Wan Bahrum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260827@islhd-palliative
-DTSTAMP:20260827T063000Z
-DTSTART:20260827T063000Z
-DTEND:20260827T220000Z
+DTSTAMP:20260827T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260828@islhd-palliative
-DTSTAMP:20260828T063000Z
-DTSTART:20260828T063000Z
-DTEND:20260828T220000Z
+DTSTAMP:20260828T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
 SUMMARY:On call: Dr Chatterji (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260829@islhd-palliative
-DTSTAMP:20260828T220000Z
-DTSTART:20260828T220000Z
-DTEND:20260830T220000Z
+DTSTAMP:20260829T000000Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260831
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260831@islhd-palliative
-DTSTAMP:20260831T063000Z
-DTSTART:20260831T063000Z
-DTEND:20260831T220000Z
+DTSTAMP:20260831T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260901@islhd-palliative
-DTSTAMP:20260901T063000Z
-DTSTART:20260901T063000Z
-DTEND:20260901T220000Z
+DTSTAMP:20260901T000000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260902@islhd-palliative
-DTSTAMP:20260902T063000Z
-DTSTART:20260902T063000Z
-DTEND:20260902T220000Z
+DTSTAMP:20260902T000000Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
 SUMMARY:On call: Dr Brady (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260903@islhd-palliative
-DTSTAMP:20260903T063000Z
-DTSTART:20260903T063000Z
-DTEND:20260903T220000Z
+DTSTAMP:20260903T000000Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260904@islhd-palliative
-DTSTAMP:20260904T063000Z
-DTSTART:20260904T063000Z
-DTEND:20260904T220000Z
+DTSTAMP:20260904T000000Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260905@islhd-palliative
-DTSTAMP:20260904T220000Z
-DTSTART:20260904T220000Z
-DTEND:20260906T220000Z
+DTSTAMP:20260905T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260907
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260907@islhd-palliative
-DTSTAMP:20260907T063000Z
-DTSTART:20260907T063000Z
-DTEND:20260907T220000Z
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260908@islhd-palliative
-DTSTAMP:20260908T063000Z
-DTSTART:20260908T063000Z
-DTEND:20260908T220000Z
+DTSTAMP:20260908T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
 SUMMARY:On call: Dr Brady (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260909@islhd-palliative
-DTSTAMP:20260909T063000Z
-DTSTART:20260909T063000Z
-DTEND:20260909T220000Z
+DTSTAMP:20260909T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260910@islhd-palliative
-DTSTAMP:20260910T063000Z
-DTSTART:20260910T063000Z
-DTEND:20260910T220000Z
+DTSTAMP:20260910T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260911@islhd-palliative
-DTSTAMP:20260911T063000Z
-DTSTART:20260911T063000Z
-DTEND:20260911T220000Z
+DTSTAMP:20260911T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260912@islhd-palliative
-DTSTAMP:20260911T220000Z
-DTSTART:20260911T220000Z
-DTEND:20260913T220000Z
+DTSTAMP:20260912T000000Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260914
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260914@islhd-palliative
-DTSTAMP:20260914T063000Z
-DTSTART:20260914T063000Z
-DTEND:20260914T220000Z
+DTSTAMP:20260914T000000Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
 SUMMARY:On call: Dr Brady (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260915@islhd-palliative
-DTSTAMP:20260915T063000Z
-DTSTART:20260915T063000Z
-DTEND:20260915T220000Z
+DTSTAMP:20260915T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260916@islhd-palliative
-DTSTAMP:20260916T063000Z
-DTSTART:20260916T063000Z
-DTEND:20260916T220000Z
+DTSTAMP:20260916T000000Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260917@islhd-palliative
-DTSTAMP:20260917T063000Z
-DTSTART:20260917T063000Z
-DTEND:20260917T220000Z
+DTSTAMP:20260917T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260918@islhd-palliative
-DTSTAMP:20260918T063000Z
-DTSTART:20260918T063000Z
-DTEND:20260918T220000Z
+DTSTAMP:20260918T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260919@islhd-palliative
-DTSTAMP:20260918T220000Z
-DTSTART:20260918T220000Z
-DTEND:20260920T220000Z
+DTSTAMP:20260919T000000Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260921
 SUMMARY:On call: Dr Brady (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260921@islhd-palliative
-DTSTAMP:20260921T063000Z
-DTSTART:20260921T063000Z
-DTEND:20260921T220000Z
+DTSTAMP:20260921T000000Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260922@islhd-palliative
-DTSTAMP:20260922T063000Z
-DTSTART:20260922T063000Z
-DTEND:20260922T220000Z
+DTSTAMP:20260922T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260923@islhd-palliative
-DTSTAMP:20260923T063000Z
-DTSTART:20260923T063000Z
-DTEND:20260923T220000Z
+DTSTAMP:20260923T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260924@islhd-palliative
-DTSTAMP:20260924T063000Z
-DTSTART:20260924T063000Z
-DTEND:20260924T220000Z
+DTSTAMP:20260924T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
 SUMMARY:On call: Dr Brady (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260925@islhd-palliative
-DTSTAMP:20260925T063000Z
-DTSTART:20260925T063000Z
-DTEND:20260925T220000Z
+DTSTAMP:20260925T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260926@islhd-palliative
-DTSTAMP:20260925T220000Z
-DTSTART:20260925T220000Z
-DTEND:20260927T220000Z
+DTSTAMP:20260926T000000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260928
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260928@islhd-palliative
-DTSTAMP:20260928T063000Z
-DTSTART:20260928T063000Z
-DTEND:20260928T220000Z
+DTSTAMP:20260928T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260929@islhd-palliative
-DTSTAMP:20260929T063000Z
-DTSTART:20260929T063000Z
-DTEND:20260929T220000Z
+DTSTAMP:20260929T000000Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20260930@islhd-palliative
-DTSTAMP:20260930T063000Z
-DTSTART:20260930T063000Z
-DTEND:20260930T220000Z
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261001@islhd-palliative
-DTSTAMP:20261001T063000Z
-DTSTART:20261001T063000Z
-DTEND:20261001T220000Z
+DTSTAMP:20261001T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261002@islhd-palliative
-DTSTAMP:20261002T063000Z
-DTSTART:20261002T063000Z
-DTEND:20261002T220000Z
+DTSTAMP:20261002T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261003@islhd-palliative
-DTSTAMP:20261002T220000Z
-DTSTART:20261002T220000Z
-DTEND:20261004T210000Z
+DTSTAMP:20261003T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261005
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261005@islhd-palliative
-DTSTAMP:20261004T210000Z
-DTSTART:20261004T210000Z
-DTEND:20261005T210000Z
+DTSTAMP:20261005T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261006@islhd-palliative
-DTSTAMP:20261006T053000Z
-DTSTART:20261006T053000Z
-DTEND:20261006T210000Z
+DTSTAMP:20261006T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261007@islhd-palliative
-DTSTAMP:20261007T053000Z
-DTSTART:20261007T053000Z
-DTEND:20261007T210000Z
+DTSTAMP:20261007T000000Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261008@islhd-palliative
-DTSTAMP:20261008T053000Z
-DTSTART:20261008T053000Z
-DTEND:20261008T210000Z
+DTSTAMP:20261008T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261009@islhd-palliative
-DTSTAMP:20261009T053000Z
-DTSTART:20261009T053000Z
-DTEND:20261009T210000Z
+DTSTAMP:20261009T000000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261010@islhd-palliative
-DTSTAMP:20261009T210000Z
-DTSTART:20261009T210000Z
-DTEND:20261011T210000Z
+DTSTAMP:20261010T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261012
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261012@islhd-palliative
-DTSTAMP:20261012T053000Z
-DTSTART:20261012T053000Z
-DTEND:20261012T210000Z
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261013@islhd-palliative
-DTSTAMP:20261013T053000Z
-DTSTART:20261013T053000Z
-DTEND:20261013T210000Z
+DTSTAMP:20261013T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261014@islhd-palliative
-DTSTAMP:20261014T053000Z
-DTSTART:20261014T053000Z
-DTEND:20261014T210000Z
+DTSTAMP:20261014T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261015@islhd-palliative
-DTSTAMP:20261015T053000Z
-DTSTART:20261015T053000Z
-DTEND:20261015T210000Z
+DTSTAMP:20261015T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261016@islhd-palliative
-DTSTAMP:20261016T053000Z
-DTSTART:20261016T053000Z
-DTEND:20261016T210000Z
+DTSTAMP:20261016T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261017@islhd-palliative
-DTSTAMP:20261016T210000Z
-DTSTART:20261016T210000Z
-DTEND:20261018T210000Z
+DTSTAMP:20261017T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261019
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261019@islhd-palliative
-DTSTAMP:20261019T053000Z
-DTSTART:20261019T053000Z
-DTEND:20261019T210000Z
+DTSTAMP:20261019T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261020@islhd-palliative
-DTSTAMP:20261020T053000Z
-DTSTART:20261020T053000Z
-DTEND:20261020T210000Z
+DTSTAMP:20261020T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261021@islhd-palliative
-DTSTAMP:20261021T053000Z
-DTSTART:20261021T053000Z
-DTEND:20261021T210000Z
+DTSTAMP:20261021T000000Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
 SUMMARY:On call: Dr Tweddell (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261022@islhd-palliative
-DTSTAMP:20261022T053000Z
-DTSTART:20261022T053000Z
-DTEND:20261022T210000Z
+DTSTAMP:20261022T000000Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261023@islhd-palliative
-DTSTAMP:20261023T053000Z
-DTSTART:20261023T053000Z
-DTEND:20261023T210000Z
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261024@islhd-palliative
-DTSTAMP:20261023T210000Z
-DTSTART:20261023T210000Z
-DTEND:20261025T210000Z
+DTSTAMP:20261024T000000Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
 SUMMARY:On call: Dr Tweddell (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261026@islhd-palliative
-DTSTAMP:20261026T053000Z
-DTSTART:20261026T053000Z
-DTEND:20261026T210000Z
+DTSTAMP:20261026T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261027@islhd-palliative
-DTSTAMP:20261027T053000Z
-DTSTART:20261027T053000Z
-DTEND:20261027T210000Z
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261028@islhd-palliative
-DTSTAMP:20261028T053000Z
-DTSTART:20261028T053000Z
-DTEND:20261028T210000Z
+DTSTAMP:20261028T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261029@islhd-palliative
-DTSTAMP:20261029T053000Z
-DTSTART:20261029T053000Z
-DTEND:20261029T210000Z
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261030@islhd-palliative
-DTSTAMP:20261030T053000Z
-DTSTART:20261030T053000Z
-DTEND:20261030T210000Z
+DTSTAMP:20261030T000000Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261031@islhd-palliative
-DTSTAMP:20261030T210000Z
-DTSTART:20261030T210000Z
-DTEND:20261101T210000Z
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261102
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261102@islhd-palliative
-DTSTAMP:20261102T053000Z
-DTSTART:20261102T053000Z
-DTEND:20261102T210000Z
+DTSTAMP:20261102T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261103@islhd-palliative
-DTSTAMP:20261103T053000Z
-DTSTART:20261103T053000Z
-DTEND:20261103T210000Z
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261104@islhd-palliative
-DTSTAMP:20261104T053000Z
-DTSTART:20261104T053000Z
-DTEND:20261104T210000Z
+DTSTAMP:20261104T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261105@islhd-palliative
-DTSTAMP:20261105T053000Z
-DTSTART:20261105T053000Z
-DTEND:20261105T210000Z
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261106@islhd-palliative
-DTSTAMP:20261106T053000Z
-DTSTART:20261106T053000Z
-DTEND:20261106T210000Z
+DTSTAMP:20261106T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261107@islhd-palliative
-DTSTAMP:20261106T210000Z
-DTSTART:20261106T210000Z
-DTEND:20261108T210000Z
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261109
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261109@islhd-palliative
-DTSTAMP:20261109T053000Z
-DTSTART:20261109T053000Z
-DTEND:20261109T210000Z
+DTSTAMP:20261109T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261110@islhd-palliative
-DTSTAMP:20261110T053000Z
-DTSTART:20261110T053000Z
-DTEND:20261110T210000Z
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261111@islhd-palliative
-DTSTAMP:20261111T053000Z
-DTSTART:20261111T053000Z
-DTEND:20261111T210000Z
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261112@islhd-palliative
-DTSTAMP:20261112T053000Z
-DTSTART:20261112T053000Z
-DTEND:20261112T210000Z
+DTSTAMP:20261112T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261113@islhd-palliative
-DTSTAMP:20261113T053000Z
-DTSTART:20261113T053000Z
-DTEND:20261113T210000Z
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261114@islhd-palliative
-DTSTAMP:20261113T210000Z
-DTSTART:20261113T210000Z
-DTEND:20261115T210000Z
+DTSTAMP:20261114T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261116
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261116@islhd-palliative
-DTSTAMP:20261116T053000Z
-DTSTART:20261116T053000Z
-DTEND:20261116T210000Z
+DTSTAMP:20261116T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261117@islhd-palliative
-DTSTAMP:20261117T053000Z
-DTSTART:20261117T053000Z
-DTEND:20261117T210000Z
+DTSTAMP:20261117T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
 SUMMARY:On call: Dr Petersen (2nd Dr Wai)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261118@islhd-palliative
-DTSTAMP:20261118T053000Z
-DTSTART:20261118T053000Z
-DTEND:20261118T210000Z
+DTSTAMP:20261118T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261119@islhd-palliative
-DTSTAMP:20261119T053000Z
-DTSTART:20261119T053000Z
-DTEND:20261119T210000Z
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261120@islhd-palliative
-DTSTAMP:20261120T053000Z
-DTSTART:20261120T053000Z
-DTEND:20261120T210000Z
+DTSTAMP:20261120T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261121@islhd-palliative
-DTSTAMP:20261120T210000Z
-DTSTART:20261120T210000Z
-DTEND:20261122T210000Z
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
 SUMMARY:On call: Dr Petersen (2nd Dr Thomas)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261123@islhd-palliative
-DTSTAMP:20261123T053000Z
-DTSTART:20261123T053000Z
-DTEND:20261123T210000Z
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261124@islhd-palliative
-DTSTAMP:20261124T053000Z
-DTSTART:20261124T053000Z
-DTEND:20261124T210000Z
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261125@islhd-palliative
-DTSTAMP:20261125T053000Z
-DTSTART:20261125T053000Z
-DTEND:20261125T210000Z
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261126@islhd-palliative
-DTSTAMP:20261126T053000Z
-DTSTART:20261126T053000Z
-DTEND:20261126T210000Z
+DTSTAMP:20261126T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261127@islhd-palliative
-DTSTAMP:20261127T053000Z
-DTSTART:20261127T053000Z
-DTEND:20261127T210000Z
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261128@islhd-palliative
-DTSTAMP:20261127T210000Z
-DTSTART:20261127T210000Z
-DTEND:20261129T210000Z
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261130@islhd-palliative
-DTSTAMP:20261130T053000Z
-DTSTART:20261130T053000Z
-DTEND:20261130T210000Z
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261201@islhd-palliative
-DTSTAMP:20261201T053000Z
-DTSTART:20261201T053000Z
-DTEND:20261201T210000Z
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261202@islhd-palliative
-DTSTAMP:20261202T053000Z
-DTSTART:20261202T053000Z
-DTEND:20261202T210000Z
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261203@islhd-palliative
-DTSTAMP:20261203T053000Z
-DTSTART:20261203T053000Z
-DTEND:20261203T210000Z
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261204@islhd-palliative
-DTSTAMP:20261204T053000Z
-DTSTART:20261204T053000Z
-DTEND:20261204T210000Z
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261205@islhd-palliative
-DTSTAMP:20261204T210000Z
-DTSTART:20261204T210000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261207@islhd-palliative
-DTSTAMP:20261207T053000Z
-DTSTART:20261207T053000Z
-DTEND:20261207T210000Z
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261208@islhd-palliative
-DTSTAMP:20261208T053000Z
-DTSTART:20261208T053000Z
-DTEND:20261208T210000Z
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261209@islhd-palliative
-DTSTAMP:20261209T053000Z
-DTSTART:20261209T053000Z
-DTEND:20261209T210000Z
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261210@islhd-palliative
-DTSTAMP:20261210T053000Z
-DTSTART:20261210T053000Z
-DTEND:20261210T210000Z
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261211@islhd-palliative
-DTSTAMP:20261211T053000Z
-DTSTART:20261211T053000Z
-DTEND:20261211T210000Z
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261212@islhd-palliative
-DTSTAMP:20261211T210000Z
-DTSTART:20261211T210000Z
-DTEND:20261213T210000Z
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261214@islhd-palliative
-DTSTAMP:20261214T053000Z
-DTSTART:20261214T053000Z
-DTEND:20261214T210000Z
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261215@islhd-palliative
-DTSTAMP:20261215T053000Z
-DTSTART:20261215T053000Z
-DTEND:20261215T210000Z
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261216@islhd-palliative
-DTSTAMP:20261216T053000Z
-DTSTART:20261216T053000Z
-DTEND:20261216T210000Z
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261217@islhd-palliative
-DTSTAMP:20261217T053000Z
-DTSTART:20261217T053000Z
-DTEND:20261217T210000Z
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261218@islhd-palliative
-DTSTAMP:20261218T053000Z
-DTSTART:20261218T053000Z
-DTEND:20261218T210000Z
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261219@islhd-palliative
-DTSTAMP:20261218T210000Z
-DTSTART:20261218T210000Z
-DTEND:20261220T210000Z
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:On call: Dr Petersen (2nd Dr Khou)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261221@islhd-palliative
-DTSTAMP:20261221T053000Z
-DTSTART:20261221T053000Z
-DTEND:20261221T210000Z
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261222@islhd-palliative
-DTSTAMP:20261222T053000Z
-DTSTART:20261222T053000Z
-DTEND:20261222T210000Z
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261223@islhd-palliative
-DTSTAMP:20261223T053000Z
-DTSTART:20261223T053000Z
-DTEND:20261223T210000Z
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261224@islhd-palliative
-DTSTAMP:20261224T053000Z
-DTSTART:20261224T053000Z
-DTEND:20261224T210000Z
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261225@islhd-palliative
-DTSTAMP:20261224T210000Z
-DTSTART:20261224T210000Z
-DTEND:20261225T210000Z
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261226@islhd-palliative
-DTSTAMP:20261225T210000Z
-DTSTART:20261225T210000Z
-DTEND:20261226T210000Z
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261227@islhd-palliative
-DTSTAMP:20261226T210000Z
-DTSTART:20261226T210000Z
-DTEND:20261227T210000Z
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261228@islhd-palliative
-DTSTAMP:20261227T210000Z
-DTSTART:20261227T210000Z
-DTEND:20261228T210000Z
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261229@islhd-palliative
-DTSTAMP:20261229T053000Z
-DTSTART:20261229T053000Z
-DTEND:20261229T210000Z
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261230@islhd-palliative
-DTSTAMP:20261230T053000Z
-DTSTART:20261230T053000Z
-DTEND:20261230T210000Z
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20261231@islhd-palliative
-DTSTAMP:20261230T210000Z
-DTSTART:20261230T210000Z
-DTEND:20261231T210000Z
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270101@islhd-palliative
-DTSTAMP:20261231T210000Z
-DTSTART:20261231T210000Z
-DTEND:20270101T210000Z
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270102@islhd-palliative
-DTSTAMP:20270101T210000Z
-DTSTART:20270101T210000Z
-DTEND:20270103T210000Z
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270104@islhd-palliative
-DTSTAMP:20270104T053000Z
-DTSTART:20270104T053000Z
-DTEND:20270104T210000Z
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270105@islhd-palliative
-DTSTAMP:20270105T053000Z
-DTSTART:20270105T053000Z
-DTEND:20270105T210000Z
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:On call: Dr Petersen (2nd Dr Lo)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270106@islhd-palliative
-DTSTAMP:20270106T053000Z
-DTSTART:20270106T053000Z
-DTEND:20270106T210000Z
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270107@islhd-palliative
-DTSTAMP:20270107T053000Z
-DTSTART:20270107T053000Z
-DTEND:20270107T210000Z
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:On call: Dr Tan (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270108@islhd-palliative
-DTSTAMP:20270108T053000Z
-DTSTART:20270108T053000Z
-DTEND:20270108T210000Z
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270109@islhd-palliative
-DTSTAMP:20270108T210000Z
-DTSTART:20270108T210000Z
-DTEND:20270110T210000Z
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
 SUMMARY:On call: Dr Tan (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270111@islhd-palliative
-DTSTAMP:20270111T053000Z
-DTSTART:20270111T053000Z
-DTEND:20270111T210000Z
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:On call: Dr Robinson
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270112@islhd-palliative
-DTSTAMP:20270112T053000Z
-DTSTART:20270112T053000Z
-DTEND:20270112T210000Z
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270113@islhd-palliative
-DTSTAMP:20270113T053000Z
-DTSTART:20270113T053000Z
-DTEND:20270113T210000Z
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270114@islhd-palliative
-DTSTAMP:20270114T053000Z
-DTSTART:20270114T053000Z
-DTEND:20270114T210000Z
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
 SUMMARY:On call: Dr Tan (locum)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270115@islhd-palliative
-DTSTAMP:20270115T053000Z
-DTSTART:20270115T053000Z
-DTEND:20270115T210000Z
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270116@islhd-palliative
-DTSTAMP:20270115T210000Z
-DTSTART:20270115T210000Z
-DTEND:20270117T210000Z
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
 SUMMARY:On call: Dr Lo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270118@islhd-palliative
-DTSTAMP:20270118T053000Z
-DTSTART:20270118T053000Z
-DTEND:20270118T210000Z
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270119@islhd-palliative
-DTSTAMP:20270119T053000Z
-DTSTART:20270119T053000Z
-DTEND:20270119T210000Z
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270120@islhd-palliative
-DTSTAMP:20270120T053000Z
-DTSTART:20270120T053000Z
-DTEND:20270120T210000Z
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270121@islhd-palliative
-DTSTAMP:20270121T053000Z
-DTSTART:20270121T053000Z
-DTEND:20270121T210000Z
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:On call: Dr Petersen (2nd Dr Robinson)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270122@islhd-palliative
-DTSTAMP:20270122T053000Z
-DTSTART:20270122T053000Z
-DTEND:20270122T210000Z
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270123@islhd-palliative
-DTSTAMP:20270122T210000Z
-DTSTART:20270122T210000Z
-DTEND:20270124T210000Z
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
 SUMMARY:On call: Dr Wai
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270125@islhd-palliative
-DTSTAMP:20270125T053000Z
-DTSTART:20270125T053000Z
-DTEND:20270125T210000Z
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:On call: Dr Thomas
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270126@islhd-palliative
-DTSTAMP:20270125T210000Z
-DTSTART:20270125T210000Z
-DTEND:20270126T210000Z
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:On call: Dr Barclay
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270127@islhd-palliative
-DTSTAMP:20270127T053000Z
-DTSTART:20270127T053000Z
-DTEND:20270127T210000Z
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
 SUMMARY:On call: Dr Khou
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270128@islhd-palliative
-DTSTAMP:20270128T053000Z
-DTSTART:20270128T053000Z
-DTEND:20270128T210000Z
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
 SUMMARY:On call: Dr Yourlo
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270129@islhd-palliative
-DTSTAMP:20270129T053000Z
-DTSTART:20270129T053000Z
-DTEND:20270129T210000Z
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
 SUMMARY:On call: Dr Wan Bahrum
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:4.30 pm to 8 am next day. Check palliative.page for changes mad
+ e after publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oncall-all-20270130@islhd-palliative
-DTSTAMP:20270129T210000Z
-DTSTART:20270129T210000Z
-DTEND:20270131T210000Z
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
 SUMMARY:On call: Dr Petersen (2nd Dr Thomas)
-DESCRIPTION:Check palliative.page for changes made after publication.
+DESCRIPTION:24 hours from 8 am. Check palliative.page for changes made afte
+ r publication.
 URL:https://www.palliative.page/oncall.html
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
