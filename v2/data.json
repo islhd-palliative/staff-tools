@@ -616,6 +616,14 @@
       "endDate": "2027-06-11",
       "leaveType": "TESL",
       "notes": "Gold Coast Palliative Care Conference"
+    },
+    {
+      "staffCode": "HY",
+      "staffName": "Helen Yourlo",
+      "region": "North",
+      "startDate": "2027-05-09",
+      "endDate": "2027-05-16",
+      "leaveType": "Annual Leave"
     }
   ],
   "publicHolidays": {
