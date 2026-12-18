@@ -12,14 +12,14 @@ UID:oncall-ds-first-20260106@islhd-palliative
 DTSTAMP:20260106T000000Z
 DTSTART;VALUE=DATE:20260106
 DTEND;VALUE=DATE:20260107
-SUMMARY:On call\, 4.30 pm to 8 am next day
-DESCRIPTION:Second on call: Dr Wai. Check palliative.page for changes made 
- after publication.
+SUMMARY:On call
+DESCRIPTION:4.30 pm to 8 am next day. Second on call: Dr Wai. Check palliat
+ ive.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call\, 4.30 pm to 8 am next day
+DESCRIPTION:On call
 TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
@@ -28,14 +28,14 @@ UID:oncall-ds-first-20260110@islhd-palliative
 DTSTAMP:20260110T000000Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260112
-SUMMARY:On call\, 24 hours from 8 am
-DESCRIPTION:Second on call: Dr Thomas. Check palliative.page for changes ma
- de after publication.
+SUMMARY:On call
+DESCRIPTION:24 hours from 8 am. Second on call: Dr Thomas. Check palliative
+ .page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call\, 24 hours from 8 am
+DESCRIPTION:On call
 TRIGGER:PT7H
 END:VALARM
 END:VEVENT
@@ -44,14 +44,14 @@ UID:oncall-ds-first-20260123@islhd-palliative
 DTSTAMP:20260123T000000Z
 DTSTART;VALUE=DATE:20260123
 DTEND;VALUE=DATE:20260124
-SUMMARY:On call\, 4.30 pm to 8 am next day
-DESCRIPTION:Second on call: Dr Yourlo. Check palliative.page for changes ma
- de after publication.
+SUMMARY:On call
+DESCRIPTION:4.30 pm to 8 am next day. Second on call: Dr Yourlo. Check pall
+ iative.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call\, 4.30 pm to 8 am next day
+DESCRIPTION:On call
 TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT

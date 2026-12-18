@@ -9,11 +9,11 @@ that doctor's shifts, and cal/oncall-all.ics with the whole roster. The On call
 page's "Add my on call to my calendar" button points subscribers at these.
 
 Each shift is an all-day entry on its roster date, the same date the On call
-page and the emailed roster show it under, with the hours in the title
+page and the emailed roster show it under, with the hours in the description
 (Monday to Friday 4.30 pm to 8 am next day; weekends and public holidays 8 am
 to 8 am). Timed entries were tried first and dropped on 18 Dec 2026: a shift
 that ends at 8 am also painted the next day in month views, which read as
-being on call that day too. Same-titled entries on consecutive dates are
+being on call that day too. Entries on consecutive dates with the same title and description are
 joined, so a weekend is one two-day entry.
 
 Output is deterministic for the same data.json, so an unchanged roster
@@ -138,11 +138,11 @@ def person_feed(code: str, all_shifts: list[dict]) -> str:
     for s in all_shifts:
         base = {"start": s["start"], "end": s["end"], "long": s["long"]}
         if s["first"] == code:
-            desc = (f"Second on call: {s['secondName']}. " if s["secondName"] else "") + NOTE
-            blocks.append({**base, "role": "first", "label": f"On call, {HOURS[s['long']]}", "desc": desc})
+            desc = f"{HOURS[s['long']].capitalize()}. " + (f"Second on call: {s['secondName']}. " if s["secondName"] else "") + NOTE
+            blocks.append({**base, "role": "first", "label": "On call", "desc": desc})
         elif s["second"] == code:
-            blocks.append({**base, "role": "second", "label": f"Second on call, {HOURS[s['long']]}",
-                           "desc": f"First on call: {s['firstName']}. " + NOTE})
+            blocks.append({**base, "role": "second", "label": "Second on call",
+                           "desc": f"{HOURS[s['long']].capitalize()}. First on call: {s['firstName']}. " + NOTE})
     events = [event(f"oncall-{code.lower()}-{b['role']}-{b['start']:%Y%m%d}@islhd-palliative", b, True)
               for b in merge(blocks)]
     name = NAMES.get(code, code)

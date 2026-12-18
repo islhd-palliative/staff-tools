@@ -12,14 +12,14 @@ UID:oncall-pl-first-20260121@islhd-palliative
 DTSTAMP:20260121T000000Z
 DTSTART;VALUE=DATE:20260121
 DTEND;VALUE=DATE:20260122
-SUMMARY:On call\, 4.30 pm to 8 am next day
-DESCRIPTION:Second on call: Dr Khou. Check palliative.page for changes made
-  after publication.
+SUMMARY:On call
+DESCRIPTION:4.30 pm to 8 am next day. Second on call: Dr Khou. Check pallia
+ tive.page for changes made after publication.
 URL:https://www.palliative.page/oncall.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call\, 4.30 pm to 8 am next day
+DESCRIPTION:On call
 TRIGGER:PT15H30M
 END:VALARM
 END:VEVENT
@@ -28,14 +28,14 @@ UID:oncall-pl-first-20260124@islhd-palliative
 DTSTAMP:20260124T000000Z
 DTSTART;VALUE=DATE:20260124
 DTEND;VALUE=DATE:20260126
-SUMMARY:On call\, 24 hours from 8 am
-DESCRIPTION:Second on call: Dr Wai. Check palliative.page for changes made 
- after publication.
+SUMMARY:On call
+DESCRIPTION:24 hours from 8 am. Second on call: Dr Wai. Check palliative.pa
+ ge for changes made after publication.
 URL:https://www.palliative.page/oncall.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:On call\, 24 hours from 8 am
+DESCRIPTION:On call
 TRIGGER:PT7H
 END:VALARM
 END:VEVENT
