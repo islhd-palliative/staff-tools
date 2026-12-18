@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ISLHD Palliative Care//On Call Roster//EN
+X-WR-CALNAME:On call: Dr Loui
+X-WR-CALDESC:Palliative care after-hours on call for Dr Loui\, ISLHD
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oncall-pl-first-20260121@islhd-palliative
+DTSTAMP:20260121T053000Z
+DTSTART:20260121T053000Z
+DTEND:20260121T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Second on call: Dr Khou. Check palliative.page for changes made
+  after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-pl-first-20260124@islhd-palliative
+DTSTAMP:20260123T210000Z
+DTSTART:20260123T210000Z
+DTEND:20260125T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Second on call: Dr Wai. Check palliative.page for changes made 
+ after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -385,3 +385,7 @@ table.manage td:last-child{text-align:right;white-space:nowrap;}
 .tlsum .tlc.full{background:#f6c3cc;}
 
 @media (max-width:760px){ .topbar{gap:5px;flex-wrap:nowrap;} .topbar a{padding:8px 9px;font-size:13.5px;white-space:nowrap;} .topbar a.back{font-size:0;padding:8px 4px 8px 0;} .topbar a.back::before{content:"←";font-size:17px;} .topbar .lab{font-size:9.5px;padding:2px 5px;} }
+
+.calbox select.btn{padding:5px 8px;} .calhelp{flex-basis:100%;font-size:12px;line-height:1.45;}
+@media (max-width:760px){ .calbox select.btn,.calbox .btn{padding:9px 12px;font-size:14px;} }
+@media print{ .calbox{display:none;} }

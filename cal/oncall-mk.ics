@@ -1,0 +1,490 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ISLHD Palliative Care//On Call Roster//EN
+X-WR-CALNAME:On call: Dr Khou
+X-WR-CALDESC:Palliative care after-hours on call for Dr Khou\, ISLHD
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oncall-mk-first-20260115@islhd-palliative
+DTSTAMP:20260115T053000Z
+DTSTART:20260115T053000Z
+DTEND:20260115T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-second-20260121@islhd-palliative
+DTSTAMP:20260121T053000Z
+DTSTART:20260121T053000Z
+DTEND:20260121T210000Z
+SUMMARY:Second on call (palliative care)
+DESCRIPTION:First on call: Dr Loui. Check palliative.page for changes made 
+ after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Second on call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260128@islhd-palliative
+DTSTAMP:20260128T053000Z
+DTSTART:20260128T053000Z
+DTEND:20260128T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260205@islhd-palliative
+DTSTAMP:20260205T053000Z
+DTSTART:20260205T053000Z
+DTEND:20260205T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260219@islhd-palliative
+DTSTAMP:20260219T053000Z
+DTSTART:20260219T053000Z
+DTEND:20260219T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260221@islhd-palliative
+DTSTAMP:20260220T210000Z
+DTSTART:20260220T210000Z
+DTEND:20260222T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260318@islhd-palliative
+DTSTAMP:20260318T053000Z
+DTSTART:20260318T053000Z
+DTEND:20260318T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260326@islhd-palliative
+DTSTAMP:20260326T053000Z
+DTSTART:20260326T053000Z
+DTEND:20260326T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260421@islhd-palliative
+DTSTAMP:20260421T063000Z
+DTSTART:20260421T063000Z
+DTEND:20260421T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-second-20260425@islhd-palliative
+DTSTAMP:20260424T220000Z
+DTSTART:20260424T220000Z
+DTEND:20260426T220000Z
+SUMMARY:Second on call (palliative care)
+DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
+ ade after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Second on call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260505@islhd-palliative
+DTSTAMP:20260505T063000Z
+DTSTART:20260505T063000Z
+DTEND:20260505T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260528@islhd-palliative
+DTSTAMP:20260528T063000Z
+DTSTART:20260528T063000Z
+DTEND:20260528T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260610@islhd-palliative
+DTSTAMP:20260610T063000Z
+DTSTART:20260610T063000Z
+DTEND:20260610T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260613@islhd-palliative
+DTSTAMP:20260612T220000Z
+DTSTART:20260612T220000Z
+DTEND:20260614T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260618@islhd-palliative
+DTSTAMP:20260618T063000Z
+DTSTART:20260618T063000Z
+DTEND:20260618T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260716@islhd-palliative
+DTSTAMP:20260716T063000Z
+DTSTART:20260716T063000Z
+DTEND:20260716T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260721@islhd-palliative
+DTSTAMP:20260721T063000Z
+DTSTART:20260721T063000Z
+DTEND:20260721T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260729@islhd-palliative
+DTSTAMP:20260729T063000Z
+DTSTART:20260729T063000Z
+DTEND:20260729T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260808@islhd-palliative
+DTSTAMP:20260807T220000Z
+DTSTART:20260807T220000Z
+DTEND:20260809T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260813@islhd-palliative
+DTSTAMP:20260813T063000Z
+DTSTART:20260813T063000Z
+DTEND:20260813T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-second-20260818@islhd-palliative
+DTSTAMP:20260818T063000Z
+DTSTART:20260818T063000Z
+DTEND:20260818T220000Z
+SUMMARY:Second on call (palliative care)
+DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
+ ade after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Second on call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260922@islhd-palliative
+DTSTAMP:20260922T063000Z
+DTSTART:20260922T063000Z
+DTEND:20260922T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20260930@islhd-palliative
+DTSTAMP:20260930T063000Z
+DTSTART:20260930T063000Z
+DTEND:20260930T220000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261008@islhd-palliative
+DTSTAMP:20261008T053000Z
+DTSTART:20261008T053000Z
+DTEND:20261008T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261013@islhd-palliative
+DTSTAMP:20261013T053000Z
+DTSTART:20261013T053000Z
+DTEND:20261013T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261017@islhd-palliative
+DTSTAMP:20261016T210000Z
+DTSTART:20261016T210000Z
+DTEND:20261018T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261027@islhd-palliative
+DTSTAMP:20261027T053000Z
+DTSTART:20261027T053000Z
+DTEND:20261027T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261118@islhd-palliative
+DTSTAMP:20261118T053000Z
+DTSTART:20261118T053000Z
+DTEND:20261118T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261125@islhd-palliative
+DTSTAMP:20261125T053000Z
+DTSTART:20261125T053000Z
+DTEND:20261125T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261204@islhd-palliative
+DTSTAMP:20261204T053000Z
+DTSTART:20261204T053000Z
+DTEND:20261204T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-second-20261219@islhd-palliative
+DTSTAMP:20261218T210000Z
+DTSTART:20261218T210000Z
+DTEND:20261220T210000Z
+SUMMARY:Second on call (palliative care)
+DESCRIPTION:First on call: Dr Petersen. Check palliative.page for changes m
+ ade after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Second on call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261223@islhd-palliative
+DTSTAMP:20261223T053000Z
+DTSTART:20261223T053000Z
+DTEND:20261223T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20261226@islhd-palliative
+DTSTAMP:20261225T210000Z
+DTSTART:20261225T210000Z
+DTEND:20261226T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oncall-mk-first-20270127@islhd-palliative
+DTSTAMP:20270127T053000Z
+DTSTART:20270127T053000Z
+DTEND:20270127T210000Z
+SUMMARY:On call (palliative care)
+DESCRIPTION:Check palliative.page for changes made after publication.
+URL:https://www.palliative.page/oncall.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:On call (palliative care)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

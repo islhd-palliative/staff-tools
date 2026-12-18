@@ -14,11 +14,13 @@
 <div class="sheet" id="sheet"></div>
 <script>window.COVER_PAGES = { today: 'today.html', roster: 'roster.html', oncall: 'oncall.html', leave: 'leave.html', home: 'index.html', admin: 'admin.html', print: 'print-roster.html', lab: false, classic: { today: 'today-classic.html', roster: 'roster-classic.html', oncall: 'oncall-classic.html', leave: 'leave-classic.html', home: 'index-classic.html' } };</script>
 <script type="module">
+import { ONCALL_NAMES } from './v2/lib/cover-data.js';
 import { onCallFor, parseKey, toKey, isValidKey } from './v2/lib/cover-logic.js';
 import { esc, todayKey, loadData, showError, stamp, topbar, param, onNewDay, isPhone, MONTHS, PAGES, footerHtml } from './v2/lib/cover-render.js';
 
 document.getElementById('topbar').innerHTML = topbar('oncall');
 let data = null;
+let calWho = '';
 let highlight = '';
 let scrolled = false;
 
@@ -61,6 +63,11 @@ function render() {
   const prev = toKey(new Date(y, m - 1, 1)), next = toKey(new Date(y, m + 1, 1));
   const opts = ['<option value="">Highlight a doctor</option>']
     .concat([...names].sort().map(n => `<option${n === highlight ? ' selected' : ''}>${esc(n)}</option>`)).join('');
+  const people = [...(data.staff || []), ...(data.trainees || [])].filter(s => ONCALL_NAMES[s.code])
+    .sort((a, b) => ONCALL_NAMES[a.code].localeCompare(ONCALL_NAMES[b.code]));
+  const calOpts = '<option value="">Choose a name</option>' + people.map(s => `<option value="${esc(s.code)}"${calWho === s.code ? ' selected' : ''}>${esc(ONCALL_NAMES[s.code])}</option>`).join('')
+    + `<option value="all"${calWho === 'all' ? ' selected' : ''}>Everyone (whole roster)</option>`;
+  const calUrl = `https://www.palliative.page/cal/oncall-${calWho.toLowerCase()}.ics`;
   const monthParam = `${y}-${String(m + 1).padStart(2, '0')}`;
   const nav = `<div class="nav">
       <a href="?date=${prev}" aria-label="Previous month">‹</a>
@@ -83,9 +90,18 @@ function render() {
         ${rostered ? `<span class="k"><a href="${PAGES.print}?month=${monthParam}">Printable version with contact numbers →</a></span>` : ''}
       </div>
       <p class="tbl-note">If one doctor is not available, try the next. Check your email for changes made after publication.</p>
+      <div class="editbox calbox">
+        <b>On call in your own calendar</b>
+        <select id="calwho" class="btn" aria-label="Whose on call">${calOpts}</select>
+        ${calWho ? `<a class="btn solid" href="${calUrl.replace(/^https:/, 'webcal:')}">Subscribe</a><button class="btn" id="calcopy">Copy link</button>` : ''}
+        ${calWho ? `<div class="calhelp">Subscribe opens your phone or computer calendar. For Google Calendar or Outlook on the web, copy the link and use "Add calendar from URL". It shows ${calWho === 'all' ? 'the whole roster' : 'only your shifts'}, updates itself when a roster is published (your calendar app may take up to a day to catch up), and can alert you before each shift.</div>` : ''}
+      </div>
     </div>
     ${footerHtml(data, 'oncall')}`;
   document.getElementById('hl').addEventListener('change', e => { highlight = e.target.value; render(); });
+  document.getElementById('calwho').addEventListener('change', e => { calWho = e.target.value; render(); document.getElementById('calwho').focus(); });
+  const cp = document.getElementById('calcopy');
+  if (cp) cp.addEventListener('click', () => { navigator.clipboard && navigator.clipboard.writeText(calUrl); cp.textContent = 'Link copied'; });
   // On a phone the month is a list: start at today, not at the 1st.
   const now = document.querySelector('.ocday.today');
   if (now && isPhone() && !scrolled) { scrolled = true; now.scrollIntoView({ block: 'center' }); }

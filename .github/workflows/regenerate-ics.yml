@@ -1,4 +1,4 @@
-name: Regenerate leave.ics
+name: Regenerate calendar feeds
 
 # Triggered whenever v2/data.json changes on main (which happens every time
 # the EA publishes via the Cloudflare Worker, or someone hand-edits the data
@@ -42,15 +42,18 @@ jobs:
       - name: Regenerate leave.ics
         run: python3 scripts/regenerate_ics.py
 
+      - name: Regenerate the on-call calendar feeds (cal/)
+        run: python3 scripts/regenerate_oncall_ics.py
+
       - name: Commit and push (only if file changed)
         run: |
-          if git diff --quiet -- leave.ics; then
-            echo "leave.ics unchanged — nothing to commit."
+          git add -A leave.ics cal
+          if git diff --cached --quiet; then
+            echo "Calendar feeds unchanged, nothing to commit."
             exit 0
           fi
 
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add leave.ics
-          git commit -m "[auto] Regenerate leave.ics from v2/data.json"
+          git commit -m "[auto] Regenerate calendar feeds from v2/data.json"
           git push
